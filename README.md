@@ -5,15 +5,17 @@ Cuadernos interactivos (Jupyter / Google Colab) que acompañan al facsímil
 **paso a paso**, se ejecuta de principio a fin con **salidas reales** y referencia
 el capítulo del facsímil que ilustra.
 
-- **Web del facsímil:** https://www.iaparagentecuriosa.686f6c61.dev/
+- **Web del facsímil:** https://iaparagentecuriosa.com/
 - **Autor:** @686f6c61
 - **Versión:** 1.0
 - **Licencia:** material pedagógico de uso educativo.
 
 Pulsa **«abrir en Colab»** en cualquier cuaderno para ejecutarlo gratis en el
-navegador, o **«descargar»** para correrlo en tu ordenador. No necesitas instalar
-nada: cada cuaderno declara sus dependencias en la primera celda. Las carpetas
-**Facsímil NN** se corresponden con los facsículos del libro.
+navegador, o **«descargar»** para correrlo en tu ordenador. Cada cuaderno declara
+sus dependencias en la primera celda; en Colab no necesitas instalar nada, y para
+tu ordenador `requirements.txt` (junto a este README) las reúne todas:
+`pip install -r requirements.txt`. Las carpetas **Facsímil NN** se corresponden
+con los facsículos del libro.
 
 ## Índice (27 cuadernos)
 
