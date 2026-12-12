@@ -1,0 +1,5 @@
+# Lo que necesita scripts/comprobar.py --ejecutar además de requirements.txt
+# (las comprobaciones rápidas solo requieren Python 3.12 o superior).
+nbformat
+nbclient
+ipykernel

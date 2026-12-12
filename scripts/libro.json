@@ -1,0 +1,175 @@
+{
+ "Facsímil 01": {
+  "nombre": "Los cimientos",
+  "capitulos": [
+   "Qué es y qué no es la inteligencia artificial",
+   "Sistemas deterministas frente a sistemas probabilísticos",
+   "Principios fundamentales de la inteligencia artificial",
+   "La neurona artificial: el átomo del aprendizaje",
+   "Redes neuronales: capas, arquitectura y flujo",
+   "Cómo aprende una red: retropropagación",
+   "Funciones de pérdida y optimizadores",
+   "CNNs y RNNs: redes para visión y secuencias",
+   "Del token al embedding: cómo el modelo representa lenguaje",
+   "Entrenamiento frente a inferencia: dos mundos distintos",
+   "Machine learning clásico: el mapa antes de los LLM",
+   "Lo que deberías saber: recapitulación de fundamentos"
+  ]
+ },
+ "Facsímil 02": {
+  "nombre": "Inteligencia clásica",
+  "capitulos": [
+   "Búsqueda: resolver problemas como espacio de estados",
+   "BFS, DFS y coste uniforme: los algoritmos ciegos",
+   "Greedy, A* y heurísticas: buscar con estimaciones",
+   "Búsqueda en agentes modernos: del algoritmo a la política",
+   "SAT y CSP: la IA como restricciones",
+   "CSP: variables, dominios y restricciones",
+   "Propagación, backtracking y heurísticas en CSP",
+   "Restricciones como guardrails",
+   "Planificación automática: PDDL y modelado de dominios",
+   "Planificación heurística, con SAT y agentes LLM",
+   "Juegos: decidir con otros actores",
+   "Conocimiento simbólico y recapitulación"
+  ]
+ },
+ "Facsímil 03": {
+  "nombre": "Arquitecturas y modelos",
+  "capitulos": [
+   "Qué es un LLM: modelo, parámetros y escala",
+   "Transformer por dentro: de texto a tensores y atención",
+   "Q, K, V, máscara causal y softmax",
+   "MLP, residual, LayerNorm, logits y sampling",
+   "Arquitecturas modernas: familias, MoE, razonamiento y multimodalidad",
+   "Transfer learning, destilación y modelos abiertos",
+   "Inferencia optimizada, edge AI y hardware",
+   "Lo que deberías saber: arquitecturas y modelos"
+  ]
+ },
+ "Facsímil 04": {
+  "nombre": "La caja de herramientas",
+  "capitulos": [
+   "Elegir la intervención correcta: prompt, RAG, tool o ajuste",
+   "APIs de modelos: mensajes, streaming y salidas estructuradas",
+   "Tokens, coste, contexto y caché",
+   "Model cards y elección de modelos",
+   "Modelos locales: Ollama, LM Studio, GGUF y cuantización",
+   "Cloud frente a local: privacidad, latencia y coste",
+   "Embeddings aplicados y búsqueda semántica",
+   "Bases vectoriales, filtros y búsqueda híbrida",
+   "RAG básico: chunking, retrieval, citas y abstención",
+   "Evaluar RAG: retrieval, groundedness y abstención",
+   "Agentic RAG y GraphRAG: cuándo complicar",
+   "Text-to-SQL y herramientas de datos.",
+   "Lo que deberías saber: la caja de herramientas"
+  ]
+ },
+ "Facsímil 05": {
+  "nombre": "Agentes y orquestación",
+  "capitulos": [
+   "Agente o prompt: cuándo merece la pena actuar",
+   "Qué es un agente: estado, acción y observación",
+   "Tools y contratos operativos: function calling",
+   "Contexto, memoria, compaction y handoff",
+   "Arquitecturas de agentes: de ReAct a sistemas multiagente",
+   "Harness engineering: límites, sensores y trazas",
+   "SDKs de agentes: OpenAI, Anthropic, Google ADK y herramientas",
+   "Permisos, autonomía y supervisión humana",
+   "Orquestación: routing, MCP, A2A y ADKs",
+   "Evaluar agentes: trayectoria, coste y gates",
+   "El bucle con verificador: el LLM que propone y el entorno que mide",
+   "Lo que deberías saber: agentes y orquestación"
+  ]
+ },
+ "Facsímil 06": {
+  "nombre": "Construir y operar",
+  "capitulos": [
+   "De prototipo a sistema operable",
+   "Arquitectura de runtime: API, colas, estado y contratos",
+   "Serving de modelos: workers, batching y capacidad",
+   "Observabilidad: logs, métricas, trazas y costes",
+   "Routing, fallback y presupuestos por tarea",
+   "EvalOps y gates de release",
+   "Cambios progresivos: shadow, canary y rollback",
+   "Handoffs operativos y revisión humana",
+   "Incidencias, postmortems y mejora continua",
+   "Runbooks y continuidad de operación"
+  ]
+ },
+ "Facsímil 07": {
+  "nombre": "Evaluar, calibrar e interpretar",
+  "capitulos": [
+   "Qué es una eval y qué decisión permite tomar",
+   "Métricas clásicas: matriz de confusión y coste del error",
+   "Evaluar RAG: retrieval, groundedness y abstención",
+   "Evaluadores LLM y agentes: rúbricas, trazas y coste",
+   "Calibración e incertidumbre: de scores a decisiones",
+   "Interpretabilidad práctica y evaluación"
+  ]
+ },
+ "Facsímil 08": {
+  "nombre": "La ciencia de los datos",
+  "capitulos": [
+   "Datos, datasets y linaje: la primera decisión de IA",
+   "Calidad de datos: schema, duplicados, leakage y etiquetas",
+   "Splits, muestreo y leakage: medir sin engañarse",
+   "Features y representaciones: de tablas a embeddings",
+   "Slices, sesgos y decisión algorítmica",
+   "DataOps: pipelines, drift y monitorización",
+   "Análisis aplicado: experimentos, causalidad y decisión",
+   "Recapitulación de ciencia de datos"
+  ]
+ },
+ "Facsímil 09": {
+  "nombre": "Seguridad, privacidad y gobernanza",
+  "capitulos": [
+   "Riesgos, controles y evidencias: la primera capa de gobernanza",
+   "Privacidad y datos personales: minimización, DPIA y memoria",
+   "Seguridad de aplicaciones LLM: instrucciones, tools, RAG y límites",
+   "Cumplimiento y auditoría: AI Act, ISO 42001 y paquetes de evidencia",
+   "Lo que deberías saber: seguridad, privacidad y gobernanza"
+  ]
+ },
+ "Facsímil 10": {
+  "nombre": "Aprendizaje por refuerzo",
+  "capitulos": [
+   "MDP, políticas, retorno y Bellman",
+   "Datos de interacción: eventos, trayectorias y linaje",
+   "Exploración, bandits y validación de políticas",
+   "Offline RL y evaluación contrafactual de políticas",
+   "Preferencias y post-training: RLHF, DPO, RLAIF y RLVR",
+   "Reward engineering: calidad de señal, verificadores y reward cards",
+   "Serving de políticas: monitorización, drift y cambios controlados",
+   "Recapitulación de aprendizaje por refuerzo"
+  ]
+ },
+ "Facsímil 11": {
+  "nombre": "IA multimodal y sistemas que perciben",
+  "capitulos": [
+   "Qué es la IA multimodal: texto, imagen, audio, vídeo y acción",
+   "De píxeles a patches: cómo una imagen se convierte en representación",
+   "CLIP y aprendizaje contrastivo: alinear texto e imagen",
+   "Modelos visión-lenguaje: encoder visual, conector y LLM",
+   "Document AI: PDFs, layout, tablas y evidencias",
+   "RAG multimodal: recuperar texto, páginas, imágenes y tablas",
+   "Audio, voz y conversación en tiempo real",
+   "Vídeo y razonamiento temporal: eventos, clips y memoria",
+   "Computer use: agentes que miran pantallas y actúan con permisos",
+   "Evaluar sistemas multimodales: calidad, evidencia y coste",
+   "Privacidad, seguridad y operación multimodal",
+   "Recapitulación multimodal"
+  ]
+ },
+ "Facsímil 12": {
+  "nombre": "Lógica, conocimiento e incertidumbre",
+  "capitulos": [
+   "Lógica para máquinas: proposicional, primer orden y resolución",
+   "Razonamiento bajo incertidumbre: Bayes y redes bayesianas",
+   "Cuando la verdad es difusa: factores de certeza y lógica difusa",
+   "Sistemas expertos y soporte a la decisión",
+   "Razonamiento causal: de la correlación a la intervención",
+   "Razonamiento no monótono y revisión de creencias",
+   "Lo que deberías saber: lógica, conocimiento e incertidumbre"
+  ]
+ }
+}
