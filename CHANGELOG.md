@@ -80,6 +80,7 @@ un resultado y no salía. Ahora dicen lo que pasa:
   larga tenía 74) se partieron o se reescribieron donde acaba una definición o empieza un experimento. Al
   partir una celda no cambia lo que se imprime.
 - Títulos de figura en español, y «A\*» escapado donde GitHub lo leía como cursiva rota.
+- En minimax, la etiqueta del gráfico de esfuerzo (549.946) pegaba contra el borde superior; ahora tiene sitio.
 - Un solo nombre por facsímil, el del índice del libro.
 - Casi mil quinientas palabras sin tilde en lo que el código imprime y en sus comentarios, corregidas. El
   corpus del mini-GPT se deja sin tildes a propósito: se lee letra a letra.
