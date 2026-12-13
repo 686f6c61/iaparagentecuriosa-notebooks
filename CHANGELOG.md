@@ -102,7 +102,8 @@ un resultado y no salía. Ahora dicen lo que pasa:
   y un consejo para la clase. Las imágenes de `docs/img` las escribe `scripts/generar_imagenes.py`.
 - `requirements.txt`, `requirements-dev.txt`, `.gitignore` y `LICENSE` con la licencia MIT que ya declaraba la
   web. El README deja claro que el texto del libro sigue con CC BY 4.0.
-- README reescrito.
+- README reescrito, con una vista previa de cada cuaderno debajo del índice: cómo se ve al abrirlo y las figuras
+  que dibuja.
 
 ## 1.0 · junio de 2026
 

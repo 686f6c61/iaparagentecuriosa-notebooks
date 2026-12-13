@@ -40,17 +40,21 @@ y sobre qué hacer cuando algo falla.
 
 <!-- índice: generado por scripts/generar_readme.py; no editar a mano -->
 
-Duración aproximada, número de celdas (de texto y de código) y paquetes de cada cuaderno. En Colab viene todo preinstalado; en tu ordenador, `pip install -r requirements.txt`.
+Duración aproximada, número de celdas (de texto y de código) y paquetes de cada cuaderno. En Colab viene todo preinstalado; en tu ordenador, `pip install -r requirements.txt`. Debajo de cada lista van esos mismos cuadernos y las figuras que dibujan, en el mismo orden: pulsa una imagen para verla entera.
 
 ### Antes de empezar
 
 - **Antes de empezar: cómo usar estos cuadernos** — 5 minutos · 22 celdas · solo biblioteca estándar ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/00-antes-de-empezar.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/00-antes-de-empezar.ipynb))
+
+<a href="docs/img/00-antes-de-empezar.webp"><img src="docs/img/min/00-antes-de-empezar.webp" width="32%" align="top" alt="Antes de empezar: cómo usar estos cuadernos (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 01 · Los cimientos
 
 - **Una red neuronal a mano, con NumPy** — cap. 4 a 7 · 20 minutos · 40 celdas · `matplotlib`, `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2001/02-red-neuronal-a-mano.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2001/02-red-neuronal-a-mano.ipynb))
 - **Entrenamiento vs inferencia: el sobreajuste, en directo** — cap. 10 · 18 minutos · 26 celdas · `matplotlib`, `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2001/03-sobreajuste-en-directo.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2001/03-sobreajuste-en-directo.ipynb))
 - **Machine learning clásico que decide de verdad** — caps. 11 y 2 · 18 minutos · 34 celdas · `matplotlib`, `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2001/04-ml-clasico-que-decide.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2001/04-ml-clasico-que-decide.ipynb))
+
+<a href="docs/img/02-red-neuronal-a-mano.webp"><img src="docs/img/min/02-red-neuronal-a-mano.webp" width="32%" align="top" alt="Una red neuronal a mano, con NumPy (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-sobreajuste-en-directo.webp"><img src="docs/img/min/03-sobreajuste-en-directo.webp" width="32%" align="top" alt="Entrenamiento vs inferencia: el sobreajuste, en directo (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/04-ml-clasico-que-decide.webp"><img src="docs/img/min/04-ml-clasico-que-decide.webp" width="32%" align="top" alt="Machine learning clásico que decide de verdad (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 02 · Inteligencia clásica
 
@@ -59,6 +63,8 @@ Duración aproximada, número de celdas (de texto y de código) y paquetes de ca
 - **Planificar de verdad: el mundo de bloques** — cap. 9 y 10 · 15 minutos · 36 celdas · `matplotlib` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2002/03-planificacion-mundo-bloques.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2002/03-planificacion-mundo-bloques.ipynb))
 - **Decidir contra alguien: minimax y poda alfa-beta** — cap. 11 · 15 minutos · 34 celdas · `matplotlib` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2002/04-minimax-alfa-beta.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2002/04-minimax-alfa-beta.ipynb))
 
+<a href="docs/img/01-busqueda-bfs-dfs-ucs-astar.webp"><img src="docs/img/min/01-busqueda-bfs-dfs-ucs-astar.webp" width="32%" align="top" alt="Buscar en un mapa: BFS, DFS, coste uniforme y A* (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/02-sudoku-como-csp.webp"><img src="docs/img/min/02-sudoku-como-csp.webp" width="32%" align="top" alt="Sudoku como CSP: fuerza bruta frente a propagación (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-planificacion-mundo-bloques.webp"><img src="docs/img/min/03-planificacion-mundo-bloques.webp" width="32%" align="top" alt="Planificar de verdad: el mundo de bloques (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/04-minimax-alfa-beta.webp"><img src="docs/img/min/04-minimax-alfa-beta.webp" width="32%" align="top" alt="Decidir contra alguien: minimax y poda alfa-beta (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 03 · Arquitecturas y modelos
 
 - **Atención a mano: Q, K, V y la máscara causal** — cap. 2 y 3 · 18 minutos · 37 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2003/01-atencion-a-mano.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2003/01-atencion-a-mano.ipynb))
@@ -66,10 +72,14 @@ Duración aproximada, número de celdas (de texto y de código) y paquetes de ca
 - **Cuantización: cómo cabe un modelo gigante en tu portátil** — cap. 6 y 7 · 16 minutos · 33 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2003/03-cuantizacion-que-se-pierde.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2003/03-cuantizacion-que-se-pierde.ipynb))
 - **Un mini-GPT desde cero: constrúyelo y míralo pensar** — cap. 1 a 4 · 10 a 15 minutos · 35 celdas · `matplotlib`, `torch` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2003/04-mini-gpt-desde-cero.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2003/04-mini-gpt-desde-cero.ipynb))
 
+<a href="docs/img/01-atencion-a-mano.webp"><img src="docs/img/min/01-atencion-a-mano.webp" width="32%" align="top" alt="Atención a mano: Q, K, V y la máscara causal (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/02-sampling-temperatura-topk-topp.webp"><img src="docs/img/min/02-sampling-temperatura-topk-topp.webp" width="32%" align="top" alt="Cómo elige palabras un LLM: temperatura, top-k y top-p (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-cuantizacion-que-se-pierde.webp"><img src="docs/img/min/03-cuantizacion-que-se-pierde.webp" width="32%" align="top" alt="Cuantización: cómo cabe un modelo gigante en tu portátil (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/04-mini-gpt-desde-cero.webp"><img src="docs/img/min/04-mini-gpt-desde-cero.webp" width="32%" align="top" alt="Un mini-GPT desde cero: constrúyelo y míralo pensar (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 04 · La caja de herramientas
 
 - **Tokens, contexto y coste: la factura de un LLM** — cap. 3 · 18 minutos · 34 celdas · `matplotlib`, `numpy`, `tiktoken` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2004/01-tokens-contexto-coste.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2004/01-tokens-contexto-coste.ipynb))
 - **Salidas estructuradas: que el modelo rellene tu formulario** — cap. 2 · 18 minutos · 33 celdas · `pydantic` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2004/05-salidas-estructuradas.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2004/05-salidas-estructuradas.ipynb))
+
+<a href="docs/img/01-tokens-contexto-coste.webp"><img src="docs/img/min/01-tokens-contexto-coste.webp" width="32%" align="top" alt="Tokens, contexto y coste: la factura de un LLM (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/05-salidas-estructuradas.webp"><img src="docs/img/min/05-salidas-estructuradas.webp" width="32%" align="top" alt="Salidas estructuradas: que el modelo rellene tu formulario (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 05 · Agentes y orquestación
 
@@ -77,35 +87,49 @@ Duración aproximada, número de celdas (de texto y de código) y paquetes de ca
 - **Function calling: el contrato entre el modelo y tus herramientas** — cap. 3 · 16 minutos · 34 celdas · `pydantic` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2005/03-function-calling-contratos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2005/03-function-calling-contratos.ipynb))
 - **El bucle con verificador: optimizar código probando, midiendo y quedándote con lo mejor** — cap. 11 · 15 minutos · 38 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2005/11-bucle-verificador.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2005/11-bucle-verificador.ipynb))
 
+<a href="docs/img/01-agente-react-minimo.webp"><img src="docs/img/min/01-agente-react-minimo.webp" width="32%" align="top" alt="Un agente ReAct mínimo, paso a paso (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-function-calling-contratos.webp"><img src="docs/img/min/03-function-calling-contratos.webp" width="32%" align="top" alt="Function calling: el contrato entre el modelo y tus herramientas (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/11-bucle-verificador.webp"><img src="docs/img/min/11-bucle-verificador.webp" width="32%" align="top" alt="El bucle con verificador: optimizar código probando, midiendo y quedándote con lo mejor (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 06 · Construir y operar
 
 - **Observabilidad: la caja negra que sí puedes mirar** — cap. 4 · 18 minutos · 34 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2006/01-observabilidad-servicio.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2006/01-observabilidad-servicio.ipynb))
 - **Routing, fallback y presupuesto: el modelo adecuado para cada tarea** — cap. 5 · 18 minutos · 29 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2006/02-routing-fallback-presupuesto.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2006/02-routing-fallback-presupuesto.ipynb))
+
+<a href="docs/img/01-observabilidad-servicio.webp"><img src="docs/img/min/01-observabilidad-servicio.webp" width="32%" align="top" alt="Observabilidad: la caja negra que sí puedes mirar (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/02-routing-fallback-presupuesto.webp"><img src="docs/img/min/02-routing-fallback-presupuesto.webp" width="32%" align="top" alt="Routing, fallback y presupuesto: el modelo adecuado para cada tarea (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 07 · Evaluar, calibrar e interpretar
 
 - **El coste del error: dónde poner el umbral** — cap. 2 · 18 minutos · 33 celdas · `matplotlib`, `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2007/02-coste-error-umbral.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2007/02-coste-error-umbral.ipynb))
 - **Calibración: cuando el modelo dice «90%», ¿es un 90%?** — cap. 5 · 18 minutos · 32 celdas · `matplotlib`, `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2007/05-calibracion-probabilidades.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2007/05-calibracion-probabilidades.ipynb))
 
+<a href="docs/img/02-coste-error-umbral.webp"><img src="docs/img/min/02-coste-error-umbral.webp" width="32%" align="top" alt="El coste del error: dónde poner el umbral (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/05-calibracion-probabilidades.webp"><img src="docs/img/min/05-calibracion-probabilidades.webp" width="32%" align="top" alt="Calibración: cuando el modelo dice «90%», ¿es un 90%? (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 08 · La ciencia de los datos
 
 - **Leakage: cómo te engañas sin querer (y crees que tu modelo es genial)** — cap. 2 y 3 · 20 minutos · 31 celdas · `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2008/02-leakage-como-te-enganas.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2008/02-leakage-como-te-enganas.ipynb))
 - **Slices y sesgo: el promedio miente** — cap. 5 · 18 minutos · 26 celdas · `numpy`, `scikit-learn` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2008/05-slices-sesgo-el-promedio-miente.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2008/05-slices-sesgo-el-promedio-miente.ipynb))
+
+<a href="docs/img/02-leakage-como-te-enganas.webp"><img src="docs/img/min/02-leakage-como-te-enganas.webp" width="32%" align="top" alt="Leakage: cómo te engañas sin querer (y crees que tu modelo es genial) (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/05-slices-sesgo-el-promedio-miente.webp"><img src="docs/img/min/05-slices-sesgo-el-promedio-miente.webp" width="32%" align="top" alt="Slices y sesgo: el promedio miente (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 09 · Seguridad, privacidad y gobernanza
 
 - **Minimizar y anonimizar: tratar datos personales con cabeza** — cap. 2 · 18 minutos · 30 celdas · `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2009/02-minimizar-anonimizar-pii.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2009/02-minimizar-anonimizar-pii.ipynb))
 - **Inyección de prompt: cuando el dato te da órdenes** — cap. 3 · 18 minutos · 31 celdas · solo biblioteca estándar ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2009/03-inyeccion-de-prompt.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2009/03-inyeccion-de-prompt.ipynb))
 
+<a href="docs/img/02-minimizar-anonimizar-pii.webp"><img src="docs/img/min/02-minimizar-anonimizar-pii.webp" width="32%" align="top" alt="Minimizar y anonimizar: tratar datos personales con cabeza (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-inyeccion-de-prompt.webp"><img src="docs/img/min/03-inyeccion-de-prompt.webp" width="32%" align="top" alt="Inyección de prompt: cuando el dato te da órdenes (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 10 · Aprendizaje por refuerzo
 
 - **Aprender a decidir: MDP, Bellman y un mundo de casillas** — cap. 1 · 18 minutos · 31 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2010/01-mdp-gridworld-bellman.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2010/01-mdp-gridworld-bellman.ipynb))
 - **Explorar o explotar: el dilema de los bandidos** — cap. 3 · 18 minutos · 30 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2010/03-bandits-explorar-explotar.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2010/03-bandits-explorar-explotar.ipynb))
 
+<a href="docs/img/01-mdp-gridworld-bellman.webp"><img src="docs/img/min/01-mdp-gridworld-bellman.webp" width="32%" align="top" alt="Aprender a decidir: MDP, Bellman y un mundo de casillas (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-bandits-explorar-explotar.webp"><img src="docs/img/min/03-bandits-explorar-explotar.webp" width="32%" align="top" alt="Explorar o explotar: el dilema de los bandidos (cómo se ve al abrirlo y las figuras que dibuja)"></a>
+
 ### Facsímil 11 · IA multimodal y sistemas que perciben
 
 - **De píxeles a patches: cómo una imagen entra en un Transformer** — cap. 2 · 18 minutos · 32 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2011/02-de-pixeles-a-patches.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2011/02-de-pixeles-a-patches.ipynb))
 - **Buscar imágenes por su contenido: el germen de la búsqueda multimodal** — cap. 3 y 4 · 18 minutos · 30 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2011/03-buscar-imagenes-por-contenido.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2011/03-buscar-imagenes-por-contenido.ipynb))
+
+<a href="docs/img/02-de-pixeles-a-patches.webp"><img src="docs/img/min/02-de-pixeles-a-patches.webp" width="32%" align="top" alt="De píxeles a patches: cómo una imagen entra en un Transformer (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-buscar-imagenes-por-contenido.webp"><img src="docs/img/min/03-buscar-imagenes-por-contenido.webp" width="32%" align="top" alt="Buscar imágenes por su contenido: el germen de la búsqueda multimodal (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 ### Facsímil 12 · Lógica, conocimiento e incertidumbre
 
@@ -115,6 +139,8 @@ Duración aproximada, número de celdas (de texto y de código) y paquetes de ca
 - **Sistemas expertos: encadenamiento hacia delante y hacia atrás** — cap. 4 · 15 minutos · 34 celdas · `matplotlib` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2012/04-encadenamiento-sistemas-expertos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2012/04-encadenamiento-sistemas-expertos.ipynb))
 - **Razonamiento causal: correlación no es causa** — cap. 5 · 25 minutos · 37 celdas · `matplotlib`, `numpy` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2012/05-razonamiento-causal.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2012/05-razonamiento-causal.ipynb))
 - **Razonamiento no monótono: retractarse cuando llega un dato nuevo** — cap. 6 · 30 minutos · 35 celdas · `matplotlib` ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2012/06-razonamiento-no-monotono.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2012/06-razonamiento-no-monotono.ipynb))
+
+<a href="docs/img/01-logica-y-resolucion.webp"><img src="docs/img/min/01-logica-y-resolucion.webp" width="32%" align="top" alt="Lógica y resolución: razonar con reglas, no con datos (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/02-bayes-y-redes-bayesianas.webp"><img src="docs/img/min/02-bayes-y-redes-bayesianas.webp" width="32%" align="top" alt="Bayes y redes bayesianas: razonar con probabilidades (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/03-logica-difusa.webp"><img src="docs/img/min/03-logica-difusa.webp" width="32%" align="top" alt="Lógica difusa: cuando «verdadero» y «falso» no bastan (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/04-encadenamiento-sistemas-expertos.webp"><img src="docs/img/min/04-encadenamiento-sistemas-expertos.webp" width="32%" align="top" alt="Sistemas expertos: encadenamiento hacia delante y hacia atrás (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/05-razonamiento-causal.webp"><img src="docs/img/min/05-razonamiento-causal.webp" width="32%" align="top" alt="Razonamiento causal: correlación no es causa (cómo se ve al abrirlo y las figuras que dibuja)"></a> <a href="docs/img/06-razonamiento-no-monotono.webp"><img src="docs/img/min/06-razonamiento-no-monotono.webp" width="32%" align="top" alt="Razonamiento no monótono: retractarse cuando llega un dato nuevo (cómo se ve al abrirlo y las figuras que dibuja)"></a>
 
 <!-- /índice -->
 
@@ -163,8 +189,9 @@ La comprobación falla si algún cuaderno no pasa la validación de `nbformat`, 
 plantilla, si su fecha o su versión no son los de la edición, si un ejercicio de «Pruébalo tú» no lleva pista, si
 una celda de código pasa de 45 líneas o si el código imprime una palabra sin tilde
 (`scripts/palabras_con_tilde.txt` lleva la lista). También si el índice de este README, la tabla de capítulos o
-la guía no cuadran con los cuadernos, o si a alguna sección de la guía le falta la imagen de su cuaderno. Y con
-`--ejecutar`, si al ejecutarlos sale un error, un aviso o falta una cifra que la guía dice que debería salir.
+la guía no cuadran con los cuadernos, o si a un cuaderno le falta su imagen: la de su sección de la guía o la
+vista previa del índice. Y con `--ejecutar`, si al ejecutarlos sale un error, un aviso o falta una cifra que la
+guía dice que debería salir.
 
 ## Para cambiar un cuaderno
 
@@ -172,9 +199,9 @@ la guía no cuadran con los cuadernos, o si a alguna sección de la guía le fal
 2. Si ha cambiado lo que imprime un experimento, actualiza el «Qué debería salir» de su sección en
    `docs/GUIA-DOCENTE.md`. Si has tocado los ejercicios, actualiza también su respuesta en la guía y la pista del
    cuaderno, que tiene que ser lo que de verdad se ve al hacerlo.
-3. Si han cambiado su portada o sus figuras, renueva la imagen de su sección con
-   `python scripts/generar_imagenes.py --solo <cuaderno>`. Además de las dependencias de los cuadernos, necesita
-   `nbconvert` y Google Chrome o Chromium.
+3. Si han cambiado su portada o sus figuras, renueva su imagen (la de su sección en la guía y la vista previa
+   del índice de este README) con `python scripts/generar_imagenes.py --solo <cuaderno>`. Además de las
+   dependencias de los cuadernos, necesita `nbconvert` y Google Chrome o Chromium.
 4. Ejecuta `python scripts/comprobar.py --ejecutar`.
 5. Si has cambiado un título, una duración, el número de celdas, los capítulos que cita la portada o has añadido
    un cuaderno, ejecuta `python scripts/generar_readme.py` y `python scripts/generar_tabla.py` para regenerar el
