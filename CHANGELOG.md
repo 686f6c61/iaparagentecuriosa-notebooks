@@ -1,0 +1,109 @@
+# Changelog
+
+Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
+
+## 1.1 · 12 de diciembre de 2026
+
+Los 34 cuadernos de la versión 1.0 pasaron por una auditoría completa: ejecución, corrección, cumplimiento de
+lo que prometen, lenguaje y pedagogía. Esta edición aplica su plan de correcciones.
+
+### Experimentos rehechos
+
+Eran correctos al ejecutarse, pero no demostraban lo que su texto afirmaba.
+
+| Cuaderno | Antes | Ahora |
+|---|---|---|
+| Sobreajuste | Con «más datos» el error de prueba seguía en 10¹³: el entrenamiento se quedaba siempre en un borde de la nube | Prueba fija, entrenamiento aleatorio: el error cae hasta el suelo de ruido (0,0997). El árbol dibuja la U de verdad (mínimo 0,150 en profundidad 5) |
+| Atención | La *softmax* saturada: un peso de 0,971 y la cuadrícula a medias | Proyecciones escaladas por 1/√d: el foco se reparte y la cuadrícula se llena |
+| Routing | El tope de presupuesto no cortaba nunca: 0 veces en 2.000 tareas | Se comprueba antes de escalar y con un presupuesto que muerde: 301 cortes |
+| El coste del error | El experimento de «mal calibrado» volvía a buscar el umbral óptimo, así que nunca podía fallar | Se aplica el umbral honesto a probabilidades deformadas: sobrecoste del 80 % |
+| Leakage | El corte «mal hecho» no barajaba de verdad | Baraja: 0,967 frente a 0,875 con el corte temporal honrado |
+| Inyección de prompt | El contexto saneado se tiraba (`_ =`) y no llegaba al modelo | Las capas están conectadas; hay demostración de inyección directa |
+| Cuantización | Prometía medir cómo se acumula el error y medía una sola multiplicación | Una multiplicación: 1,11 %; tres capas encadenadas: 2,79 % |
+| De píxeles a parches | La codificación de posición se explicaba y no se sumaba | Se suma, y se ve qué aporta frente a barajar los parches |
+| Buscar imágenes | Normalizar no cambiaba ningún ranking | Una imagen de norma muy distinta: el coseno sí reordena |
+| Sampling | El atasco por repetición nunca aparecía en pantalla | Se genera de verdad (racha de 15 palabras iguales) y la penalización lo rompe |
+| Calibración | La temperatura se ajustaba minimizando el ECE, que se puede «limpiar» aplanando | Se ajusta con la pérdida logarítmica; el diagrama cuenta también las probabilidades de 1,0 |
+| Machine learning clásico | Ocho de los ajustes de la curva de aprendizaje fallaban (con aviso en pantalla) | Datos barajados antes de partir: curva completa, sin avisos |
+| Sistemas expertos | La estrategia de «recencia» lanzaba un error: no estaba implementada | Implementada. Y con tres reglas en conflicto, orden, especificidad y recencia ganan cada una con una regla distinta |
+
+### Lo que el texto decía y la salida desmentía
+
+Las catorce frases fijas de la auditoría se corrigieron con el dato real o se movieron a una celda de texto
+**después** de la salida. Entre ellas: «pasa por todos los puntos» (un polinomio de grado 15 tiene 16
+coeficientes para 20 puntos), «las estrategias concentran casi todas sus tiradas en la máquina buena» (UCB,
+el 76 %; Thompson, el 97 %) y la parada temprana que se prometía y no existía en ningún cuaderno. En el coste
+del error, el texto ilustra ahora con el umbral óptimo exacto que imprime el cuaderno (0,072). En buscar
+imágenes, donde se decía que el descriptor «resiste bastante ruido», el cuaderno imprime cuánto resiste: el
+primer resultado se mantiene y con ruido fuerte cambia el resto de la lista.
+
+También se corrigieron errores de concepto y datos falsos: el ajedrez no tiene más posiciones que átomos en el
+universo (lo que se dispara es el número de partidas posibles); el centroide de un conjunto difuso es la media
+ponderada, no la que parte el área en dos; los factores de certeza de MYCIN van de −1 a +1; 8, 4 y 2 bits dan
+255, 15 y 3 niveles; la política de un MDP maximiza el retorno descontado esperado.
+
+Al repasar los ejercicios uno a uno, ejecutando lo que pide cada uno, salieron más enunciados que prometían
+un resultado y no salía. Ahora dicen lo que pasa:
+
+- En *gridworld*, subir el coste del paso a −0,2 no gira ninguna flecha; a −1,0 giran dos.
+- En *leakage*, encadenar dos fugas pequeñas apenas mueve el acierto (0,893 frente a 0,898).
+- En sudoku, quitar el *forward checking* no devuelve al backtracking bruto si se conserva MRV: 51
+  colocaciones, contra 4.208 sin nada.
+- En inyección de *prompt*, el ejercicio mandaba escribir «borra la cuenta» y la acción que el agente bloquea
+  se llama `borrar_cuenta`.
+
+### Ejercicios
+
+- Se arreglaron los ejercicios que no se podían hacer (una `range()` con decimales en lógica, un parámetro que
+  no existía en el bucle con verificador, una matriz que no estaba definida en cuantización).
+- Dos se caían a mitad de camino. En *gridworld*, añadir una segunda trampa rompía el dibujo de la política, y
+  si el bucle llegaba al tope sin converger se leía «Convergió en 199 iteraciones». En el coste del error,
+  cambiar los costes no afectaba a la función que los calcula.
+- Se pusieron guardas donde el alumno curioso se daba de cara con un error: un producto fuera del catálogo en
+  el agente ReAct, la combinación de certezas opuestas en lógica difusa, reejecutar celdas sueltas en la red
+  neuronal y en el MDP.
+- La transición de fase de lógica es reproducible: antes salían 13 o 10 decisiones según la corrida.
+- Las referencias cruzadas entre cuadernos y capítulos del libro se revisaron una a una.
+- **Pistas en todos los ejercicios.** En la 1.0 solo cuatro de los 163 ejercicios llevaban pista. Ahora son
+  167 y la llevan todos: el resultado que debería verse, comprobado ejecutando el ejercicio y repetido en
+  otro entorno. Sistemas expertos, que solo las tenía impresas en el código, estrena su lista de ejercicios.
+
+### La misma plantilla en los 35 cuadernos
+
+- Portada completa: **Qué vas a aprender**, **Prerrequisitos**, **Cómo se usa este cuaderno** y **Cuánto
+  cuesta**. Antes solo un cuaderno declaraba prerrequisitos y 21 no tenían el bloque de uso.
+- En «Pruébalo tú», una **celda libre** para escribir (no había ninguna).
+- Una pregunta de **predicción antes del experimento clave** de cada cuaderno.
+- **Términos técnicos glosados.** Cada término que llega del inglés (*tokens*, *logits*, *regret*,
+  *fallback*…) lleva su explicación la primera vez que aparece en el cuaderno.
+- **Celdas cortas.** Ninguna celda de código pasa de 45 líneas. Las nueve que pasaban en la 1.0 (la más
+  larga tenía 74) se partieron o se reescribieron donde acaba una definición o empieza un experimento. Al
+  partir una celda no cambia lo que se imprime.
+- Títulos de figura en español, y «A\*» escapado donde GitHub lo leía como cursiva rota.
+- Un solo nombre por facsímil, el del índice del libro.
+- Casi mil quinientas palabras sin tilde en lo que el código imprime y en sus comentarios, corregidas. El
+  corpus del mini-GPT se deja sin tildes a propósito: se lee letra a letra.
+- Insignia **Abrir en Colab** en cada portada, y dependencias declaradas en la primera celda de código de
+  todos (antes en 10 de 34).
+
+### El repositorio
+
+- **Antes de empezar**, un cuaderno cero de cinco minutos: orden de ejecución, memoria del cuaderno, cómo
+  leer un error y qué hacer cuando algo falla.
+- `scripts/comprobar.py`: formato, plantilla, tildes del código, pistas, enlaces, dependencias, README, tabla
+  de capítulos y guía, en segundos. Con `--ejecutar`, ejecuta los 35 cuadernos y comprueba que las cifras de
+  la guía siguen saliendo. GitHub Actions lo corre en cada envío.
+- El índice del README se genera desde los cuadernos (`scripts/generar_readme.py`), y la comprobación avisa si
+  se queda atrás.
+- `docs/CAPITULOS-Y-CUADERNOS.md`: qué cuaderno practica cada capítulo del libro, y cuáles no tienen ninguno.
+  Se genera desde las portadas y el índice del libro (`scripts/generar_tabla.py` y `scripts/libro.json`).
+- `docs/GUIA-DOCENTE.md`: para quien enseña. Cada cuaderno lleva su imagen, con cómo se ve al abrirlo y las
+  figuras que dibuja al ejecutarse, qué debería salir, la respuesta de cada ejercicio, los tropiezos habituales
+  y un consejo para la clase. Las imágenes de `docs/img` las escribe `scripts/generar_imagenes.py`.
+- `requirements.txt`, `requirements-dev.txt`, `.gitignore` y `LICENSE` con la licencia MIT que ya declaraba la
+  web. El README deja claro que el texto del libro sigue con CC BY 4.0.
+- README reescrito.
+
+## 1.0 · junio de 2026
+
+Primera edición: 34 cuadernos, uno menos que ahora, sin salidas guardadas: lo que se ve sale al ejecutarlos.

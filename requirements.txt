@@ -1,0 +1,11 @@
+# Dependencias de los cuadernos. En Google Colab vienen todas preinstaladas.
+# Cada cuaderno declara en su primera celda de código cuáles necesita: si solo vas a ejecutar alguno,
+# instala solo las suyas.
+numpy
+matplotlib
+scikit-learn
+pydantic>=2
+tiktoken
+# Solo el mini-GPT necesita PyTorch. Ocupa bastante: en Linux o Windows, la versión para CPU es mucho
+# más ligera:   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
