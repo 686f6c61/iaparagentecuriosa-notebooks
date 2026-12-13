@@ -5,8 +5,12 @@ Uso:
   python scripts/generar_readme.py           reescribe el índice del README (lo que hay entre las marcas)
   python scripts/generar_readme.py --check   sale con error si el README no coincide con los cuadernos
 
+Debajo de la lista de cada facsímil van las imágenes de sus cuadernos, reducidas y enlazadas a las enteras. Las
+escribe scripts/generar_imagenes.py en docs/img y docs/img/min; si falta alguna, este script lo dice.
+
 Solo necesita la biblioteca estándar. El resto del README se escribe a mano.
 """
+import html
 import json
 import re
 import sys
@@ -101,12 +105,36 @@ def entrada(d):
             f"[descargar](https://raw.githubusercontent.com/{REPO}/main/{rel}))")
 
 
+def miniatura(d):
+    """La vista previa de un cuaderno para el índice: su imagen reducida, que escribe scripts/generar_imagenes.py."""
+    return RAIZ / "docs" / "img" / "min" / (Path(d["ruta"]).stem + ".webp")
+
+
+def sin_miniatura():
+    """[(cuaderno, ruta de la vista previa que falta)]: el índice enlaza vistas previas que no existen."""
+    return [(d["ruta"], miniatura(d)) for d in map(leer, rutas()) if not miniatura(d).is_file()]
+
+
+def vista_previa(d):
+    """La imagen de un cuaderno, reducida y enlazada a la entera. Tres entran en cada fila, alineadas por arriba."""
+    nombre = quote(Path(d["ruta"]).stem)
+    titulo = html.escape(d["titulo"].replace("\\*", "*"), quote=True)
+    return (f'<a href="docs/img/{nombre}.webp"><img src="docs/img/min/{nombre}.webp" width="32%" align="top" '
+            f'alt="{titulo} (cómo se ve al abrirlo y las figuras que dibuja)"></a>')
+
+
+def tira(grupo):
+    """Las vistas previas de los cuadernos de un facsímil, en una fila debajo de su lista."""
+    return ["", " ".join(vista_previa(d) for d in grupo)] if grupo else []
+
+
 def indice():
     cuadernos = sorted((leer(p) for p in rutas()), key=lambda d: (d["facsimil"] or "", d["ruta"]))
-    out, actual = [], object()
+    out, actual, grupo = [], object(), []
     for d in cuadernos:
         if d["facsimil"] != actual:
-            actual = d["facsimil"]
+            out += tira(grupo)
+            actual, grupo = d["facsimil"], []
             if actual is None:
                 out += ["", "### Antes de empezar", ""]
             else:
@@ -117,9 +145,13 @@ def indice():
                                      f"«{actual} · {FACSIMILES[actual]}»")
                 out += ["", f"### {actual} · {FACSIMILES[actual]}", ""]
         out.append(entrada(d))
+        grupo.append(d)
+    out += tira(grupo)
     return [INI, "",
             "Duración aproximada, número de celdas (de texto y de código) y paquetes de cada cuaderno. En Colab "
-            "viene todo preinstalado; en tu ordenador, `pip install -r requirements.txt`."] + out + ["", FIN]
+            "viene todo preinstalado; en tu ordenador, `pip install -r requirements.txt`. Debajo de cada lista van "
+            "esos mismos cuadernos y las figuras que dibujan, en el mismo orden: pulsa una imagen para verla entera."
+            ] + out + ["", FIN]
 
 
 def problemas():
@@ -130,9 +162,11 @@ def problemas():
             return [f"faltan las marcas «{INI}» y «{FIN}»"]
         if texto[:texto.index(INI)] + "\n".join(indice()) + texto[texto.index(FIN) + len(FIN):] != texto:
             return ["el índice no coincide con los cuadernos (ejecuta  python scripts/generar_readme.py)"]
+        faltan = [f"falta {m.relative_to(RAIZ)}, la vista previa de «{rel}» en el índice: se escribe con  "
+                  f"python scripts/generar_imagenes.py --solo {rel}" for rel, m in sin_miniatura()]
     except (ValueError, OSError) as e:
         return [f"no se ha podido generar el índice: {e}"]
-    return []
+    return faltan
 
 
 def main():
@@ -146,6 +180,10 @@ def main():
     README.write_text(texto[:texto.index(INI)] + "\n".join(indice()) + texto[texto.index(FIN) + len(FIN):],
                      encoding="utf-8")
     print("Índice del README regenerado.")
+    faltan = sin_miniatura()
+    if faltan:
+        print(f"Van {len(faltan)} vistas previas de docs/img/min que no existen: las escribe  "
+              f"python scripts/generar_imagenes.py")
 
 
 if __name__ == "__main__":

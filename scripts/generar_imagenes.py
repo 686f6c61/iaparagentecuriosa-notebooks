@@ -2,7 +2,8 @@
 """Genera docs/img/: la imagen de cada cuaderno para su sección de la guía (docs/GUIA-DOCENTE.md).
 
 Cada imagen trae el principio del cuaderno tal como se ve en Jupyter al abrirlo (título, insignia de Colab y
-presentación) y, debajo, las figuras que dibuja al ejecutarse de arriba abajo, en orden.
+presentación) y, debajo, las figuras que dibuja al ejecutarse de arriba abajo, en orden. Deja además una copia
+reducida en docs/img/min: es la vista previa que lleva el índice del README, enlazada a la imagen entera.
 
 Uso:
   python scripts/generar_imagenes.py                    todos los cuadernos
@@ -34,8 +35,10 @@ sys.path.insert(0, str(RAIZ / "scripts"))
 import generar_readme  # noqa: E402
 
 DESTINO = RAIZ / "docs" / "img"
+MINIATURAS = DESTINO / "min"                     # la vista previa del índice del README
 FORMATO = "webp"
 ANCHO, ESCALA = 960, 2      # puntos de la página · píxeles por punto
+ANCHO_MINI = 580            # el doble de como se ve en el README
 MARGEN, HUECO, TIRA = 48, 16, 64                # puntos
 LIBRE = ANCHO - 2 * MARGEN                      # 864: ancho útil
 COLUMNA, ALTO = LIBRE // 2, 300                 # sitio de una figura en una fila de dos
@@ -263,6 +266,15 @@ def componer(captura, figuras):
     return imagen
 
 
+def miniatura(imagen, ruta):
+    """Escribe en docs/img/min la misma imagen reducida, para el índice del README."""
+    from PIL import Image
+
+    MINIATURAS.mkdir(parents=True, exist_ok=True)
+    reducida = imagen.resize((ANCHO_MINI, round(imagen.height * ANCHO_MINI / imagen.width)), Image.LANCZOS)
+    reducida.save(MINIATURAS / f"{ruta.stem}.{FORMATO}", FORMATO, quality=75, method=6)
+
+
 def generar(ruta, timeout, chrome, insignia_uri):
     """Ejecuta un cuaderno y escribe su imagen en docs/img: el número de figuras que lleva."""
     from nbclient import NotebookClient
@@ -276,6 +288,7 @@ def generar(ruta, timeout, chrome, insignia_uri):
     figuras = figuras_de(nb)
     imagen = componer(capturar(presentacion(ruta), chrome, insignia_uri), figuras)
     imagen.save(DESTINO / f"{ruta.stem}.{FORMATO}", FORMATO, quality=80, method=6)
+    miniatura(imagen, ruta)
     return len(figuras)
 
 
@@ -336,9 +349,11 @@ def main():
                                               "pásale antes comprobar.py --ejecutar."))
     if not args.solo:
         cuadernos = {r.stem for r in rutas}
-        sobran = sorted(p.name for p in DESTINO.glob("*." + FORMATO) if p.stem not in cuadernos)
-        if sobran:
-            print("Aviso: en docs/img hay imágenes de cuadernos que ya no existen: " + ", ".join(sobran))
+        for carpeta in (DESTINO, MINIATURAS):
+            sobran = sorted(p.name for p in carpeta.glob("*." + FORMATO) if p.stem not in cuadernos)
+            if sobran:
+                print(f"Aviso: en {carpeta.relative_to(RAIZ)} hay imágenes de cuadernos que ya no existen: "
+                      + ", ".join(sobran))
     raise SystemExit(1 if fallos else 0)
 
 
