@@ -1,22 +1,22 @@
 {
   "01-contrato-experimento.ipynb": {
-    "notebook_sha256": "efab622caa21bd19139896808c4d5be383e7cf3f1c0ec67ac6c369384734dcfb",
-    "kit_sha256": "31d95c42735169f4b5f257e32b6e5540d8c5485662499e4bbc62264ce74834fe",
+    "notebook_sha256": "ed435ef8ce3cd7fdde3a72ac6b9f591c4059b13dac9ad87ad67906b76709a2ee",
+    "kit_sha256": "d70a61a3b8ab0aa3f456b3cc80ad0c5e6ae36c5c8806b4d4829c0b7baa2729be",
     "cells": 14
   },
   "02-tokenizador-lotes.ipynb": {
-    "notebook_sha256": "487ba58cea15efb69aff659ed9dbabcc766e93369dbd71d1378789b4443c6cc7",
-    "kit_sha256": "4b93d060b7f294a9a6e48472e2340c3cfa304d78675c8c04d65fc5ea89bc83d6",
+    "notebook_sha256": "1733df4c64e7d1837e84ffc052aa1c7e35293b8c5d26c97c545b7c9f6f1a3f01",
+    "kit_sha256": "f0cf3f29e95f2a6e0c8ab000d4a4352679840e3d0c5c4140d4f22898f0ae8568",
     "cells": 12
   },
   "03-micro-transformer.ipynb": {
-    "notebook_sha256": "4e2e49d01df4b78784e031f2cd3ebe93181f377fc1c478083c8447ae37023dd4",
-    "kit_sha256": "51525db34f91508102e0c21a6a6ac3eb6a1145e73fd611eb6640e47943b5df04",
+    "notebook_sha256": "60b4562fefc351d06aef5ceb769807b7aa3cb26ead0ae0e999a6954e9bead503",
+    "kit_sha256": "0edcaa71b0bd12f80e91bfec503adce37843afd2f3da317f21752729e7205a6a",
     "cells": 16
   },
   "04-checkpoints-reanudacion.ipynb": {
-    "notebook_sha256": "c44f99bcbf08b952eb31366cba22bbb42552616d19f1b135843960cde7ab1c43",
-    "kit_sha256": "8f8fac6bb315a7bf8b2dcda749aa7a70ca8af3441d53af5a6a9251716149e268",
+    "notebook_sha256": "a2816e2ae17c527c17576c1e22541a1db4b113405a66a772a514d9533872ce16",
+    "kit_sha256": "be7bfae8ae09532621eaec058eaa9330667e013c29ff7e5658dac1eeaa19f7c9",
     "cells": 14
   },
   "05-sft-lora.ipynb": {
