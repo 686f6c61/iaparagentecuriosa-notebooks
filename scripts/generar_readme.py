@@ -42,12 +42,12 @@ def enlace_colab(rel):
 
 
 def rutas():
-    """La ruta de cada cuaderno de la edición 1.1, ordenada. F13 y F14 tienen sus propios contratos
+    """La ruta de cada cuaderno de la edición 1.1, ordenada. F13, F14 y F15 tienen sus propios contratos
     y comprobaciones. Las carpetas ocultas no cuentan: Jupyter guarda en
     .ipynb_checkpoints sus copias de seguridad, y un entorno virtual puede traer cuadernos de ejemplo."""
     return sorted(p for p in RAIZ.rglob("*.ipynb")
                   if not any(carpeta.startswith(".") for carpeta in p.relative_to(RAIZ).parts[:-1])
-                  and p.relative_to(RAIZ).parts[0] not in {"Facsímil 13", "Facsímil 14"})
+                  and p.relative_to(RAIZ).parts[0] not in {"Facsímil 13", "Facsímil 14", "Facsímil 15"})
 
 
 def leer(ruta):

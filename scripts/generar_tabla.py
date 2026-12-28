@@ -64,7 +64,7 @@ def tabla():
         for n, titulo in enumerate(v["capitulos"], start=1):
             web = f"{WEB}/fasciculo-{numero}/#capitulo-{n:02d}"
             out.append(f"| {n} | [{titulo}]({web}) | {_cuadernos(por_capitulo.get((f, n), []))} |")
-    for numero, titulo, cantidad in [(13, "Entrenamiento y adaptación", "ocho"), (14, "Series temporales y predicción", "doce")]:
+    for numero, titulo, cantidad in [(13, "Entrenamiento y adaptación", "ocho"), (14, "Series temporales y predicción", "doce"), (15, "IA generativa más allá del texto", "diecinueve")]:
         notebooks = sorted((RAIZ / f"Facsímil {numero}").glob("*.ipynb"))
         if not notebooks:
             continue

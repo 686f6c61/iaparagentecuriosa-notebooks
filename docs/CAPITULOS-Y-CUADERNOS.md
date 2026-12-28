@@ -225,3 +225,29 @@ Los doce capítulos de esta extensión tienen un cuaderno autónomo, cada uno co
 | 10 | [Detección de anomalías y cambios de régimen](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-10) | [Cuaderno](../Facs%C3%ADmil%2014/10-anomalias-regimen.ipynb) |
 | 11 | [Backtesting, intervalos de predicción, calibración y monitorización](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-11) | [Cuaderno](../Facs%C3%ADmil%2014/11-evaluacion-monitorizacion.ipynb) |
 | 12 | [Laboratorio integrador: predicción eléctrica real a 24 horas](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-12) | [Cuaderno](../Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) |
+
+## Facsímil 15 · IA generativa más allá del texto
+
+Los diecinueve capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.
+
+| Capítulo | Título | Cuaderno |
+|---|---|---|
+| 1 | [Distribuciones conjuntas, marginales y colapso](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-01) | [Cuaderno](../Facs%C3%ADmil%2015/01-generar-distribuciones.ipynb) |
+| 2 | [Auditar el contrato train y validación de F15](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-02) | [Cuaderno](../Facs%C3%ADmil%2015/02-datos-contrato.ipynb) |
+| 3 | [Reconstrucción, regularización variacional y cuantización](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-03) | [Cuaderno](../Facs%C3%ADmil%2015/03-espacios-latentes.ipynb) |
+| 4 | [Probabilidad causal de tokens y adversario bidimensional](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-04) | [Cuaderno](../Facs%C3%ADmil%2015/04-gan-autoregresivos.ipynb) |
+| 5 | [Difusión hacia delante comprobada mediante momentos gaussianos](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-05) | [Cuaderno](../Facs%C3%ADmil%2015/05-difusion-forward.ipynb) |
+| 6 | [Entrenar un microdenoiser incondicional y medirlo sin selección visual](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-06) | [Cuaderno](../Facs%C3%ADmil%2015/06-denoiser-unet.ipynb) |
+| 7 | [Comparar DDPM y DDIM sobre el mismo checkpoint y ruido inicial](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-07) | [Cuaderno](../Facs%C3%ADmil%2015/07-sampling.ipynb) |
+| 8 | [Generación condicionada: embeddings, atención y classifier-free guidance](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-08) | [Cuaderno](../Facs%C3%ADmil%2015/08-condicionamiento.ipynb) |
+| 9 | [Difusión latente: comprimir, generar y decodificar](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-09) | [Cuaderno](../Facs%C3%ADmil%2015/09-difusion-latente.ipynb) |
+| 10 | [Diffusion Transformers: parches, atención y escalado](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-10) | [Cuaderno](../Facs%C3%ADmil%2015/10-dit.ipynb) |
+| 11 | [Entrenar un campo condicional y recorrerlo con Euler](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-11) | [Cuaderno](../Facs%C3%ADmil%2015/11-flow-matching.ipynb) |
+| 12 | [Comparar solvers y destilar un alumno de un paso](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-12) | [Cuaderno](../Facs%C3%ADmil%2015/12-pocos-pasos.ipynb) |
+| 13 | [Editar un agujero sin alterar la región conocida](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-13) | [Cuaderno](../Facs%C3%ADmil%2015/13-edicion.ipynb) |
+| 14 | [Vídeo generativo: movimiento y coherencia temporal](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-14) | [Cuaderno](../Facs%C3%ADmil%2015/14-video.ipynb) |
+| 15 | [Audio generativo: señales, espectrogramas y efectos de sonido](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-15) | [Cuaderno](../Facs%C3%ADmil%2015/15-audio.ipynb) |
+| 16 | [Generación 3D y coherencia geométrica](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-16) | [Cuaderno](../Facs%C3%ADmil%2015/16-generacion-3d.ipynb) |
+| 17 | [Evaluación y producción de sistemas generativos](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-17) | [Cuaderno](../Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) |
+| 18 | [Procedencia, autenticidad y derechos del contenido generado](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-18) | [Cuaderno](../Facs%C3%ADmil%2015/18-procedencia.ipynb) |
+| 19 | [Kit F15 C19: comparación y prueba independiente de un generador](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-19) | [Cuaderno](../Facs%C3%ADmil%2015/19-laboratorio-integrador.ipynb) |
