@@ -62,3 +62,22 @@ jobs:
           HF_HUB_OFFLINE: "1"
           TRANSFORMERS_OFFLINE: "1"
         run: python scripts/comprobar_f14.py --ejecutar
+
+  facsimil-15:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Entorno fijado de los kits F15 (CPU)
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+          python -m pip install numpy==2.5.5 safetensors==0.8.0 nbformat ipython
+          openssl version
+      - name: Validar y ejecutar los diecinueve cuadernos autónomos
+        env:
+          HF_HUB_OFFLINE: "1"
+          TRANSFORMERS_OFFLINE: "1"
+        run: python scripts/comprobar_f15.py --ejecutar
