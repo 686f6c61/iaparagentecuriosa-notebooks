@@ -27,7 +27,7 @@ pip install notebook
 jupyter notebook "Facsímil 07/02-coste-error-umbral.ipynb"
 ```
 
-`requirements.txt` reúne las dependencias de todos los cuadernos. Si solo vas a ejecutar alguno, instala solo
+`requirements.txt` reúne las dependencias de la edición 1.1 (F01–F12); F13 lleva su propia preparación fijada. Si solo vas a ejecutar alguno, instala solo
 los paquetes que declara su primera celda de código.
 
 **En los dos casos**, ejecuta las celdas de arriba abajo y en orden (en Colab: *Entorno de ejecución → Ejecutar
@@ -144,9 +144,25 @@ Duración aproximada, número de celdas (de texto y de código) y paquetes de ca
 
 <!-- /índice -->
 
+### Facsímil 13 · Entrenamiento y adaptación de modelos
+
+Cada cuaderno lleva incluido el ZIP exacto y verifica su SHA-256 antes de ejecutar. CPU, sin cuentas de proveedores ni API de pago. C03–C08 fijan las versiones del laboratorio; los resultados de coma flotante pueden variar entre plataformas.
+
+- **Antes de entrenar: datos, contrato y referencias** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/01-contrato-experimento.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/01-contrato-experimento.ipynb)) — 13 celdas
+- **Del texto a los lotes: tokenizador y contrato de entrenamiento** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/02-tokenizador-lotes.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/02-tokenizador-lotes.ipynb)) — 11 celdas
+- **Entrenar un micro-Transformer: del lote a la curva de aprendizaje** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/03-micro-transformer.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/03-micro-transformer.ipynb)) — 15 celdas
+- **Checkpoints y una ejecución que se puede reanudar** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/04-checkpoints-reanudacion.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/04-checkpoints-reanudacion.ipynb)) — 13 celdas
+- **Adaptar un modelo: ajuste supervisado y LoRA** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/05-sft-lora.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/05-sft-lora.ipynb)) — 15 celdas
+- **Memoria, precisión y entrenamiento distribuido** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/06-memoria-precision-distribuido.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/06-memoria-precision-distribuido.ipynb)) — 15 celdas
+- **Sobreajuste, olvido y regresiones** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/07-sobreajuste-olvido-regresiones.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/07-sobreajuste-olvido-regresiones.ipynb)) — 15 celdas
+- **Lo que deberías saber: entrenamiento, adaptación y laboratorio integrador** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb)) — 13 celdas
+
+La serie F13 utiliza kits autocontenidos con huellas verificables. La comprobación de los 35 cuadernos de la edición 1.1 conserva su plantilla original; la comprobación específica de los ocho nuevos se realiza con `python scripts/comprobar_f13.py --ejecutar`.
+
+
 ## Qué lleva cada cuaderno
 
-Todos siguen la misma plantilla:
+Los cuadernos de la edición 1.1 (F01–F12 y cuaderno cero) siguen esta plantilla:
 
 1. **Portada.** Qué vas a aprender, qué prerrequisitos hace falta, cómo se usa el cuaderno y cuánto tarda.
 2. **Desarrollo.** Celdas de texto y de código alternadas. Cada experimento imprime sus números y dibuja sus
@@ -155,6 +171,8 @@ Todos siguen la misma plantilla:
    que debería verse, y hay una celda libre para escribir.
 4. **Errores comunes** y **Qué te llevas**.
 5. **Ficha.** Web, autor, fecha y versión.
+
+Los ocho cuadernos de F13 tienen su propia secuencia: preparar el kit, leer su código, ejecutarlo, interpretar la evidencia y realizar las pruebas.
 
 Los términos técnicos que llegan del inglés (*tokens*, *logits*, *leakage*…) se explican la primera vez que
 aparecen en cada cuaderno. Ninguno necesita GPU, clave de API ni conexión a un modelo: todo se calcula en la
@@ -166,7 +184,7 @@ conviene no cambiarlo.
 
 ## Para quien enseña
 
-- **[Guía para quien enseña](docs/GUIA-DOCENTE.md).** Una sección por cuaderno, que empieza con una imagen de
+- **[Guía para quien enseña](docs/GUIA-DOCENTE.md).** Una sección por cuaderno de la edición 1.1, que empieza con una imagen de
   este: su primera pantalla y todas sus figuras. Después dice qué debería salir de cada experimento, con las
   cifras reales; la respuesta de cada ejercicio; los tropiezos habituales; y una idea para llevarlo a clase.
   Sirve para preparar un cuaderno sin tener que ejecutarlo.
@@ -183,9 +201,10 @@ dependencias de los cuadernos y las de `requirements-dev.txt`:
 python scripts/comprobar.py                 # formato, plantilla, pistas, enlaces, dependencias, README, tabla y guía
 python scripts/comprobar.py --ejecutar      # y además ejecuta los 35 cuadernos y comprueba las cifras de la guía
 python scripts/comprobar.py --solo "Facsímil 07/02-coste-error-umbral.ipynb"    # solo ese cuaderno
+python scripts/comprobar_f13.py --ejecutar  # F13: ocho kits completos
 ```
 
-La comprobación falla si algún cuaderno no pasa la validación de `nbformat`, si le falta un bloque de la
+La comprobación de la edición 1.1 falla si algún cuaderno no pasa la validación de `nbformat`, si le falta un bloque de la
 plantilla, si su fecha o su versión no son los de la edición, si un ejercicio de «Pruébalo tú» no lleva pista, si
 una celda de código pasa de 45 líneas o si el código imprime una palabra sin tilde
 (`scripts/palabras_con_tilde.txt` lleva la lista). También si el índice de este README, la tabla de capítulos o

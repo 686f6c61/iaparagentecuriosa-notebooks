@@ -9,6 +9,7 @@ Los capítulos de cada facsímil están en scripts/libro.json, copiado del índi
 cada cuaderno se lee en su portada, igual que hace el índice del README. Solo necesita la biblioteca estándar.
 """
 import sys
+import json
 from pathlib import Path
 from urllib.parse import quote
 
@@ -41,7 +42,7 @@ def tabla():
     cubiertos = len(por_capitulo)
     out = [INI, "",
            "# Capítulos del libro y cuadernos", "",
-           f"El libro tiene doce facsímiles y {total} capítulos. Cada cuaderno de este repositorio se apoya en "
+           f"La edición 1.1 abarca doce facsímiles y {total} capítulos. Cada cuaderno de este repositorio se apoya en "
            "uno o varios, que su portada cita. Aquí está la vista inversa: para cada capítulo, qué cuaderno lo "
            f"practica. Sirve para elegir cuaderno por capítulo y para ver cuáles no tienen ninguno todavía "
            f"({total - cubiertos} de {total}). El cuaderno cero, [Antes de empezar]"
@@ -63,6 +64,17 @@ def tabla():
         for n, titulo in enumerate(v["capitulos"], start=1):
             web = f"{WEB}/fasciculo-{numero}/#capitulo-{n:02d}"
             out.append(f"| {n} | [{titulo}]({web}) | {_cuadernos(por_capitulo.get((f, n), []))} |")
+    f13 = sorted((RAIZ / "Facsímil 13").glob("*.ipynb"))
+    if f13:
+        out += ["", "## Facsímil 13 · Entrenamiento y adaptación", "",
+                "Los ocho capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.", "",
+                "| Capítulo | Título | Cuaderno |", "|---|---|---|"]
+        for p in f13:
+            n = int(p.name[:2])
+            fuente = json.loads(p.read_text(encoding="utf-8"))["cells"][0]["source"]
+            titulo = "".join(fuente).splitlines()[0].lstrip("# ")
+            out.append(f"| {n} | [{titulo}]({WEB}/fasciculo-13/#capitulo-{n:02d}) | "
+                       f"[Cuaderno](../{quote(p.relative_to(RAIZ).as_posix(), safe='/')}) |")
     return "\n".join(out) + "\n"
 
 

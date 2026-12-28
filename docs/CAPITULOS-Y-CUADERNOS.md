@@ -2,7 +2,7 @@
 
 # Capítulos del libro y cuadernos
 
-El libro tiene doce facsímiles y 113 capítulos. Cada cuaderno de este repositorio se apoya en uno o varios, que su portada cita. Aquí está la vista inversa: para cada capítulo, qué cuaderno lo practica. Sirve para elegir cuaderno por capítulo y para ver cuáles no tienen ninguno todavía (65 de 113). El cuaderno cero, [Antes de empezar](../00-antes-de-empezar.ipynb), no va con ningún capítulo: enseña a usar el resto.
+La edición 1.1 abarca doce facsímiles y 113 capítulos. Cada cuaderno de este repositorio se apoya en uno o varios, que su portada cita. Aquí está la vista inversa: para cada capítulo, qué cuaderno lo practica. Sirve para elegir cuaderno por capítulo y para ver cuáles no tienen ninguno todavía (65 de 113). El cuaderno cero, [Antes de empezar](../00-antes-de-empezar.ipynb), no va con ningún capítulo: enseña a usar el resto.
 
 | Facsímil | Capítulos | Con cuaderno | Cuadernos |
 |---|---|---|---|
@@ -191,3 +191,18 @@ El libro tiene doce facsímiles y 113 capítulos. Cada cuaderno de este reposito
 | 5 | [Razonamiento causal: de la correlación a la intervención](https://iaparagentecuriosa.com/fasciculo-12/#capitulo-05) | [Razonamiento causal: correlación no es causa](../Facs%C3%ADmil%2012/05-razonamiento-causal.ipynb) |
 | 6 | [Razonamiento no monótono y revisión de creencias](https://iaparagentecuriosa.com/fasciculo-12/#capitulo-06) | [Razonamiento no monótono: retractarse cuando llega un dato nuevo](../Facs%C3%ADmil%2012/06-razonamiento-no-monotono.ipynb) |
 | 7 | [Lo que deberías saber: lógica, conocimiento e incertidumbre](https://iaparagentecuriosa.com/fasciculo-12/#capitulo-07) | — |
+
+## Facsímil 13 · Entrenamiento y adaptación
+
+Los ocho capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.
+
+| Capítulo | Título | Cuaderno |
+|---|---|---|
+| 1 | [Antes de entrenar: datos, contrato y referencias](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-01) | [Cuaderno](../Facs%C3%ADmil%2013/01-contrato-experimento.ipynb) |
+| 2 | [Del texto a los lotes: tokenizador y contrato de entrenamiento](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-02) | [Cuaderno](../Facs%C3%ADmil%2013/02-tokenizador-lotes.ipynb) |
+| 3 | [Entrenar un micro-Transformer: del lote a la curva de aprendizaje](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-03) | [Cuaderno](../Facs%C3%ADmil%2013/03-micro-transformer.ipynb) |
+| 4 | [Checkpoints y una ejecución que se puede reanudar](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-04) | [Cuaderno](../Facs%C3%ADmil%2013/04-checkpoints-reanudacion.ipynb) |
+| 5 | [Adaptar un modelo: ajuste supervisado y LoRA](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-05) | [Cuaderno](../Facs%C3%ADmil%2013/05-sft-lora.ipynb) |
+| 6 | [Memoria, precisión y entrenamiento distribuido](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-06) | [Cuaderno](../Facs%C3%ADmil%2013/06-memoria-precision-distribuido.ipynb) |
+| 7 | [Sobreajuste, olvido y regresiones](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-07) | [Cuaderno](../Facs%C3%ADmil%2013/07-sobreajuste-olvido-regresiones.ipynb) |
+| 8 | [Lo que deberías saber: entrenamiento, adaptación y laboratorio integrador](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-08) | [Cuaderno](../Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) |

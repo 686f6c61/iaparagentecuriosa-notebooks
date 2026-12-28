@@ -1,0 +1,42 @@
+{
+  "01-contrato-experimento.ipynb": {
+    "notebook_sha256": "8c7f393e559860de9109d861c4d39df5316d15ffbffbf05b21564af1879aa5d5",
+    "kit_sha256": "0013e2e8242c89f2acdf650855977af2ea48f235fe209714f3bcdc3651462e12",
+    "cells": 13
+  },
+  "02-tokenizador-lotes.ipynb": {
+    "notebook_sha256": "961248d34930c69e9a012adc0f34e9d1f8a27489dc0f491e0037318dfafc5a9a",
+    "kit_sha256": "c3d983d3ff327403deec0330850bb986bdf4b1d04dd44a6f1f528fd37e9cc556",
+    "cells": 11
+  },
+  "03-micro-transformer.ipynb": {
+    "notebook_sha256": "a24520d9213e1788417c9f2f07c1b9b6853e6e2b380741a75e86077bde07c25a",
+    "kit_sha256": "f0210bad16cfe8ed44740a36aa35199f542a16312e6570b17f9d67678eb45c4c",
+    "cells": 15
+  },
+  "04-checkpoints-reanudacion.ipynb": {
+    "notebook_sha256": "cdb9e3fa22aebeea53047bda90430a910770d34ef460ceef0e237c281e7806fc",
+    "kit_sha256": "5004f5bb0ef897a515da8eb394b551262ca0a38f0c83483160b8a2237ee4d054",
+    "cells": 13
+  },
+  "05-sft-lora.ipynb": {
+    "notebook_sha256": "2eff855ce8c4fa9a9ef073f6dd8b355d5006e8698647ebe6ca9ba1c3880397e2",
+    "kit_sha256": "b13a0d7f3ab9132ef7b3e8da4e0116891e75489c16a1529094401158a0de8ad5",
+    "cells": 15
+  },
+  "06-memoria-precision-distribuido.ipynb": {
+    "notebook_sha256": "36974a5b6118ab3b4d5acd432736525d939adda45ae7ac62fae3e08734d74067",
+    "kit_sha256": "b9ab671737b9a35efc496ec589ce070e472ec78046cf2c182f68839923e78a93",
+    "cells": 15
+  },
+  "07-sobreajuste-olvido-regresiones.ipynb": {
+    "notebook_sha256": "bc09abd7955bbb9fcc15cf1671f5ffd522cab897f4dc9292ed2713d190c99ba3",
+    "kit_sha256": "2dabefc2531635c390eaf05102320319c28a4af459954ffdfebd0afcc3785490",
+    "cells": 15
+  },
+  "08-laboratorio-integrador.ipynb": {
+    "notebook_sha256": "e8c6ba27f0b07a5dd12986736f6e555af310d9b82a17d59d6bebb1658ed34a46",
+    "kit_sha256": "17875cab59dbaa8eaa37a1020d4feed69213c538878129ee11f7d3e1c4b4d35a",
+    "cells": 13
+  }
+}
