@@ -2,6 +2,10 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Extensión F14 · 28 de diciembre de 2026
+
+Doce cuadernos autocontenidos con el ZIP exacto del libro: datos horarios EIA-930, referencias estadísticas, modelos ML y neuronales, Chronos-Bolt mini, predicción jerárquica, anomalías y evaluación temporal. Se conserva la edición 1.1 y los ocho cuadernos F13. Los resultados con Chronos se pueden volver a puntuar sin pesos; para reproducir la inferencia real se ofrece una ruta explícita con revisión fijada.
+
 ## 1.1 · 12 de diciembre de 2026
 
 Los 34 cuadernos de la versión 1.0 pasaron por una auditoría completa: ejecución, corrección, cumplimiento de

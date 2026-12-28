@@ -27,7 +27,7 @@ pip install notebook
 jupyter notebook "Facsímil 07/02-coste-error-umbral.ipynb"
 ```
 
-`requirements.txt` reúne las dependencias de la edición 1.1 (F01–F12); F13 lleva su propia preparación fijada. Si solo vas a ejecutar alguno, instala solo
+`requirements.txt` reúne las dependencias de la edición 1.1 (F01–F12); F13 y F14 llevan su propia preparación fijada. Si solo vas a ejecutar alguno, instala solo
 los paquetes que declara su primera celda de código.
 
 **En los dos casos**, ejecuta las celdas de arriba abajo y en orden (en Colab: *Entorno de ejecución → Ejecutar
@@ -160,6 +160,24 @@ Cada cuaderno lleva incluido el ZIP exacto y verifica su SHA-256 antes de ejecut
 La serie F13 utiliza kits autocontenidos con huellas verificables. La comprobación de los 35 cuadernos de la edición 1.1 conserva su plantilla original; la comprobación específica de los ocho nuevos se realiza con `python scripts/comprobar_f13.py --ejecutar`.
 
 
+### Facsímil 14 · Series temporales y predicción
+
+- **Anatomía de una serie temporal** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/01-anatomia-serie.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/01-anatomia-serie.ipynb)) — 18 celdas
+- **Calidad del dato, frecuencia, calendarios y valores ausentes** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/02-calidad-tiempo.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/02-calidad-tiempo.ipynb)) — 18 celdas
+- **Tendencia, estacionalidad y descomposición** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/03-tendencia-estacionalidad.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/03-tendencia-estacionalidad.ipynb)) — 18 celdas
+- **Ventanas, variables exógenas y fuga de información** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb)) — 18 celdas
+- **Modelos clásicos: naïve, ETS, ARIMA y SARIMA** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/05-modelos-clasicos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/05-modelos-clasicos.ipynb)) — 18 celdas
+- **Machine learning: regresión y árboles de decisión** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/06-machine-learning.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/06-machine-learning.ipynb)) — 18 celdas
+- **Redes neuronales: LSTM, TCN y Transformers** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/07-redes-neuronales.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/07-redes-neuronales.ipynb)) — 18 celdas
+- **Modelos fundacionales: Chronos y comparación zero-shot** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/08-modelos-fundacionales.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/08-modelos-fundacionales.ipynb)) — 19 celdas
+- **Predicción multivariante y jerárquica** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/09-multivariante-jerarquica.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/09-multivariante-jerarquica.ipynb)) — 18 celdas
+- **Detección de anomalías y cambios de régimen** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/10-anomalias-regimen.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/10-anomalias-regimen.ipynb)) — 18 celdas
+- **Backtesting, intervalos de predicción, calibración y monitorización** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/11-evaluacion-monitorizacion.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/11-evaluacion-monitorizacion.ipynb)) — 19 celdas
+- **Laboratorio integrador: predicción eléctrica real a 24 horas** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb)) — 19 celdas
+
+Los doce laboratorios siguen el mismo contrato temporal sobre la demanda horaria de MISO e ISNE, EE. UU. (EIA-930). Los primeros once no incluyen la reserva de diciembre; el último verifica la congelación antes de volver a puntuar la evidencia. No necesitan GPU ni clave. La inferencia Chronos se puede volver a realizar con el checkpoint público fijado; los resultados archivados se verifican sin descargar pesos.
+
+
 ## Qué lleva cada cuaderno
 
 Los cuadernos de la edición 1.1 (F01–F12 y cuaderno cero) siguen esta plantilla:
@@ -172,11 +190,10 @@ Los cuadernos de la edición 1.1 (F01–F12 y cuaderno cero) siguen esta plantil
 4. **Errores comunes** y **Qué te llevas**.
 5. **Ficha.** Web, autor, fecha y versión.
 
-Los ocho cuadernos de F13 tienen su propia secuencia: preparar el kit, leer su código, ejecutarlo, interpretar la evidencia y realizar las pruebas.
+Los cuadernos de F13 y F14 tienen su propia secuencia: preparar el kit, leer su código, ejecutarlo, interpretar la evidencia y realizar las pruebas.
 
 Los términos técnicos que llegan del inglés (*tokens*, *logits*, *leakage*…) se explican la primera vez que
-aparecen en cada cuaderno. Ninguno necesita GPU, clave de API ni conexión a un modelo: todo se calcula en la
-máquina, y donde hace falta un modelo de lenguaje está simulado con reglas y el cuaderno lo dice. Las carpetas
+aparecen en cada cuaderno. Ninguno necesita GPU ni clave de API. En la edición 1.1 los modelos simulados están identificados; F13 entrena modelos pequeños reales. F14 utiliza series eléctricas reales y resultados de inferencia Chronos archivados y verificables offline; la reproducción de esa inferencia requiere descargar el modelo público fijado. Las carpetas
 **Facsímil NN** se corresponden con los fascículos del libro. El número del nombre de cada archivo es el del
 capítulo que ilustra a partir del facsímil 7; antes, es su posición en la carpeta (salvo
 `11-bucle-verificador`, que lleva el número de su capítulo). La web enlaza los cuadernos por su nombre, así que
@@ -202,6 +219,7 @@ python scripts/comprobar.py                 # formato, plantilla, pistas, enlace
 python scripts/comprobar.py --ejecutar      # y además ejecuta los 35 cuadernos y comprueba las cifras de la guía
 python scripts/comprobar.py --solo "Facsímil 07/02-coste-error-umbral.ipynb"    # solo ese cuaderno
 python scripts/comprobar_f13.py --ejecutar  # F13: ocho kits completos
+python scripts/comprobar_f14.py --ejecutar  # F14: doce kits completos
 ```
 
 La comprobación de la edición 1.1 falla si algún cuaderno no pasa la validación de `nbformat`, si le falta un bloque de la
