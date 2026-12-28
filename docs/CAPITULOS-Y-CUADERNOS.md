@@ -206,3 +206,22 @@ Los ocho capítulos de esta extensión tienen un cuaderno autónomo, cada uno co
 | 6 | [Memoria, precisión y entrenamiento distribuido](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-06) | [Cuaderno](../Facs%C3%ADmil%2013/06-memoria-precision-distribuido.ipynb) |
 | 7 | [Sobreajuste, olvido y regresiones](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-07) | [Cuaderno](../Facs%C3%ADmil%2013/07-sobreajuste-olvido-regresiones.ipynb) |
 | 8 | [Lo que deberías saber: entrenamiento, adaptación y laboratorio integrador](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-08) | [Cuaderno](../Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) |
+
+## Facsímil 14 · Series temporales y predicción
+
+Los doce capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.
+
+| Capítulo | Título | Cuaderno |
+|---|---|---|
+| 1 | [Anatomía de una serie temporal](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-01) | [Cuaderno](../Facs%C3%ADmil%2014/01-anatomia-serie.ipynb) |
+| 2 | [Calidad del dato, frecuencia, calendarios y valores ausentes](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-02) | [Cuaderno](../Facs%C3%ADmil%2014/02-calidad-tiempo.ipynb) |
+| 3 | [Tendencia, estacionalidad y descomposición](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-03) | [Cuaderno](../Facs%C3%ADmil%2014/03-tendencia-estacionalidad.ipynb) |
+| 4 | [Ventanas, variables exógenas y fuga de información](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-04) | [Cuaderno](../Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) |
+| 5 | [Modelos clásicos: naïve, ETS, ARIMA y SARIMA](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-05) | [Cuaderno](../Facs%C3%ADmil%2014/05-modelos-clasicos.ipynb) |
+| 6 | [Machine learning: regresión y árboles de decisión](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-06) | [Cuaderno](../Facs%C3%ADmil%2014/06-machine-learning.ipynb) |
+| 7 | [Redes neuronales: LSTM, TCN y Transformers](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-07) | [Cuaderno](../Facs%C3%ADmil%2014/07-redes-neuronales.ipynb) |
+| 8 | [Modelos fundacionales: Chronos y comparación zero-shot](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-08) | [Cuaderno](../Facs%C3%ADmil%2014/08-modelos-fundacionales.ipynb) |
+| 9 | [Predicción multivariante y jerárquica](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-09) | [Cuaderno](../Facs%C3%ADmil%2014/09-multivariante-jerarquica.ipynb) |
+| 10 | [Detección de anomalías y cambios de régimen](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-10) | [Cuaderno](../Facs%C3%ADmil%2014/10-anomalias-regimen.ipynb) |
+| 11 | [Backtesting, intervalos de predicción, calibración y monitorización](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-11) | [Cuaderno](../Facs%C3%ADmil%2014/11-evaluacion-monitorizacion.ipynb) |
+| 12 | [Laboratorio integrador: predicción eléctrica real a 24 horas](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-12) | [Cuaderno](../Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) |

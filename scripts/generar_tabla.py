@@ -64,16 +64,18 @@ def tabla():
         for n, titulo in enumerate(v["capitulos"], start=1):
             web = f"{WEB}/fasciculo-{numero}/#capitulo-{n:02d}"
             out.append(f"| {n} | [{titulo}]({web}) | {_cuadernos(por_capitulo.get((f, n), []))} |")
-    f13 = sorted((RAIZ / "Facsímil 13").glob("*.ipynb"))
-    if f13:
-        out += ["", "## Facsímil 13 · Entrenamiento y adaptación", "",
-                "Los ocho capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.", "",
+    for numero, titulo, cantidad in [(13, "Entrenamiento y adaptación", "ocho"), (14, "Series temporales y predicción", "doce")]:
+        notebooks = sorted((RAIZ / f"Facsímil {numero}").glob("*.ipynb"))
+        if not notebooks:
+            continue
+        out += ["", f"## Facsímil {numero} · {titulo}", "",
+                f"Los {cantidad} capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.", "",
                 "| Capítulo | Título | Cuaderno |", "|---|---|---|"]
-        for p in f13:
+        for p in notebooks:
             n = int(p.name[:2])
             fuente = json.loads(p.read_text(encoding="utf-8"))["cells"][0]["source"]
-            titulo = "".join(fuente).splitlines()[0].lstrip("# ")
-            out.append(f"| {n} | [{titulo}]({WEB}/fasciculo-13/#capitulo-{n:02d}) | "
+            titulo_c = "".join(fuente).splitlines()[0].lstrip("# ")
+            out.append(f"| {n} | [{titulo_c}]({WEB}/fasciculo-{numero}/#capitulo-{n:02d}) | "
                        f"[Cuaderno](../{quote(p.relative_to(RAIZ).as_posix(), safe='/')}) |")
     return "\n".join(out) + "\n"
 
