@@ -29,3 +29,18 @@ jobs:
         run: python scripts/comprobar.py
       - name: Ejecutar todos los cuadernos de arriba abajo y comprobar las cifras de la guía
         run: python scripts/comprobar.py --ejecutar --paralelismo 4
+
+  facsimil-13:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Entorno fijado de los kits F13 (CPU)
+        run: |
+          python -m pip install numpy==2.5.5 safetensors==0.8.0 matplotlib==3.11.2 nbformat
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+      - name: Validar y ejecutar los ocho cuadernos autónomos
+        run: python scripts/comprobar_f13.py --ejecutar
