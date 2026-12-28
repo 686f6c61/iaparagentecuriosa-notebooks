@@ -1127,7 +1127,7 @@ romper el hilo, pero conviene conservar la 12 y la comparación de escenarios.
   0,028; el acierto no se mueve (0,881 antes y después).
 - Con umbral 0,8 la recalibración cambia 77 de 800 decisiones (248 casos marcados sin calibrar frente a
   325 calibrados).
-- El Brier mejora de 0,0985 a 0,0896, y Platt se queda en ECE 0,036 frente al 0,028 de temperature
+- El Brier mejora de 0,0985 a aproximadamente `0,0896` (en macOS se obtuvo `0,0895`; el cuaderno exige una tolerancia absoluta de `0,0002` y que mejore), y Platt se queda en ECE 0,036 frente al 0,028 de temperature
   scaling: no siempre gana el método más flexible.
 - El árbol profundo calibra peor que el somero (ECE 0,092 con profundidad 8 y 0,147 sin límite, frente a
   0,019 con profundidad 2), y el ECE se mueve con el número de grupos: 0,092 con 5-15 y 0,100 con 20.
