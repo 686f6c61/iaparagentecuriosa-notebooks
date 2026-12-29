@@ -251,3 +251,30 @@ Los diecinueve capítulos de esta extensión tienen un cuaderno autónomo, cada 
 | 17 | [Evaluación y producción de sistemas generativos](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-17) | [Cuaderno](../Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) |
 | 18 | [Procedencia, autenticidad y derechos del contenido generado](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-18) | [Cuaderno](../Facs%C3%ADmil%2015/18-procedencia.ipynb) |
 | 19 | [Kit F15 C19: comparación y prueba independiente de un generador](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-19) | [Cuaderno](../Facs%C3%ADmil%2015/19-laboratorio-integrador.ipynb) |
+
+## Facsímil 16 · Aprendizaje sobre grafos y redes neuronales de grafos (GNN)
+
+Los veinte capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.
+
+| Capítulo | Título | Cuaderno |
+|---|---|---|
+| 1 | [Del dato aislado al grafo: contrato, nodos y relaciones](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-01) | [Cuaderno](../Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) |
+| 2 | [Teoría de grafos y representación matricial](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-02) | [Cuaderno](../Facs%C3%ADmil%2016/02-matrices-grafos.ipynb) |
+| 3 | [Centralidad, comunidades y algoritmos clásicos](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-03) | [Cuaderno](../Facs%C3%ADmil%2016/03-centralidad-comunidades.ipynb) |
+| 4 | [Embeddings de nodos: DeepWalk y node2vec](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-04) | [Cuaderno](../Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) |
+| 5 | [Message passing: aprender agregando vecinos](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-05) | [Cuaderno](../Facs%C3%ADmil%2016/05-message-passing.ipynb) |
+| 6 | [GCN desde cero: normalización y clasificación de nodos](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-06) | [Cuaderno](../Facs%C3%ADmil%2016/06-gcn.ipynb) |
+| 7 | [GraphSAGE: muestreo y aprendizaje inductivo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-07) | [Cuaderno](../Facs%C3%ADmil%2016/07-graphsage.ipynb) |
+| 8 | [GAT: atención sobre vecindarios](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-08) | [Cuaderno](../Facs%C3%ADmil%2016/08-gat.ipynb) |
+| 9 | [Clasificar nodos y predecir enlaces sin contaminar las particiones](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-09) | [Cuaderno](../Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) |
+| 10 | [Grafos heterogéneos y temporales](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-10) | [Cuaderno](../Facs%C3%ADmil%2016/10-heterogeneos-temporales.ipynb) |
+| 11 | [Recomendadores basados en grafos](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-11) | [Cuaderno](../Facs%C3%ADmil%2016/11-recomendadores.ipynb) |
+| 12 | [Graph Transformers: atención global, posiciones y escalabilidad](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-12) | [Cuaderno](../Facs%C3%ADmil%2016/12-graph-transformers.ipynb) |
+| 13 | [Grafos de conocimiento: triples, TransE y ComplEx](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-13) | [Cuaderno](../Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) |
+| 14 | [Aprendizaje autosupervisado: autoencoders y contraste sobre grafos](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-14) | [Cuaderno](../Facs%C3%ADmil%2016/14-autosupervisado.ipynb) |
+| 15 | [Clasificar grafos completos: pooling, readout y aplicaciones moleculares](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-15) | [Cuaderno](../Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) |
+| 16 | [Aprendizaje geométrico: simetrías, invariancia y equivarianza](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-16) | [Cuaderno](../Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) |
+| 17 | [Expresividad y límites: Weisfeiler–Lehman, oversmoothing y oversquashing](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-17) | [Cuaderno](../Facs%C3%ADmil%2016/17-expresividad-limites.ipynb) |
+| 18 | [Generación de grafos: modelos generativos y difusión discreta](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-18) | [Cuaderno](../Facs%C3%ADmil%2016/18-generacion-grafos.ipynb) |
+| 19 | [Evaluar grafos: fugas, escalabilidad, explicabilidad y criterios de entrega](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-19) | [Cuaderno](../Facs%C3%ADmil%2016/19-evaluacion-grafos.ipynb) |
+| 20 | [Lo que deberías saber: laboratorio integrador con HF//RADAR](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-20) | [Cuaderno](../Facs%C3%ADmil%2016/20-laboratorio-integrador.ipynb) |

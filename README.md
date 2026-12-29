@@ -27,7 +27,7 @@ pip install notebook
 jupyter notebook "Facsímil 07/02-coste-error-umbral.ipynb"
 ```
 
-`requirements.txt` reúne las dependencias de la edición 1.1 (F01–F12); F13 y F14 llevan su propia preparación fijada. Si solo vas a ejecutar alguno, instala solo
+`requirements.txt` reúne las dependencias de la edición 1.1 (F01–F12); F13–F16 llevan su propia preparación fijada. Si solo vas a ejecutar alguno, instala solo
 los paquetes que declara su primera celda de código.
 
 **En los dos casos**, ejecuta las celdas de arriba abajo y en orden (en Colab: *Entorno de ejecución → Ejecutar
@@ -204,6 +204,31 @@ Diecinueve cuadernos autónomos con el mismo ZIP verificable del libro. CPU, sin
 
 El código se ejecuta en CPU con dependencias fijadas y verifica la identidad de los kits. El capítulo 19 compara cuatro candidatos sin usar test para seleccionarlos; ninguno supera la puerta de entrega. C18 usa OpenSSL para el ejemplo didáctico de procedencia, no una certificación C2PA.
 
+### Facsímil 16 · Aprendizaje sobre grafos y redes neuronales de grafos (GNN)
+
+Veinte cuadernos autónomos con ZIP exacto, experimentos CPU, controles y figuras. Desde grafos clásicos hasta GNN, recomendación, generación y un integrador temporal sobre tres instantáneas de HF//RADAR. Se conserva el rechazo experimental de la entrega; nunca se selecciona con el corte de prueba.
+
+- **Del dato aislado al grafo: contrato, nodos y relaciones** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb)) — 18 celdas
+- **Teoría de grafos y representación matricial** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/02-matrices-grafos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/02-matrices-grafos.ipynb)) — 18 celdas
+- **Centralidad, comunidades y algoritmos clásicos** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/03-centralidad-comunidades.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/03-centralidad-comunidades.ipynb)) — 18 celdas
+- **Embeddings de nodos: DeepWalk y node2vec** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb)) — 18 celdas
+- **Message passing: aprender agregando vecinos** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/05-message-passing.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/05-message-passing.ipynb)) — 18 celdas
+- **GCN desde cero: normalización y clasificación de nodos** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/06-gcn.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/06-gcn.ipynb)) — 18 celdas
+- **GraphSAGE: muestreo y aprendizaje inductivo** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/07-graphsage.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/07-graphsage.ipynb)) — 18 celdas
+- **GAT: atención sobre vecindarios** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/08-gat.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/08-gat.ipynb)) — 18 celdas
+- **Clasificar nodos y predecir enlaces sin contaminar las particiones** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/09-tareas-grafos.ipynb)) — 18 celdas
+- **Grafos heterogéneos y temporales** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/10-heterogeneos-temporales.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/10-heterogeneos-temporales.ipynb)) — 18 celdas
+- **Recomendadores basados en grafos** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/11-recomendadores.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/11-recomendadores.ipynb)) — 18 celdas
+- **Graph Transformers: atención global, posiciones y escalabilidad** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/12-graph-transformers.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/12-graph-transformers.ipynb)) — 18 celdas
+- **Grafos de conocimiento: triples, TransE y ComplEx** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb)) — 18 celdas
+- **Aprendizaje autosupervisado: autoencoders y contraste sobre grafos** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/14-autosupervisado.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/14-autosupervisado.ipynb)) — 18 celdas
+- **Clasificar grafos completos: pooling, readout y aplicaciones moleculares** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb)) — 18 celdas
+- **Aprendizaje geométrico: simetrías, invariancia y equivarianza** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb)) — 18 celdas
+- **Expresividad y límites: Weisfeiler–Lehman, oversmoothing y oversquashing** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/17-expresividad-limites.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/17-expresividad-limites.ipynb)) — 18 celdas
+- **Generación de grafos: modelos generativos y difusión discreta** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/18-generacion-grafos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/18-generacion-grafos.ipynb)) — 18 celdas
+- **Evaluar grafos: fugas, escalabilidad, explicabilidad y criterios de entrega** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/19-evaluacion-grafos.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/19-evaluacion-grafos.ipynb)) — 18 celdas
+- **Lo que deberías saber: laboratorio integrador con HF//RADAR** ([abrir en Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/20-laboratorio-integrador.ipynb) · [descargar](https://raw.githubusercontent.com/686f6c61/iaparagentecuriosa-notebooks/main/Facs%C3%ADmil%2016/20-laboratorio-integrador.ipynb)) — 20 celdas
+
 ## Qué lleva cada cuaderno
 
 Los cuadernos de la edición 1.1 (F01–F12 y cuaderno cero) siguen esta plantilla:
@@ -216,7 +241,7 @@ Los cuadernos de la edición 1.1 (F01–F12 y cuaderno cero) siguen esta plantil
 4. **Errores comunes** y **Qué te llevas**.
 5. **Ficha.** Web, autor, fecha y versión.
 
-Los cuadernos de F13 y F14 tienen su propia secuencia: preparar el kit, leer su código, ejecutarlo, interpretar la evidencia y realizar las pruebas.
+Los cuadernos de F13–F16 tienen su propia secuencia: preparar el kit, leer su código, ejecutarlo, interpretar la evidencia y realizar las pruebas.
 
 Los términos técnicos que llegan del inglés (*tokens*, *logits*, *leakage*…) se explican la primera vez que
 aparecen en cada cuaderno. Ninguno necesita GPU ni clave de API. En la edición 1.1 los modelos simulados están identificados; F13 entrena modelos pequeños reales. F14 utiliza series eléctricas reales y resultados de inferencia Chronos archivados y verificables offline; la reproducción de esa inferencia requiere descargar el modelo público fijado. Las carpetas
@@ -247,8 +272,7 @@ python scripts/comprobar.py --solo "Facsímil 07/02-coste-error-umbral.ipynb"   
 python scripts/comprobar_f13.py --ejecutar  # F13: ocho kits completos
 python scripts/comprobar_f14.py --ejecutar  # F14: doce kits completos
 python scripts/comprobar_f15.py --ejecutar  # F15: diecinueve kits completos
-python scripts/comprobar_f15.py --ejecutar  # F15: diecinueve kits completos
-python scripts/comprobar_f15.py --ejecutar  # F15: diecinueve kits completos
+python scripts/comprobar_f16.py --ejecutar  # F16: veinte kits completos
 ```
 
 La comprobación de la edición 1.1 falla si algún cuaderno no pasa la validación de `nbformat`, si le falta un bloque de la
