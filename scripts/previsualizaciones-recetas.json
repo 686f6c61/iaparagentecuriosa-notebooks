@@ -1,0 +1,584 @@
+{
+  "Facsímil 13/01-contrato-experimento.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Tres baselines sobre validación",
+    "unit": "NLL (nats por token)",
+    "rows": [
+      [
+        "Uniforme",
+        "metrics.uniform.nll_nats"
+      ],
+      [
+        "Unigrama",
+        "metrics.unigram.nll_nats"
+      ],
+      [
+        "Bigrama",
+        "metrics.bigram.nll_nats"
+      ]
+    ]
+  },
+  "Facsímil 13/02-tokenizador-lotes.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/manifest.json"
+    ],
+    "caption": "El truncado pierde objetivos",
+    "unit": "Tokens objetivo en validación",
+    "rows": [
+      [
+        "Contexto 80",
+        "splits.val.targets"
+      ],
+      [
+        "Contexto 64",
+        "control_truncate_64.targets"
+      ]
+    ]
+  },
+  "Facsímil 13/03-micro-transformer.ipynb": {
+    "mode": "lines",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Entrenamiento de un micro-Transformer",
+    "unit": "NLL (nats por token)",
+    "array": "curves",
+    "x": "step",
+    "series": [
+      [
+        "Train",
+        "train_eval.nll_nats"
+      ],
+      [
+        "Validación",
+        "val.nll_nats"
+      ]
+    ]
+  },
+  "Facsímil 13/04-checkpoints-reanudacion.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "¿Reanudar o cargar solo pesos?",
+    "unit": "Diferencia máxima absoluta de pesos",
+    "rows": [
+      [
+        "Reanudación completa",
+        "continuity.weights_max_abs"
+      ],
+      [
+        "Solo pesos (control)",
+        "invalid_weights_only.weights_max_abs"
+      ]
+    ]
+  },
+  "Facsímil 13/05-sft-lora.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Coste en la tarea original",
+    "unit": "NLL (nats por token) · validación",
+    "rows": [
+      [
+        "Base",
+        "base.final.original.nll"
+      ],
+      [
+        "Ajuste completo",
+        "full.final.original.nll"
+      ],
+      [
+        "LoRA",
+        "lora.final.original.nll"
+      ]
+    ]
+  },
+  "Facsímil 13/06-memoria-precision-distribuido.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Memoria de tensores nombrados",
+    "unit": "Bytes después del paso AdamW",
+    "rows": [
+      [
+        "Full FP32",
+        "memory.full_fp32.after_step.named_tensor_bytes"
+      ],
+      [
+        "LoRA FP32",
+        "memory.lora_fp32.after_step.named_tensor_bytes"
+      ]
+    ]
+  },
+  "Facsímil 13/07-sobreajuste-olvido-regresiones.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-2.svg"
+    ]
+  },
+  "Facsímil 13/08-laboratorio-integrador.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/report.json"
+    ],
+    "caption": "Prueba del candidato congelado",
+    "unit": "NLL (nats por token) · test",
+    "rows": [
+      [
+        "Corpus original",
+        "original.nll"
+      ],
+      [
+        "Nueva tarea",
+        "task.nll"
+      ]
+    ]
+  },
+  "Facsímil 14/04-ventanas-fuga.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Ventanas disponibles y control de fuga",
+    "unit": "MAE (MW) · holdout interno",
+    "rows": [
+      [
+        "lag24",
+        "metrics.lag24.mae_mw"
+      ],
+      [
+        "lag168",
+        "metrics.lag168.mae_mw"
+      ],
+      [
+        "Lineal causal",
+        "metrics.causal_linear.mae_mw"
+      ],
+      [
+        "Fuga (no elegible)",
+        "metrics.invalid_observed_target_feature.mae_mw"
+      ]
+    ]
+  },
+  "Facsímil 14/05-modelos-clasicos.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Pronósticos clásicos",
+    "unit": "MAE (MW) · validación",
+    "rows": [
+      [
+        "lag24",
+        "models.lag24.metrics.mae_mw"
+      ],
+      [
+        "lag168",
+        "models.lag168.metrics.mae_mw"
+      ],
+      [
+        "ets",
+        "models.ets.metrics.mae_mw"
+      ],
+      [
+        "arima",
+        "models.arima.metrics.mae_mw"
+      ],
+      [
+        "sarima",
+        "models.sarima.metrics.mae_mw"
+      ]
+    ]
+  },
+  "Facsímil 14/06-machine-learning.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Modelos de ML supervisado",
+    "unit": "MAE (MW) · validación",
+    "rows": [
+      [
+        "lag24",
+        "models.lag24.metrics.mae_mw"
+      ],
+      [
+        "lag168",
+        "models.lag168.metrics.mae_mw"
+      ],
+      [
+        "ridge-direct",
+        "models.ridge-direct.metrics.mae_mw"
+      ],
+      [
+        "trees-direct",
+        "models.trees-direct.metrics.mae_mw"
+      ]
+    ]
+  },
+  "Facsímil 14/07-redes-neuronales.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Redes temporales",
+    "unit": "MAE (MW) · validación",
+    "rows": [
+      [
+        "lag24",
+        "models.lag24.mae_mw"
+      ],
+      [
+        "lag168",
+        "models.lag168.mae_mw"
+      ],
+      [
+        "lstm",
+        "models.lstm.mae_mw"
+      ],
+      [
+        "tcn",
+        "models.tcn.mae_mw"
+      ],
+      [
+        "transformer",
+        "models.transformer.mae_mw"
+      ]
+    ]
+  },
+  "Facsímil 14/08-modelos-fundacionales.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Chronos-Bolt Mini y baselines",
+    "unit": "MAE (MW) · validación",
+    "rows": [
+      [
+        "lag24",
+        "models.lag24.mae_mw"
+      ],
+      [
+        "lag168",
+        "models.lag168.mae_mw"
+      ],
+      [
+        "chronos-bolt-mini",
+        "models.chronos-bolt-mini.mae_mw"
+      ]
+    ]
+  },
+  "Facsímil 14/09-multivariante-jerarquica.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-2.svg"
+    ]
+  },
+  "Facsímil 14/10-anomalias-regimen.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-2.svg"
+    ]
+  },
+  "Facsímil 14/11-evaluacion-monitorizacion.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/svg11c.svg"
+    ]
+  },
+  "Facsímil 14/12-laboratorio-integrador.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/svg12d.svg"
+    ]
+  },
+  "Facsímil 15/01-generar-distribuciones.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 15/02-datos-contrato.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 15/03-espacios-latentes.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 15/04-gan-autoregresivos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 15/05-difusion-forward.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/images.svg"
+    ]
+  },
+  "Facsímil 15/06-denoiser-unet.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/samples.svg"
+    ]
+  },
+  "Facsímil 15/07-sampling.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/samples.svg"
+    ]
+  },
+  "Facsímil 15/10-dit.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/samples.svg"
+    ]
+  },
+  "Facsímil 15/11-flow-matching.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 15/12-pocos-pasos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 15/13-edicion.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 15/14-video.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/contact.svg"
+    ]
+  },
+  "Facsímil 15/15-audio.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/spectrogram.svg"
+    ]
+  },
+  "Facsímil 15/16-generacion-3d.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/views.svg"
+    ]
+  },
+  "Facsímil 15/19-laboratorio-integrador.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/svg19c.svg"
+    ]
+  },
+  "Facsímil 15/17-evaluacion-produccion.ipynb": {
+    "mode": "bars",
+    "sources": [
+      "output/metrics.json"
+    ],
+    "caption": "Control de copias: alertas detectadas",
+    "unit": "Imágenes de control (72 por clase)",
+    "rows": [
+      [
+        "Copias exactas",
+        "calibration.exact_alerts"
+      ],
+      [
+        "Copias cercanas",
+        "calibration.near_alerts"
+      ],
+      [
+        "Falsas alarmas audit.",
+        "calibration.false_alerts_audit"
+      ]
+    ]
+  },
+  "Facsímil 15/18-procedencia.ipynb": {
+    "mode": "png",
+    "sources": [
+      "output/original.png",
+      "output/crop.png",
+      "output/tampered.png"
+    ],
+    "labels": [
+      "Original",
+      "Recorte",
+      "Manipulada"
+    ],
+    "caption": "Original, recorte y versión manipulada del laboratorio"
+  },
+  "Facsímil 16/01-del-dato-al-grafo.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 16/02-matrices-grafos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 16/03-centralidad-comunidades.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 16/04-embeddings-nodos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 16/09-tareas-grafos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 16/10-heterogeneos-temporales.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 16/11-recomendadores.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-b.svg"
+    ]
+  },
+  "Facsímil 16/12-graph-transformers.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-a.svg"
+    ]
+  },
+  "Facsímil 16/13-grafos-conocimiento.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/resultados.svg"
+    ]
+  },
+  "Facsímil 16/14-autosupervisado.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/resultados.svg"
+    ]
+  },
+  "Facsímil 16/15-clasificacion-grafos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/resultados.svg"
+    ]
+  },
+  "Facsímil 16/16-geometria-equivarianza.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/schema.svg"
+    ]
+  },
+  "Facsímil 16/17-expresividad-limites.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/schema.svg"
+    ]
+  },
+  "Facsímil 16/18-generacion-grafos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/schema.svg"
+    ]
+  },
+  "Facsímil 16/19-evaluacion-grafos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-temporal.svg"
+    ]
+  },
+  "Facsímil 16/20-laboratorio-integrador.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-test.svg"
+    ]
+  },
+  "Facsímil 19/01-generativos-discriminativos.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/02-conjuntas-condicionales.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-03.svg"
+    ]
+  },
+  "Facsímil 19/05-prior-map.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/11-em.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/13-eliminacion-exacta.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/17-monte-carlo.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/19-hmc-nuts.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 19/20-variacional.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/21-ppl-sbc.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 19/22-laboratorio-integrador.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-05.svg"
+    ]
+  }
+}

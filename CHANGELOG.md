@@ -2,6 +2,14 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Vistas previas del catálogo completo · 29 de diciembre de 2026
+
+Los 152 cuadernos (incluido el cero) tienen ahora una vista clicable en el README.
+Se añaden 117 tarjetas WebP de F13–F19 obtenidas de sus propios ZIP: figuras originales,
+imágenes de procedencia o gráficos derivados de los resultados archivados. Se conservan
+las 35 capturas anteriores; el comprobador rechaza ausencias, fuentes duplicadas y vistas
+desactualizadas. Los cuadernos, kits y resultados no cambian.
+
 ## Documentación del catálogo completo · 29 de diciembre de 2026
 
 Índice y tabla de capítulos completos autogenerados desde los cuadernos, sus portadas y kits exactos.

@@ -121,6 +121,9 @@ def resolver(nombre):
         for sufijo in (".ipynb", ""):
             ruta = (base / (nombre + sufijo)).resolve()
             if ruta.is_file():
+                if ruta not in {p.resolve() for p in generar_readme.rutas()}:
+                    raise SystemExit("--solo admite cuadernos de la edición 1.1. "
+                                     "Para kits autónomos usa scripts/generar_previsualizaciones.py.")
                 return ruta
     parecidos = [p for p in generar_readme.rutas() if p.name == nombre or p.stem == nombre]
     if len(parecidos) == 1:

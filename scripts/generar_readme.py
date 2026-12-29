@@ -5,7 +5,7 @@ Uso:
   python scripts/generar_readme.py           reescribe el índice del README (lo que hay entre las marcas)
   python scripts/generar_readme.py --check   sale con error si el README no coincide con los cuadernos
 
-Los cuadernos de la edición 1.1 conservan sus imágenes. Las series autónomas se descubren de sus
+Los cuadernos de la edición 1.1 conservan sus imágenes. Las series autónomas tienen vistas de evidencia y se descubren de sus
 manifiestos y jobs de CI: los requisitos se leen del ZIP incorporado, no de una lista manual.
 
 Solo necesita la biblioteca estándar. El resto del README se escribe a mano.
@@ -176,17 +176,24 @@ def sin_miniatura():
     return [(d["ruta"], miniatura(d)) for d in map(leer, rutas()) if not miniatura(d).is_file()]
 
 
-def vista_previa(d):
+def vista_previa(d, previews=None):
     """La imagen de un cuaderno, reducida y enlazada a la entera. Tres entran en cada fila, alineadas por arriba."""
+    if d.get("autonomo"):
+        if previews is None or d["ruta"] not in previews:
+            raise ValueError(f"{d['ruta']}: falta vista de evidencia; ejecuta generar_previsualizaciones.py")
+        p = previews[d["ruta"]]
+        alt = html.escape(f"{d['titulo']} — {p['caption']} (evidencia del kit)", quote=True)
+        return (f'<a href="{quote(p["image"], safe="/")}"><img src="{quote(p["thumbnail"], safe="/")}" '
+                f'width="32%" align="top" alt="{alt}"></a>')
     nombre = quote(Path(d["ruta"]).stem)
     titulo = html.escape(d["titulo"].replace("\\*", "*"), quote=True)
     return (f'<a href="docs/img/{nombre}.webp"><img src="docs/img/min/{nombre}.webp" width="32%" align="top" '
             f'alt="{titulo} (cómo se ve al abrirlo y las figuras que dibuja)"></a>')
 
 
-def tira(grupo):
+def tira(grupo, previews=None):
     """Las vistas previas de los cuadernos de un facsímil, en una fila debajo de su lista."""
-    return ["", " ".join(vista_previa(d) for d in grupo)] if grupo else []
+    return ["", " ".join(vista_previa(d, previews) for d in grupo)] if grupo else []
 
 
 def leer_autonomo(ruta, raiz=RAIZ):
@@ -302,6 +309,8 @@ def resumen(cuadernos, biblioteca):
 
 def indice():
     cuadernos, biblioteca = inventario()
+    previews = json.loads((RAIZ / "scripts/previsualizaciones-manifest.json").read_text())
+
     vinculados, autonomos, total, cubiertos = resumen(cuadernos, biblioteca)
     out = [INI, "",
            f"**{vinculados} cuadernos vinculados a los {len(biblioteca)} fascículos "
@@ -310,8 +319,10 @@ def indice():
            f"{autonomos} cuadernos son kits autónomos. Consulta la "
            "[correspondencia completa de capítulos](docs/CAPITULOS-Y-CUADERNOS.md).", "",
            "El índice incluye celdas, capítulos y dependencias reales; en los kits autónomos las versiones "
-           "se leen del ZIP incorporado, no de una lista manual. Las duraciones y vistas previas históricas "
-           "corresponden solo a la edición 1.1. Los kits nuevos generan su evidencia al ejecutarse.", "",
+           "se leen del ZIP incorporado, no de una lista manual. Las duraciones y capturas históricas "
+           "corresponden a la edición 1.1; las tarjetas de los kits autónomos muestran una figura "
+           "original o un gráfico derivado de métricas archivadas. Pulsa una imagen para verla a tamaño completo. "
+           "Los resultados son evidencia de referencia, no promesas de una nueva ejecución.", "",
            "| Fascículo | Capítulos | Con cuaderno | Cuadernos en este índice |",
            "|---|---:|---:|---:|"]
     for f, v in biblioteca.items():
@@ -330,9 +341,8 @@ def indice():
         if not ds[0]["autonomo"] and f and any(d["nombre_facsimil"] != biblioteca[f]["nombre"] for d in ds):
             raise ValueError(f"{f}: el título de la portada no concuerda con el índice")
         out.extend(entrada(d) for d in ds)
-        if not ds[0]["autonomo"]:
-            out += tira(ds)
-        else:
+        out += tira(ds, previews)
+        if ds[0]["autonomo"]:
             out += ["", f"Kit exacto y verificación SHA-256 en cada cuaderno. "
                     f"[Guía de prácticas](docs/GUIA-LABORATORIOS.md#facsimil-{f[-2:]}). "
                     f"Valida y ejecuta la serie con `python scripts/comprobar_f{int(f[-2:])}.py --ejecutar`."]
@@ -354,6 +364,8 @@ def problemas():
             for url in (enlace_colab(d["ruta"]), f"https://raw.githubusercontent.com/{REPO}/main/{rel}"):
                 if texto.count(url + ")") != 1:
                     return [f"{d['ruta']}: enlace ausente o duplicado"]
+        import generar_previsualizaciones
+        generar_previsualizaciones.process(RAIZ)
         faltan = [f"falta {m.relative_to(RAIZ)}, la vista previa de «{rel}» en el índice: se escribe con  "
                   f"python scripts/generar_imagenes.py --solo {rel}" for rel, m in sin_miniatura()]
     except (ValueError, OSError, KeyError, IndexError, TypeError, SyntaxError, zipfile.BadZipFile) as e:
