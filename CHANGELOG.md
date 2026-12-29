@@ -2,6 +2,10 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Extensión F18 · 29 de diciembre de 2026
+
+Dieciocho cuadernos autónomos con el ZIP exacto: riesgo, capacidad, regresión, regularización, árboles, ensembles, kernels, clustering, PCA, selección, cambio de distribución e incertidumbre. Integrador de clasificación de incidencias sintéticas con recibo previo a prueba y solo candidato congelado más referencia fija. Los resultados no acreditan un sistema de producción.
+
 ## Extensión F17 · 29 de diciembre de 2026
 
 Dieciocho cuadernos autocontenidos con el ZIP exacto del libro: optimización continua y discreta, solvers, recursos de IA, decisiones bajo incertidumbre, objetivos múltiples y aprendizaje orientado a decisiones. El integrador separa ajuste/validación y prueba por fases, congela un recibo verificable en disco y evalúa únicamente la política seleccionada y una referencia fija. Los datos son sintéticos; no representan costes ni SLA reales.

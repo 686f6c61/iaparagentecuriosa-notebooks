@@ -1,0 +1,92 @@
+{
+  "01-seleccion.ipynb": {
+    "notebook_sha256": "a34a287838fac1c82add64a4686e0cb694067460da4ba4f6fa73703765f7548e",
+    "kit_sha256": "aaf7d1a12e39a486f25807c091d96653449a11fcf76c18bf289b3579eac404e6",
+    "cells": 19
+  },
+  "02-riesgo-concentracion.ipynb": {
+    "notebook_sha256": "877c1962750c2563ace6162b8c76007769fddfb1ef50ebc63143e8aa29535972",
+    "kit_sha256": "949ddf82b619478dee4c5b716259379c132e2b7f2cb9269a5e05ba32f932fca9",
+    "cells": 19
+  },
+  "03-capacidad-vc.ipynb": {
+    "notebook_sha256": "17f38e5d958c8591bf9c634734db5d3ecfbbf23049468d2467f89859a72b5d7f",
+    "kit_sha256": "fb59eb82a3b4f26f1a9ff31e87283fe4111fa3b37694b2fa334df357b7f05680",
+    "cells": 19
+  },
+  "04-sesgo-varianza.ipynb": {
+    "notebook_sha256": "eb9b0b7127ccea879af100590394ca16284ab7ddace9d55d3f959a87c9bd334e",
+    "kit_sha256": "9aafb070adf11c487b160335ed92b166830dea59a3d338e8324a5daabf1fad3f",
+    "cells": 19
+  },
+  "05-regresion-lineal.ipynb": {
+    "notebook_sha256": "eba8f81f4e6873019112f085465d6793b7f5cb70b3ffb660e73f0307a87b1470",
+    "kit_sha256": "373323f659322e794fc349f1c55fc0f0f55cb395bf321f151dedf79356e6cd70",
+    "cells": 19
+  },
+  "06-regularizacion.ipynb": {
+    "notebook_sha256": "097fd116acaa25c91b432d2b56841073177847806d9098c899df6a151f0cb9de",
+    "kit_sha256": "a4f7fccc542a7f3f9d52a761a9466eab67f307dbb6c8571343071bdaed38db20",
+    "cells": 19
+  },
+  "07-logistica.ipynb": {
+    "notebook_sha256": "26e633d5287c2806ec2d64667ea0ffe8bae75457904ffa75f6fd5a15bb0204bc",
+    "kit_sha256": "357ab5e9256ed3ff68df14e1f78b912e926c9ca1707e8f7daea3c4a2382aef97",
+    "cells": 19
+  },
+  "08-vecinos.ipynb": {
+    "notebook_sha256": "7326ca0ca087a6056da742720508e1f5e6d055e1a2e7ad31e47241ffb0e500d7",
+    "kit_sha256": "d3a7a4ef90265782f5649983a38728de79badfdacd1c8bb8f8b72e669aee822c",
+    "cells": 19
+  },
+  "09-arboles.ipynb": {
+    "notebook_sha256": "d56f7128791c92b7a3d4abaaabdf7465391204e8171679ea27f9e0650d176bf3",
+    "kit_sha256": "74515b2767c63c4787e7f6e226d52c28e2696c91263a2a8371f4981fde01bdee",
+    "cells": 19
+  },
+  "10-bagging.ipynb": {
+    "notebook_sha256": "60433af738617f262ba6c97ea93f772a4fa07a4c2def56977a5fadce84187902",
+    "kit_sha256": "6ede9d9e32fcf4c192421284ae715b63985cf488167e22f1c35452c142a70f8c",
+    "cells": 19
+  },
+  "11-boosting.ipynb": {
+    "notebook_sha256": "1111f7d5c651ad2caeb2fbd3701b41dabd1f9a3fba38ffb0008aacb6bf6d5f57",
+    "kit_sha256": "4a6b7f03bed347dc1f3357d06a9864d26a7216a67339e87f0658e010a95e2251",
+    "cells": 19
+  },
+  "12-kernels-svm.ipynb": {
+    "notebook_sha256": "50669643ebf7fcda89f60944b89ad2693939ab95a036a976137ea16439b32ec2",
+    "kit_sha256": "c8875f7cee6aa2293210c479bc56758b6ace8dc77b06e6246a9ab0e92120a55f",
+    "cells": 19
+  },
+  "13-clustering.ipynb": {
+    "notebook_sha256": "22ec9439bb8bc5427450e9450445b63a71cf1ec63e3b02eeb9ec9b40680af40e",
+    "kit_sha256": "13fdfd6aa38c3f861b7ed856ff165789ce2be7fae5417c27d14378f1fae4bbda",
+    "cells": 19
+  },
+  "14-pca.ipynb": {
+    "notebook_sha256": "eca421ea2a5131b80dc24d46ab5deb00c0bf4acebe9c060c3834c10e6bbe55c5",
+    "kit_sha256": "dc212ba519e207719046fc65435c2f5f49f64371f59b84a7998719fb20b95074",
+    "cells": 19
+  },
+  "15-seleccion-modelos.ipynb": {
+    "notebook_sha256": "7b873a0ff0d7cd4c6d47ece63058a1d76fb9750d0ebd83105d5d3325201074da",
+    "kit_sha256": "0cfa24694d46b9f2812b2bce39cf3497383a288bf93d4289bd1e2931a2f6064f",
+    "cells": 19
+  },
+  "16-shift.ipynb": {
+    "notebook_sha256": "30bdae8c22774ee3b4663defd5b9b518599792230c9084bdb30181d71886cae7",
+    "kit_sha256": "0c264889abed4fc171718f00c6f5cbaf70b286a7437b2a180942e853ed6ab7ce",
+    "cells": 19
+  },
+  "17-incertidumbre.ipynb": {
+    "notebook_sha256": "2c34c1b75d083d910889ea910897b05cdb9369efd368ad55ca6460d0e5b11d04",
+    "kit_sha256": "c47a48e4029d546e6baf32b3801e220ee540581e0d3b7322ce891c26ebbfea61",
+    "cells": 19
+  },
+  "18-laboratorio-integrador.ipynb": {
+    "notebook_sha256": "97c565b124d110b8a415e9a1d58ec04e974773566c40ae18bcfa6c5ec55392a5",
+    "kit_sha256": "78bbe72a29beafff638c01528b3975737ad2fec21c7316208c67433b7f1a013c",
+    "cells": 22
+  }
+}
