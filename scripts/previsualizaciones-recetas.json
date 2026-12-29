@@ -580,5 +580,131 @@
     "sources": [
       "output/figure-05.svg"
     ]
+  },
+  "Facsímil 20/01-predecir-intervenir.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/04-dseparacion-ajuste.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/05-identificacion.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/06-aleatorizacion.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/07-potencia.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/08-ab-testing.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/09-factoriales-cluster.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/11-propensity.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/12-matching-weighting.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/13-aipw-dml.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/15-instrumentales.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/16-discontinuidad.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/17-diferencias-diferencias.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/18-control-sintetico.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/19-mediacion-frontdoor.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/20-longitudinal.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/21-sensibilidad.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/22-transportabilidad.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
+  },
+  "Facsímil 20/23-off-policy.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-01.svg"
+    ]
+  },
+  "Facsímil 20/24-laboratorio-integrador.ipynb": {
+    "mode": "svg",
+    "sources": [
+      "output/figure-02.svg"
+    ]
   }
 }

@@ -1,0 +1,122 @@
+{
+  "01-predecir-intervenir.ipynb": {
+    "notebook_sha256": "5657143679159dc98a7d132bc7c7810c231052fcba9326e213683881efd75041",
+    "kit_sha256": "8db7eccbe0826304d299503d3e6ee265cc58ce01080e2647ffea42f45166ba83",
+    "cells": 19
+  },
+  "02-resultados-potenciales.ipynb": {
+    "notebook_sha256": "d7bc25e3d2d1589cc93ab811c39b2d912701f75ec16616d3bc62c4f843a61149",
+    "kit_sha256": "3bf279e7afaf4e3004af643354a482fabce9e957d0ac04f4763a7d21b88c3256",
+    "cells": 19
+  },
+  "03-dag-scm-do.ipynb": {
+    "notebook_sha256": "7dc583f4a6f21d679b9a7b54e5eb716d00dda9867660d8eff506eea40db440e7",
+    "kit_sha256": "d206ad68d83acaf79e3afb5ce8e1b06a21a18a574ba2cea733a75a8f48d22ab6",
+    "cells": 19
+  },
+  "04-dseparacion-ajuste.ipynb": {
+    "notebook_sha256": "443bfa540c9a71ffa558931390bf5fa3a0ac620a555251286b858808052cfe02",
+    "kit_sha256": "0baaf25cc61ac096fd66a018bca49a1dcf24cc6cc157c5b6799e973571c4d31e",
+    "cells": 19
+  },
+  "05-identificacion.ipynb": {
+    "notebook_sha256": "3b3057a8d07cb8691ddbe929142aa39501e6c8d2ff33208391a19635d9c9bf1e",
+    "kit_sha256": "25118ab2fdbd897ba44b8d5a0157e97bb2bb47ec71333712b267da7a0e1170aa",
+    "cells": 19
+  },
+  "06-aleatorizacion.ipynb": {
+    "notebook_sha256": "ce65a1b87066cf5d2c8a692ea5669813dac486fdba758f0d02b95f394ee22e38",
+    "kit_sha256": "845a14af99976b1c1f8403aad1e509bc8c5fc604dcd6d19aa1e97048c1bcd930",
+    "cells": 19
+  },
+  "07-potencia.ipynb": {
+    "notebook_sha256": "7a5e663a9e561647fa06492e757793134d85975399130e20d1b55d9d8c50bace",
+    "kit_sha256": "189663ee595c22572850220d92de343fd1af6198229b7587f241b223435dba38",
+    "cells": 19
+  },
+  "08-ab-testing.ipynb": {
+    "notebook_sha256": "18798bbb50ca0bd985be650950ba5f46a60ac72f7336b08c205f136bf8b4f140",
+    "kit_sha256": "6ac8248289a209b7ea1aee0a169ef50090f8a1b1b6abfffe674f7f31c02144db",
+    "cells": 19
+  },
+  "09-factoriales-cluster.ipynb": {
+    "notebook_sha256": "e723a9c2d855057f9a9e43416ef9e98db78483142fab2dd53079b8d8b28e65b1",
+    "kit_sha256": "5f3e623395c7fdc9b0326f91f329c38fd7f2a46fce6dcb0d4117675fbda41590",
+    "cells": 19
+  },
+  "10-gformula.ipynb": {
+    "notebook_sha256": "f9eb7e02f01c1f29b657d7a75e3b0571df36e351594d36440cc0681fe5be7166",
+    "kit_sha256": "94ac44680a951cca3d99f8e25d394d128d6113973bd70111b8033fb3948b3bc5",
+    "cells": 19
+  },
+  "11-propensity.ipynb": {
+    "notebook_sha256": "a64ca62d6d06cfc63f64cc31c741dce982f543860f9da83e7d228068e388cf5d",
+    "kit_sha256": "036cae3b00a18043b56393d8d79b5c9d66ee382c20c41aa63644ce9c17398582",
+    "cells": 19
+  },
+  "12-matching-weighting.ipynb": {
+    "notebook_sha256": "d9f3d34e119cca3498877b2f84d15aae168a7e61fd1200d5963dd6fc9c70ed70",
+    "kit_sha256": "9d44638b2c799a32e0bef8a55e137fbe0cc708a16029f479ed01dbac53628e71",
+    "cells": 19
+  },
+  "13-aipw-dml.ipynb": {
+    "notebook_sha256": "dfc2047a0a982795ebe1a1db326d61aa0b31b25075c7ab289194420f14d67266",
+    "kit_sha256": "b7661a8d1b884010a889b05d5fa8fc5fac15047977103995eb98b1f49e4984ef",
+    "cells": 19
+  },
+  "14-uplift-heterogeneidad.ipynb": {
+    "notebook_sha256": "6d410d287bbc7fc0435c3307c55deab8d33b3cccc02f0139fcdf71a8dee2ba40",
+    "kit_sha256": "c34fa059ac02e0834c1732d4ab005fc8bb62ea4d15418a41037210424755838e",
+    "cells": 19
+  },
+  "15-instrumentales.ipynb": {
+    "notebook_sha256": "122e5531e3d4f4ac2d69933d398fe3d0f523631fa9d963063679a1dfdd30aed2",
+    "kit_sha256": "978bbdcd56658c7c05205ff9c1f9456c03c1186c49ceed73e61794d92e697a44",
+    "cells": 19
+  },
+  "16-discontinuidad.ipynb": {
+    "notebook_sha256": "c48d03e3c8af85a1d2a601c39086312d1059994cd7eb4080ea3139ba9582661a",
+    "kit_sha256": "18c76fe841eed66b27513d96cccf741c046745e777d2ecabc230466b9ce54209",
+    "cells": 19
+  },
+  "17-diferencias-diferencias.ipynb": {
+    "notebook_sha256": "2bc70cccfae79ea78ee8c07aff635021dd780fb2e093b2ba54110acbe1603021",
+    "kit_sha256": "31e24fa938b22c088daef1af3b1eee5d01a244ebad434486e273ac8f81d5dd14",
+    "cells": 19
+  },
+  "18-control-sintetico.ipynb": {
+    "notebook_sha256": "ea2b8c4ab1deeba7f4cd76cce311b83d84bcdef5429073602bc2b897b7c42f06",
+    "kit_sha256": "8c539d114f277758390817162bad8d70c9868c5d7f8b3a2b3bfdd65a8f115eed",
+    "cells": 19
+  },
+  "19-mediacion-frontdoor.ipynb": {
+    "notebook_sha256": "62c433cc311b8e4a3c3bcd362132033f1b73a8237fadaa025d828cd2e4649b59",
+    "kit_sha256": "389a492f15f894e6c1e935a630516604edf74cd084b8472382e7f70528df2426",
+    "cells": 19
+  },
+  "20-longitudinal.ipynb": {
+    "notebook_sha256": "956313aced93d61c5ccdd53c430146c0b1820c0076c2f70e0a01b58581d706b6",
+    "kit_sha256": "f62cb7b347c01ed7ef0b6a8ce60b31de48ccab0a6afef64aa005f541f20bb993",
+    "cells": 19
+  },
+  "21-sensibilidad.ipynb": {
+    "notebook_sha256": "e7f6908fce4bb2cf038dc2f50fcdfe9e32fb35046c619923e55140378524e694",
+    "kit_sha256": "14558ea408c7b71646ec1f4f80c9a2999dc5b05d15d1dada80576acb97262714",
+    "cells": 19
+  },
+  "22-transportabilidad.ipynb": {
+    "notebook_sha256": "85c1287958bdd4079dc9e1992a964e1070bdb7a09407fa673d600d9aac7726d4",
+    "kit_sha256": "efd4c127da46741afba09a163ced78c82fed74c6a27082690de33b63655bfba3",
+    "cells": 19
+  },
+  "23-off-policy.ipynb": {
+    "notebook_sha256": "3edd27ee03fe30da315da1f4a9a372b264bff65031f3d878fe0aa8536d6564c2",
+    "kit_sha256": "9e7d7d86f6bbb131daeab541d6c9b7deeeccc005c35968f9342b2cc8246563c3",
+    "cells": 19
+  },
+  "24-laboratorio-integrador.ipynb": {
+    "notebook_sha256": "56e1fe0eb9e2256b262424249215c77fb68d3da1b5284207ccd7bba7fefd6035",
+    "kit_sha256": "7d80315d00c3ead777115734f0eeebc9b86c37eced7d750cd0c1a42019d90ef3",
+    "cells": 22
+  }
+}

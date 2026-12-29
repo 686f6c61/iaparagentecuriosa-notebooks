@@ -140,3 +140,16 @@ jobs:
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 pymc==6.5.1 arviz==1.4.0 nbformat ipython
       - name: Validar y ejecutar los veintidós cuadernos autónomos
         run: python scripts/comprobar_f19.py --ejecutar
+
+  facsimil-20:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Entorno fijado de los kits F20 (CPU)
+        run: python -m pip install numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 nbformat ipython
+      - name: Validar y ejecutar los veinticuatro cuadernos autónomos
+        run: python scripts/comprobar_f20.py --ejecutar

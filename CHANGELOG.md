@@ -2,6 +2,14 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Extensión F20 · 29 de diciembre de 2026
+
+Veinticuatro cuadernos autónomos con ZIP exacto y vistas previas reales: identificación, ensayos aleatorios y A/B,
+g-fórmula, propensity, matching/ponderación, AIPW/DML, heterogeneidad, cuasiexperimentos, mecanismos, sensibilidad,
+transportabilidad y evaluación fuera de política. El integrador usa 1797 atributos derivados de imágenes UCI
+(CC BY 4.0), acciones y resultados simulados, selección en validación y recibo previo a prueba independiente por imagen.
+No es un benchmark de eficacia de IA y no acredita resultados reales. 176 cuadernos con imagen clicable (incluido cero).
+
 ## Vistas previas del catálogo completo · 29 de diciembre de 2026
 
 Los 152 cuadernos (incluido el cero) tienen ahora una vista clicable en el README.
