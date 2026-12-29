@@ -33,12 +33,43 @@ class PedagogyTest(unittest.TestCase):
         with self.assertRaises(SyntaxError):
             inspect(nb,True)
 
-    def test_ensurepip_bootstrap_rejected(self):
+    def test_install_rejected(self):
         nb=copy.deepcopy(self.nb)
-        c=next(c for c in nb['cells'] if c['cell_type']=='code' and 'venv.EnvBuilder' in ''.join(c['source']))
-        c['source']=[line.replace('with_pip=False','with_pip=True') for line in c['source']]
-        with self.assertRaisesRegex(AssertionError,'ensurepip'):
+        c=next(c for c in nb['cells'] if c['cell_type']=='code' and 'python_lab = sys.executable' in ''.join(c['source']))
+        c['source'].append("\nsubprocess.run([sys.executable,'-m','pip','install','anything'],check=True)\n")
+        with self.assertRaisesRegex(AssertionError,'instalación'):
             inspect(nb,True)
+
+    def test_venv_rejected(self):
+        nb=copy.deepcopy(self.nb)
+        c=next(c for c in nb['cells'] if c['cell_type']=='code' and 'python_lab = sys.executable' in ''.join(c['source']))
+        c['source'].append("\nvenv.EnvBuilder(with_pip=False).create('un_env')\n")
+        with self.assertRaisesRegex(AssertionError,'venv'):
+            inspect(nb,True)
+
+    def test_runtime_guard(self):
+        from no_install_guard import prohibited
+        self.assertTrue(prohibited(['/path/python','-m','pip','install','numpy']))
+        self.assertTrue(prohibited('apt-get install something'))
+        self.assertTrue(prohibited('python -m venv env'))
+        self.assertFalse(prohibited(['make','run','PYTHON=/path/python']))
+        self.assertFalse(prohibited(['/path/python','-B','ops/run.py']))
+
+    def test_runtime_guard_records_caught_attempts(self):
+        import os, subprocess, sys, tempfile
+        from no_install_guard import prepare
+        with tempfile.TemporaryDirectory() as td:
+            folder=Path(td)/'guard';bin=prepare(folder);log=folder/'attempts.log';log.touch()
+            env=dict(os.environ,PYTHONPATH=str(folder),PATH=str(bin)+os.pathsep+os.environ.get('PATH',''),COLAB_GUARD_LOG=str(log))
+            child="""import subprocess,sys,venv
+for op in (lambda: subprocess.run([sys.executable,'-m','pip','--version']),lambda: venv.EnvBuilder().create('forbidden')):
+    try: op()
+    except AssertionError: pass
+    else: raise AssertionError('guard failed')
+"""
+            subprocess.run([sys.executable,'-c',child],env=env,check=True)
+            attempts=log.read_text().splitlines();self.assertEqual(len(attempts),2)
+            self.assertIn('-m pip',attempts[0]);self.assertEqual(attempts[1],'venv.EnvBuilder.create')
 
     def test_catalogue_path_identity_rejected(self):
         nb=copy.deepcopy(self.nb)

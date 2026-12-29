@@ -1,5 +1,7 @@
 # Auditoría pedagógica y Run All · 29 de diciembre de 2026
 
+> Auditoría histórica anterior. La ruta de instalación que aquí se validó fue sustituida por el recorrido **sin instalación** descrito en [la auditoría actual](AUDITORIA-COLAB-SIN-INSTALACION.md). Se preserva el registro de lo que se probó entonces.
+
 Esta auditoría distingue contenido didáctico, ejecución y evidencia. Revisamos los 176 cuadernos: el cero, 34 de la edición 1.1 y 141 autónomos de F13–F20. Los 175 cuadernos que enlaza el libro coinciden byte a byte con los del repositorio y las descargas web.
 
 ## Qué cambió y por qué

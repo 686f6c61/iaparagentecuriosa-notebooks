@@ -1,0 +1,4794 @@
+{
+  "date": "2026-12-29",
+  "baseline_public": "a178b69fc78ff2e5ef03eaa7cc03634e19de6c1a",
+  "baseline_book": "82d23bfa823b9e3e4a5de27a17fc6ff1b91f63e7",
+  "official_colab_manifest": {
+    "commit": "04889d6f9d4c31b82fac63c95fb4133bd2f2c3f3",
+    "sha256": "1201c7f2ef14430461b44ff5d2709fefc704e81bcf7edfc9e462284f5e99fe32"
+  },
+  "runtime": {
+    "3.12": "3.12.12 macOS arm64, entorno histórico fijado por fascículo",
+    "3.13": "3.13.18 macOS arm64, perfil científico observado en Colab CPU, sin OR-Tools/Chronos"
+  },
+  "network_guard": "macOS sandbox-exec denies outbound IP including child process; negative child test errno EPERM; tiktoken official vocabulary cached before running",
+  "overall": {
+    "3.12": {
+      "notebooks": 176,
+      "cells": 2250,
+      "figures": 701,
+      "figures_min": 1,
+      "figures_max": 9,
+      "zero_figures": 0,
+      "package_manager_attempts": 0,
+      "warnings": {
+        "EstimationWarning": 2,
+        "FutureWarning": 30
+      },
+      "figure_histogram": {
+        "1": 1,
+        "2": 31,
+        "3": 29,
+        "4": 68,
+        "5": 22,
+        "6": 16,
+        "7": 3,
+        "8": 2,
+        "9": 4
+      }
+    },
+    "3.13": {
+      "notebooks": 176,
+      "cells": 2250,
+      "figures": 701,
+      "figures_min": 1,
+      "figures_max": 9,
+      "zero_figures": 0,
+      "package_manager_attempts": 0,
+      "warnings": {
+        "EstimationWarning": 2,
+        "DeprecationWarning": 30
+      },
+      "figure_histogram": {
+        "1": 1,
+        "2": 31,
+        "3": 29,
+        "4": 68,
+        "5": 22,
+        "6": 16,
+        "7": 3,
+        "8": 2,
+        "9": 4
+      }
+    }
+  },
+  "package_inventories": {
+    "3.12": {
+      "0": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      },
+      "13": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      },
+      "14": {
+        "before_sha256": "5245be43d563f11ea1e8e3c5eba900c84294cc56a69632fec5819a2b6e9e8f35",
+        "after_sha256": "5245be43d563f11ea1e8e3c5eba900c84294cc56a69632fec5819a2b6e9e8f35",
+        "current_matches_before": true,
+        "packages": 96
+      },
+      "15": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      },
+      "16": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      },
+      "17": {
+        "before_sha256": "151e544c3ac62a721f77fabcef2bc4853c424842eb2cbe51b0017010b82d81b3",
+        "after_sha256": "151e544c3ac62a721f77fabcef2bc4853c424842eb2cbe51b0017010b82d81b3",
+        "current_matches_before": true,
+        "packages": 45
+      },
+      "18": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      },
+      "19": {
+        "before_sha256": "1a420295bf5da56d9e0bfeb21b54a6505921c75aa5f980820638926a39852157",
+        "after_sha256": "1a420295bf5da56d9e0bfeb21b54a6505921c75aa5f980820638926a39852157",
+        "current_matches_before": true,
+        "packages": 61
+      },
+      "20": {
+        "before_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "after_sha256": "be4f32bb44607cd19cb21331a303c7559ce1f85de2b0a7114d8dd6a3593c230e",
+        "current_matches_before": true,
+        "packages": 73
+      }
+    },
+    "3.13": {
+      "0": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "13": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "14": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "15": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "16": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "17": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "18": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "19": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      },
+      "20": {
+        "before_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "after_sha256": "3f7e59ffdf56c28f2c60b299764eee6334e45ccee24906aa6ab7d92012ea976a",
+        "current_matches_before": true,
+        "packages": 105
+      }
+    }
+  },
+  "visuals": {
+    "before_visible_figures": 331,
+    "before_empty": 8,
+    "new_unique_chapter_svgs": 356,
+    "new_calculated_visual_workshops": 12,
+    "source_svgs_rendered": 356,
+    "legacy_runtime_capture": 8,
+    "c24_variant": {
+      "before_cupo": 0.6,
+      "after_cupo": 0.8,
+      "before_selected": 3,
+      "after_selected": 4,
+      "before_utility": 0.75,
+      "after_utility": 0.77,
+      "svg_changed": true
+    }
+  },
+  "artifacts": {
+    "unchanged_embedded_zip": 141,
+    "unchanged_preview_webp": 352,
+    "web_mirrors_exact": 175
+  },
+  "notebooks": {
+    "00-antes-de-empezar.ipynb": {
+      "sha256": "fe323195a2c7d8f560847a1e0752cc73d408561fa0d0018ea7ccd29bfd4c8e5e",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.7,
+          "code_cells": 7,
+          "executed_cells": 7,
+          "figures": 1,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.26,
+          "code_cells": 7,
+          "executed_cells": 7,
+          "figures": 1,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/02-red-neuronal-a-mano.ipynb": {
+      "sha256": "5b225315d65f0c4df93d5effae406504ed3b574578f10a930004c9567d168682",
+      "figures_before": 7,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 33.79,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 27.49,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/03-sobreajuste-en-directo.ipynb": {
+      "sha256": "8e921dbb01d45c4ecf20decf85ffd1e7ddc9ec1ef23b27b58e350a30af5784fb",
+      "figures_before": 7,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.37,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.13,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/04-ml-clasico-que-decide.ipynb": {
+      "sha256": "6e990b274816caa45889000cb5a7d25cc15f7516133428bb0bae7953f4c98879",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.63,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.83,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/01-busqueda-bfs-dfs-ucs-astar.ipynb": {
+      "sha256": "b55223b2ff14bd49cf103d0e7cde831626fc2e606cccf6b5c783170a1fdd7470",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.73,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.26,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/02-sudoku-como-csp.ipynb": {
+      "sha256": "49a9d4f9fba48cc98450213d20c5b241e22ec5c6ac9340268c5e3b2ab015db64",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.63,
+          "code_cells": 22,
+          "executed_cells": 22,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.31,
+          "code_cells": 22,
+          "executed_cells": 22,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/03-planificacion-mundo-bloques.ipynb": {
+      "sha256": "134375da7971ff75d37a24a734022372922d445b0d97cd1f702676b02b04bfcb",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.96,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.47,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/04-minimax-alfa-beta.ipynb": {
+      "sha256": "28798788cd939a8ef0b9af93424cab45e31c2e36c3ba6a0b4cabe95c7fee1f71",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.95,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.81,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/01-atencion-a-mano.ipynb": {
+      "sha256": "afba83a8a8c79101c780fab910e888aede14b5c01547561c48d1dd5b0acf20c8",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.45,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.9,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/02-sampling-temperatura-topk-topp.ipynb": {
+      "sha256": "15fe7098b280fee12bf3d932580879a1f7356970fdfc1653feaa4ad0920594c9",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.21,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.92,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/03-cuantizacion-que-se-pierde.ipynb": {
+      "sha256": "24f0ab88cab7721dcb728427e20c8bd167a6b485241f3586430525d341c3a086",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.68,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.15,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/04-mini-gpt-desde-cero.ipynb": {
+      "sha256": "d9336c63f1297577b97c5fe3154c4cd8561ecf68088942219fd0c64460e98cf3",
+      "figures_before": 4,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 248.9,
+          "code_cells": 19,
+          "executed_cells": 19,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 205.12,
+          "code_cells": 19,
+          "executed_cells": 19,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 04/01-tokens-contexto-coste.ipynb": {
+      "sha256": "c082ebd0b45d8d4301b920de8f1c3cf139151cbd96ceee9cb28c85fc2c0d93ec",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.48,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.01,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 04/05-salidas-estructuradas.ipynb": {
+      "sha256": "709331cdf8b77328661900aa79773db9829490449cd649d0cc7756a0927d2608",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.54,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.69,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/01-agente-react-minimo.ipynb": {
+      "sha256": "7b5de9f9c7f3ae77cf572d80edc7eeb6b781aeb191f892772da8f2d8cbdfa637",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.53,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.72,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/03-function-calling-contratos.ipynb": {
+      "sha256": "f40f99a621876ea331b547c774d3391233599742918dd03ce15d537faa85018b",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.84,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.79,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/11-bucle-verificador.ipynb": {
+      "sha256": "a1125705b6ad433ff44a6ef0f2e82e22505139b871ab0bbd5337653ff79d3424",
+      "figures_before": 4,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.04,
+          "code_cells": 19,
+          "executed_cells": 19,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.24,
+          "code_cells": 19,
+          "executed_cells": 19,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 06/01-observabilidad-servicio.ipynb": {
+      "sha256": "85240e7912addd1182d13757c106dae79d8390be558002803e4086f356160eca",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.87,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.26,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 06/02-routing-fallback-presupuesto.ipynb": {
+      "sha256": "2f83707495357e0a0eb0a5a2554be2bf88bb5e329797757a913fd07e03e9d9c0",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.44,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.92,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 07/02-coste-error-umbral.ipynb": {
+      "sha256": "885396b136d640dacd9a7ba2295e05586a73c31e130300e553cabd6ca3d11953",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.59,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.14,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 07/05-calibracion-probabilidades.ipynb": {
+      "sha256": "2aa40e2181a3535a2ea7be26f3930370ca84ddacf429ae6e191743635eba4227",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.49,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.77,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 08/02-leakage-como-te-enganas.ipynb": {
+      "sha256": "e4aed5f4d7063e19f17c97ec65c9cd827fdf90b1fa4c8390ce8e7791fb5cc5a5",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.99,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.14,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 08/05-slices-sesgo-el-promedio-miente.ipynb": {
+      "sha256": "3f6f91fca31d0a1c7724844f5527aa7f40603c64d8ee3a945de3286acc8be5fe",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.06,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.26,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 09/02-minimizar-anonimizar-pii.ipynb": {
+      "sha256": "ee50daabb4b8a2b167ce77cd97b22c8b641b4fe3d1065bb450bcdc3559537b65",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.01,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.05,
+          "code_cells": 17,
+          "executed_cells": 17,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 09/03-inyeccion-de-prompt.ipynb": {
+      "sha256": "dbd16389571bebfd9bcfaa3f2e52b2d0ad5234636132d8f5389619da392010a2",
+      "figures_before": 0,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.81,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.33,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 10/01-mdp-gridworld-bellman.ipynb": {
+      "sha256": "75d8eb88d662d217f357d85a08ec3234dc4966f37dedd2a2d296acff884109fe",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.02,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.79,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 10/03-bandits-explorar-explotar.ipynb": {
+      "sha256": "365bad0375b0fc1dc00a293abcf741aca90065e4ed18f8c029fa79d2f6a018c7",
+      "figures_before": 7,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 12.97,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.19,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 11/02-de-pixeles-a-patches.ipynb": {
+      "sha256": "08fd92a60346c71f493880d5c3882ba9353bc9326a684af121f2aa77731123f0",
+      "figures_before": 7,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.14,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.58,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 9,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 11/03-buscar-imagenes-por-contenido.ipynb": {
+      "sha256": "7bf915cf6e2b39eaa6267149de2a39f8202ca43dbdf85ecc322baef98248d465",
+      "figures_before": 6,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.66,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 8,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.12,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 8,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/01-logica-y-resolucion.ipynb": {
+      "sha256": "6e07ae9b56f64f1179a34c227faf8bb154c931b631f729e69e3ae2680d4af7e6",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.66,
+          "code_cells": 27,
+          "executed_cells": 27,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.92,
+          "code_cells": 27,
+          "executed_cells": 27,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/02-bayes-y-redes-bayesianas.ipynb": {
+      "sha256": "3f27213800e2a1ba39e6e8e30c47bcea55ddcef9560edfd5e85ac9ae2fab762e",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.51,
+          "code_cells": 20,
+          "executed_cells": 20,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.12,
+          "code_cells": 20,
+          "executed_cells": 20,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/03-logica-difusa.ipynb": {
+      "sha256": "7fa97f1668d785d0005108dce1807496ad2151761a8db0c813fc3943b4255386",
+      "figures_before": 6,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.05,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 8,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.92,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 8,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/04-encadenamiento-sistemas-expertos.ipynb": {
+      "sha256": "26bf14f04dd1fcfaaa9cc31ef355abbf39ab7cae38ad1b907dd86987a414936a",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.4,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.72,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/05-razonamiento-causal.ipynb": {
+      "sha256": "4fbf167731d96961849e86bb279bfe977736901471dd906834fe594c0bc952bd",
+      "figures_before": 4,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.83,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.46,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/06-razonamiento-no-monotono.ipynb": {
+      "sha256": "6cbf0283e83947503cde7f50346b3c716edd2bc4df49159c389135cc34183100",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.44,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.39,
+          "code_cells": 18,
+          "executed_cells": 18,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/01-contrato-experimento.ipynb": {
+      "sha256": "f01c5e2ae6eaf38f8e7fb9bb86a7bf35a27ee33d02bb0e86064e0d6010fdb546",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.47,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.73,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/02-tokenizador-lotes.ipynb": {
+      "sha256": "3187b5cba8c54cb6736f5e6a9919e37d20b769b7cc88b54e23a0ec37c4cbbb64",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.54,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.46,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/03-micro-transformer.ipynb": {
+      "sha256": "feef6af648b366ae73b7da37a45dc355c9b164b4de2f5f4c894d2f2cab71cc1f",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.03,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 24.96,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/04-checkpoints-reanudacion.ipynb": {
+      "sha256": "93bc9ff310d497cb9f2de759baa821ae250b5ee5818a5e030c2dc32cc95e889c",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 44.43,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 32.67,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/05-sft-lora.ipynb": {
+      "sha256": "13b93cf6ba34f285b7f22ba79284fa273b6ed737794d7c2d48af0d7c9e2e8c4b",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 44.93,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 36.94,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/06-memoria-precision-distribuido.ipynb": {
+      "sha256": "32f0e6e76338bca48bfcca712949848671de3a22a33e9070f838b356c38c0945",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 39.79,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 39.28,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/07-sobreajuste-olvido-regresiones.ipynb": {
+      "sha256": "1560a7a4050a022417df53a2c5ce58e6b24327a4ef5698dc2ba8f23dbc5a14a3",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 20.57,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 19.5,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/08-laboratorio-integrador.ipynb": {
+      "sha256": "8f68d30ae1999041332b7e559fac20f4f8d3bed83d4cde0c168f982cfdb4ac03",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 28.73,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.28,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/01-anatomia-serie.ipynb": {
+      "sha256": "785a52f0d9104604612bba340991c620eeb1c3a160b084ddbc89d9111202b926",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.6,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.66,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/02-calidad-tiempo.ipynb": {
+      "sha256": "0bbef576cce1129d34fc3b1122885afbe74d8141b5fde5d2177b447b600cb8d4",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.48,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.2,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/03-tendencia-estacionalidad.ipynb": {
+      "sha256": "83046a646ec442f7226e27f758c5f97152629f59f20ab2aaf55a33e42a68876d",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 20.86,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.69,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/04-ventanas-fuga.ipynb": {
+      "sha256": "4306670e810bd530161a9931aa5de3c3f02a10cc1ac53d79c32b09f983271a94",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.69,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.73,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/05-modelos-clasicos.ipynb": {
+      "sha256": "9c78070543c82d9740d2ddd5f74ad926f86876996a4e234dd4e8dc60ca05fa8a",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 28.9,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "EstimationWarning": 2
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 23.67,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "EstimationWarning": 2
+          }
+        }
+      }
+    },
+    "Facsímil 14/06-machine-learning.ipynb": {
+      "sha256": "35acfc2d1380785da96dba8faf067baba724e57e37d5c255a01459249add195d",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 16.74,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 14.18,
+          "code_cells": 16,
+          "executed_cells": 16,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/07-redes-neuronales.ipynb": {
+      "sha256": "20397d953834c80d0a522073bd604902b378fe04e46c540ccbba446b47e45ce7",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 71.27,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 76.47,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/08-modelos-fundacionales.ipynb": {
+      "sha256": "748feb83bb7c794581b8fb3be011150e8075130245c8776c65f4cec322505158",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.58,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.02,
+          "code_cells": 15,
+          "executed_cells": 15,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/09-multivariante-jerarquica.ipynb": {
+      "sha256": "2af3026d3d7302a09dc0c0ebbb0929c919352a5d9efb6be6364f42cad35ddf39",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.62,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.46,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/10-anomalias-regimen.ipynb": {
+      "sha256": "8975fbcbd3f1f7e39fc126b6f311cebe4aba53eeb77ec6f4d433ef3ff9c322e3",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.21,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.88,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/11-evaluacion-monitorizacion.ipynb": {
+      "sha256": "ac1c2edd307ac43365f6eb27e8fa1ccb355ff2e2769ef1f659e8067236e92b22",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.42,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.53,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/12-laboratorio-integrador.ipynb": {
+      "sha256": "cb9359f3b676ba1cb2a05ecc7305bb05834bfdf2edc9650a9f1dcb4a95678755",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.05,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.19,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/01-generar-distribuciones.ipynb": {
+      "sha256": "f647d294bca255886c513e719fc01e5536509ab4efaaf693340deeb7b114a767",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.71,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.45,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/02-datos-contrato.ipynb": {
+      "sha256": "c7ccb7b2f9bd4274d4a69bc717bb7b579e437edd572a5a1b75c2bfef317852b4",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 11.54,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.32,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/03-espacios-latentes.ipynb": {
+      "sha256": "306059fcaad43a7cb77837fab1af0a489546e5994a14a7e2037bf01d098dd088",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 14.42,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.73,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/04-gan-autoregresivos.ipynb": {
+      "sha256": "20033f41ebbf2e592adfe2e3304669f8b2eb4944026bfc828431146d5317b562",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 15.21,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.1,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/05-difusion-forward.ipynb": {
+      "sha256": "d64964a88e85cfd2c54bf302f7abb0a0fb4bba57040d2019c016eb5754bcf93b",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.37,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.09,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/06-denoiser-unet.ipynb": {
+      "sha256": "32a08c486cfeccd144064d9913af3ada8e876a7f30e46246b033f0171acf727d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 24.03,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 28.82,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/07-sampling.ipynb": {
+      "sha256": "96f0821599b9b1be6f293831061636e604d36c1c20904fcaa4cd852c2bdf9151",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 17.03,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.69,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/08-condicionamiento.ipynb": {
+      "sha256": "4a939db4c2f97883cba9ea772cace6f0d7e07b0c80fb8c3164af7a659be4cabe",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.77,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 39.36,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/09-difusion-latente.ipynb": {
+      "sha256": "2a9151dd4872e1643e8fd00445468c666357c66bf7e828dfac8ecbd444e2d8a8",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 17.46,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 26.63,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/10-dit.ipynb": {
+      "sha256": "944fb9f2679bdc265e2e6372bf687553991cc0b1d6ffdfca26c72839a1ec7ce6",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 35.68,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 42.25,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/11-flow-matching.ipynb": {
+      "sha256": "bbdcbc8df109af7c2a1f0cca160ece51e676ab7234b4cebb89dd482cbbc16030",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 25.17,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 28.21,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/12-pocos-pasos.ipynb": {
+      "sha256": "8d9f4f4f1cd8d921e1ef5a11341f803a8d0f7011da68851b937fa0030745275d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 27.76,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 29.28,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/13-edicion.ipynb": {
+      "sha256": "2b4593a04fdb6717b5064a35046d919b1b2ab01c408fc5d774c2a3dcff62a94e",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.52,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.05,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/14-video.ipynb": {
+      "sha256": "6c204564523f3be5ad51e128cce964755fcfa73749380400a43dc0e578efc17c",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.88,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.87,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/15-audio.ipynb": {
+      "sha256": "dbd2c788ad730ba5fda66d7fc844820d0ae1910a6071f5a942177dc84dc7d7b5",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.18,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.72,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/16-generacion-3d.ipynb": {
+      "sha256": "a21345d94a106ed93623ad2dda001ed8a7572b808a9d07525bc895af9b0c04b3",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.86,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.37,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/17-evaluacion-produccion.ipynb": {
+      "sha256": "8f2655f1d2a2fc249d53792c00e83ab4c7605f52184091dfbb7c4e4f4c48f689",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.73,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.83,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/18-procedencia.ipynb": {
+      "sha256": "294b30f076f4ddf017beb9c882e28cee8a683f041fd725b6620805ccc8b8e3f9",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.66,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.63,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/19-laboratorio-integrador.ipynb": {
+      "sha256": "5823dfec66919f8694465f61324d250ac1e25810d0b12458e582121ce2dd5941",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.5,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.29,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/01-del-dato-al-grafo.ipynb": {
+      "sha256": "ce8b4407da33d3e7c08e80e632f873ce6b8c0b62f02cd1ebfc488916eba3f890",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.16,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.14,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/02-matrices-grafos.ipynb": {
+      "sha256": "b69c06dbd9b0a044d17f061837a77e6d50b9c54d8cfb648d7cb652aef5911a3f",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.51,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.48,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/03-centralidad-comunidades.ipynb": {
+      "sha256": "46c0a5cf492681ac15435cbe42260584cd2328c274adcc3d4f2c8e6c24802803",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.32,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.15,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/04-embeddings-nodos.ipynb": {
+      "sha256": "9d01c4d1549b216af0e43b754031aa1ee2969a04f2e3a6590f08f9a8048171c0",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.57,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.05,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/05-message-passing.ipynb": {
+      "sha256": "ad5e6f1921eaed1b3591843dfc4b117335cdf79b905c942d22a746f09a454369",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.29,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.84,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/06-gcn.ipynb": {
+      "sha256": "ca441f29359bf29a39239d25f79405f803a806ff12e8c710fdee4bff02df1ab3",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.34,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.85,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/07-graphsage.ipynb": {
+      "sha256": "fb5d3962c3722929a7a74ea56e01aced4cd6a52775a8f958b2c52828b993864a",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.21,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.81,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/08-gat.ipynb": {
+      "sha256": "66e065e21c4858700a857726a9d4ec5a846f59704d9c467cb8c15c75dbdb4fa3",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.75,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.79,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/09-tareas-grafos.ipynb": {
+      "sha256": "db25f6c889c17ccea5f1cf400e095ef389e276ec808ca4bf44e7307a8b42e947",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.66,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.73,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/10-heterogeneos-temporales.ipynb": {
+      "sha256": "b734d96a7791eb75b7e78788badd2503c4e4c734c7e27f34e098249951c4f982",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.22,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.26,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/11-recomendadores.ipynb": {
+      "sha256": "79d3aee5ccdfe291f093bc1b93fce37134ee04b1f1c8220f30836ab1d658cef3",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.15,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.18,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/12-graph-transformers.ipynb": {
+      "sha256": "76d27e57de19d2e7dcbd28494e47c5f95ef6aac99693d5b3e379bad1f799f75e",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.03,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.57,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/13-grafos-conocimiento.ipynb": {
+      "sha256": "a1367678ee90a2ff4b2dfa32bd09e96592db39fd6bc95754a7add11e6f248991",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.16,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.01,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/14-autosupervisado.ipynb": {
+      "sha256": "d51284662a3fabc9cd9f09fec007540792570c0bb5debc8b1e64946de8cf1c9d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.37,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.39,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/15-clasificacion-grafos.ipynb": {
+      "sha256": "577d72bc35d00e358c173db2b131dde45cb7aab411287861796483a1309d4f9a",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.74,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.85,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/16-geometria-equivarianza.ipynb": {
+      "sha256": "2b5bd98fd5ed830005467a36a02fac5258af0006ecf6fd6345789379650b7b6e",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.71,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.1,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/17-expresividad-limites.ipynb": {
+      "sha256": "b1fb57e381eedfb53dd5a53e95151c4f58739282bf4fb11d65e3794d9e4617f5",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.34,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.82,
+          "code_cells": 10,
+          "executed_cells": 10,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/18-generacion-grafos.ipynb": {
+      "sha256": "e9a0acc7ab107dd7f59ff70a1b6d48cfd634bb6b4407e3aecfbc9eeacb3488c8",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.15,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/19-evaluacion-grafos.ipynb": {
+      "sha256": "00549b5c2b5588a2108ddce2aae4e9be14faaf5a18163a45a5a548867b5f7274",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.72,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.53,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/20-laboratorio-integrador.ipynb": {
+      "sha256": "e6f4eb7b0451f725a316e846fd6fe33398d574c5f9cabda96c234f32e9fc65a6",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.06,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.41,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/01-prediccion-decision.ipynb": {
+      "sha256": "af5bc9ecef9aaf00126186479ab1ac7b49acde89c64e83ea3ac5299ab8fd7ede",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.79,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.19,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/02-convexidad.ipynb": {
+      "sha256": "4e66f32ae737e926cc866b92c63fb59ce5d0c83abf457b4a0f5f545a03e4c42c",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.02,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.7,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/03-gradientes.ipynb": {
+      "sha256": "a080bbe01565feab0a32c2580f58d1fd6c3f059935734900c7578b354b31b1d9",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.16,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.75,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/04-kkt.ipynb": {
+      "sha256": "315808ec1ec52d88519e9cda54498877a5f454d44a3beba4ca4cda376a6f1fb9",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.29,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.61,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/05-programacion-lineal.ipynb": {
+      "sha256": "fe353e5f3898cbe294b7278358bbe2c0d470200dc8a04a05cc0b2c366eeb44df",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.02,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.52,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/06-dualidad.ipynb": {
+      "sha256": "c931e71a17a78482bb79059e8bf9c736f6a6d47c8aeeb8e048f218af42acc92b",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.04,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.74,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/07-entera-mixta.ipynb": {
+      "sha256": "465cb04c3aac9bb4723147c085edc40b5bf2a4ff9964647be4e9df6b8387df69",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.91,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.35,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/08-cp-sat.ipynb": {
+      "sha256": "19e3837b44da2382e3f69d9f89a40261425bf33110952de563b373e84fdf77ce",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.95,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.59,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/09-flujos.ipynb": {
+      "sha256": "894a2004896f3aedbf5e1c44fef2fe663b026f51e007060d05dbc05ba07e56b8",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.5,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.42,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/10-mochila.ipynb": {
+      "sha256": "e665950707a12b6e7b7d0c14f5fc08f9fb63da152e8bbe9bab5b92a106c7df0e",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.54,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.19,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/11-scheduling.ipynb": {
+      "sha256": "a1d2da1a289d406481186fb5cd83cc04c957f3db25462f943e35721b120a6655",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.75,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.24,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/12-rutas.ipynb": {
+      "sha256": "3490be1676ac2889252449ac101b91edec7abef5e5b3e3cea1e12aad458ebded",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.67,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.31,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/13-heuristicas.ipynb": {
+      "sha256": "6274cb86a6c4e72e50debb52dc6da5e46710e77bec75a0b04b42f9f9426ebc87",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.91,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.96,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/14-pareto.ipynb": {
+      "sha256": "377ffd9905d1c03391a1e3c39a6b10a2f0a14d08def90ca0850caf1fba2de721",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.57,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.89,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/15-estocastica.ipynb": {
+      "sha256": "4fd113bb9fa4e29fac5aa7f73d06b1a0410f0a3cc3b68c529899d2ce6b22c5fa",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.39,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.51,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/16-robustez.ipynb": {
+      "sha256": "5a75a59709d90aedc428bf0a34b8fa3e719156e501cda8fcb4b90f3013f2cffd",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.65,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.61,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/17-aprendizaje-decisiones.ipynb": {
+      "sha256": "5d1f4389eb248ce1e5712f6f966031d7531bc295b4e1c358f7ddff03e197f719",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.56,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.76,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/18-laboratorio-integrador.ipynb": {
+      "sha256": "1d1c47ca71241a43f1dc29797abf41b6d112e3e6c5e50268c43a1db7f6f03fa2",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.82,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.99,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/01-seleccion.ipynb": {
+      "sha256": "951992d07fe077b77ecf541693ef0b78259ddf9b3526484e69fcbb14398f1c94",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.42,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/02-riesgo-concentracion.ipynb": {
+      "sha256": "bd2f10e506d6d365146c839cabec50be6933e691f6d1c92c5093aaf8ede987dc",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.35,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.25,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/03-capacidad-vc.ipynb": {
+      "sha256": "50e4ac0e7d5cc3cbd8efd2ff99ea9c7c875ed586a7627b75c1f35517503fbcb1",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.04,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/04-sesgo-varianza.ipynb": {
+      "sha256": "24320e19cebd61f37350bc823e08d2433a39888c3f9346116f05095d10541e89",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.83,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.76,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/05-regresion-lineal.ipynb": {
+      "sha256": "2c0f408fd2d8a3706d0d711be6eb05c85f1adc1f03635b7ec3c9d4cb5cbaf1b0",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.53,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.64,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/06-regularizacion.ipynb": {
+      "sha256": "960b1f33ce98bccf55d81e97fa46b90f98ca191d35dcca53b640dfdbaa1d2370",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.77,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.99,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/07-logistica.ipynb": {
+      "sha256": "aca4af152620a24e5cfa2c42aa579f3614ea2221912349389a6d2d17f61e4885",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.0,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.48,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "DeprecationWarning": 2
+          }
+        }
+      }
+    },
+    "Facsímil 18/08-vecinos.ipynb": {
+      "sha256": "897409c268c12b18bc2559df6e74555e28e3055445181bfee41e6cfdd1b74207",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.33,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.93,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/09-arboles.ipynb": {
+      "sha256": "ff14a76bcba907dc82069a8144dbf0789cd0ea70e37566713c7d91644e698898",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.5,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.2,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/10-bagging.ipynb": {
+      "sha256": "f0085ba8881b7a7d3462b84a649dba6631c10605ede4774eeaf6462b9d2fe7d6",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.58,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.22,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/11-boosting.ipynb": {
+      "sha256": "973c3ebb83d0d3d6f7cd752ad7eb21bd6feaf9a37d05a004d29194f011a4c92a",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.57,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.5,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/12-kernels-svm.ipynb": {
+      "sha256": "ae65193dc81088e78048dcac6756f33e308096ee91fcb54d34e5b23da9bd2d0f",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.28,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.2,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/13-clustering.ipynb": {
+      "sha256": "05bd5da47a866b05a4b1cd7e9d03b7a526bdf5c5e514a433982e98df7334e0d2",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.01,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.01,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/14-pca.ipynb": {
+      "sha256": "508f307ff55a7c1a18ca688432aaeb70683ba7843b9498549f61753e4bd49d35",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.87,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "FutureWarning": 9
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.24,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "DeprecationWarning": 6
+          }
+        }
+      }
+    },
+    "Facsímil 18/15-seleccion-modelos.ipynb": {
+      "sha256": "8cded51e98c33df82853e5f14bf4b790abb30f9204783c37a689aa8376f0a5bc",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.13,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.51,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/16-shift.ipynb": {
+      "sha256": "0d744e834df67c8c245adc02bb37909e62f70490d76da0e92e27519e1afbe28c",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.3,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.13,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "DeprecationWarning": 4
+          }
+        }
+      }
+    },
+    "Facsímil 18/17-incertidumbre.ipynb": {
+      "sha256": "8d53244ebd4ab520e4375cdebf394fc603b13e848f123f317587ad21740f9862",
+      "figures_before": 1,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.3,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.69,
+          "code_cells": 11,
+          "executed_cells": 11,
+          "figures": 2,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/18-laboratorio-integrador.ipynb": {
+      "sha256": "0742501abe3ec45d16471cdcbef12f8d1a4920cb7d4b7931a6509aeb6fdaa0ce",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.36,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "FutureWarning": 21
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.63,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 3,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {
+            "DeprecationWarning": 18
+          }
+        }
+      }
+    },
+    "Facsímil 19/01-generativos-discriminativos.ipynb": {
+      "sha256": "c4af04a23ff10f3b2dde3802ae1a505b8a06b69e4259872577b94c2c5005197a",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.86,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.73,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/02-conjuntas-condicionales.ipynb": {
+      "sha256": "96a984bd3c29e1a9155443dc57770a4f06d90718fad1c5e746494e2bb6f88794",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.92,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.78,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/03-verosimilitud-fisher.ipynb": {
+      "sha256": "00c0d4004bea1c842ebb631320d385bf91497df86581329cf6042333de46d84c",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.23,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.12,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/04-exponenciales-suficiencia.ipynb": {
+      "sha256": "177247ed1ecdf3431dc47d4e31873bd52d088b8697012149cf181e7219ace764",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.73,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.38,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/05-prior-map.ipynb": {
+      "sha256": "d3119eabb029fa90a5b14d92c3bb5d7be597312bad03b99bd2b4835c07abcbdb",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.82,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.16,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/06-conjugacion-predictiva.ipynb": {
+      "sha256": "1874f9d237976e655a1a6101e65cc052731c7aa68fd6e9391487034c779c5705",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.83,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.65,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 6,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/07-regresion-bayesiana.ipynb": {
+      "sha256": "4e17e3849d2a564ba1c7dc58bd86cd46fe91ed72d45d523ce69ea45c8b7c6736",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.58,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.36,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/08-jerarquicos.ipynb": {
+      "sha256": "4517fd25d74674482d2a9ddd702308209c91b15a6d947c76eaf81564a67602b1",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.71,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.44,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/09-procesos-gaussianos.ipynb": {
+      "sha256": "fc46c2885401789036e687e7b695a8cf559b36819e905fa6c4cb82e5889af593",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.01,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.45,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/10-latentes-gmm.ipynb": {
+      "sha256": "c07846d77964756d2916e6b954265357a39dec3c28a98a025fa6f75face79652",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.73,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.52,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/11-em.ipynb": {
+      "sha256": "846374eb4610de335f37847f1003ad12a677f08dfb4f5ec32ba10efe359948b7",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.49,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.61,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/12-redes-factores.ipynb": {
+      "sha256": "d22c8ef2142f690f230274c6f5f7b2a51147a819a821e4f59b9912e2c90562f1",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.58,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.73,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/13-eliminacion-exacta.ipynb": {
+      "sha256": "fb737cc3229687e7e853bbb65cb6c031a2c82b0c897b995de8d669dcacd93b74",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.34,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.37,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/14-belief-propagation.ipynb": {
+      "sha256": "2b4ef9caa688cca754c26d7942d137f68c52de3ec85857489f6164f2f6cf4d37",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.63,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.38,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/15-hmm.ipynb": {
+      "sha256": "50c25a6d21d7f8db0e0a627ea1eac83f5abb995f042ac7ba6b929be13fd2a648",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.29,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.38,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/16-kalman-particulas.ipynb": {
+      "sha256": "2d1cd67e43b2faeedff041b05251b29ddfd8378ae8fa7615bad92fa10eb28fad",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.75,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.54,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/17-monte-carlo.ipynb": {
+      "sha256": "d43689afb0b55fdb6d76e01f670556314948f8a92cd1ecbee8b9d036790ce443",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.42,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.48,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/18-mcmc.ipynb": {
+      "sha256": "97595a5b5cbe3d1a7f874c48ef4da28989fdb638f2d64ef574ffb1a922f8f6e6",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.25,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.3,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/19-hmc-nuts.ipynb": {
+      "sha256": "4674f82020c7d838db46aa365bb0aa7961c1941d99378aca98729c61d1078c18",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 23.39,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.9,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/20-variacional.ipynb": {
+      "sha256": "84b37b123c97589f08f3c1e45d76d29f2a2ee0e505c4ea7b9374fb4f3c3bfb98",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.06,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.5,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/21-ppl-sbc.ipynb": {
+      "sha256": "fcbb41ae76d8b099863ebd4a30891be2f47f4e2b39191a7a96ae27aa272f3070",
+      "figures_before": 3,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 22.32,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.28,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 5,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/22-laboratorio-integrador.ipynb": {
+      "sha256": "5826190f3aa18d41b7f3c118e9a27ada0273af909a5fb4c97dee60cf6325a502",
+      "figures_before": 5,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 20.49,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 20.21,
+          "code_cells": 13,
+          "executed_cells": 13,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/01-predecir-intervenir.ipynb": {
+      "sha256": "6ebf43593fb6598afbe019dd5d662eafca05447e505c860d78d496ec14ba42ae",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.44,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.15,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/02-resultados-potenciales.ipynb": {
+      "sha256": "4e3a986522ceaea0a5a288c076a572eadc5916c8d437fd5c77f3857cd3fb4a91",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.89,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.53,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/03-dag-scm-do.ipynb": {
+      "sha256": "4bb798567db76279f4647b876a071a76328b473f93ea795b5273ceecb2aa80cf",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.77,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.41,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/04-dseparacion-ajuste.ipynb": {
+      "sha256": "3e4a3796f8bd454ba6ee57ee8fb205d2d3bdf409061d60e6eaff8ac40a50464c",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.64,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.99,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/05-identificacion.ipynb": {
+      "sha256": "81db648aeefa66ffc2b00e05387689c513df3772a269a2fd5629999d9d9971f9",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.53,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.23,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/06-aleatorizacion.ipynb": {
+      "sha256": "5d396b12b7d75eaefc6080a99e7aa18647f5607f38adad12d25c8d6008395f01",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.53,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.46,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/07-potencia.ipynb": {
+      "sha256": "48328da6665c8a4e686d016e92fd0d98f903f43f3c15f768c508fdb1d763d0bc",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.93,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.3,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/08-ab-testing.ipynb": {
+      "sha256": "ff864d1269c3c86d07cdaf1f3ee580f354a9cc59b54decd671087fdbf8d8151d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.55,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.52,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/09-factoriales-cluster.ipynb": {
+      "sha256": "0e4b1e4707af2722096918c60d3b71909fc22c88e7f3f0e4f0967214fbf7f735",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.45,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.43,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/10-gformula.ipynb": {
+      "sha256": "11fca3d716c1ba14f150e4b08945a6f9471afc636295dda6b6bbc92ae3e9c013",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.89,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.88,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/11-propensity.ipynb": {
+      "sha256": "c1cd0172f2ac960d17289803cf689055fd70bf23b4e0dcc22ef44eaf78a3af12",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.07,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.15,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/12-matching-weighting.ipynb": {
+      "sha256": "727739ca287717a5952980b76d836ce6df7041ef468aed6e37fd6baba85f77e6",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.79,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.7,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/13-aipw-dml.ipynb": {
+      "sha256": "a7dcc738af695a949aeb27bb8325def9bbe3b25d737fd5ffd1671e7c3074b4c4",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 25.14,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 46.69,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
+      "sha256": "20dbcdf650fc95861fb83d8ebac7502de677eea8e3ec3eb9b5a48ea2e115a095",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 12.22,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 24.19,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/15-instrumentales.ipynb": {
+      "sha256": "a405c5ef8af532a2eff70fd7d5f11325817d5e87daccde3c939bf06ae3171937",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.92,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.63,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/16-discontinuidad.ipynb": {
+      "sha256": "d253410310c2c1aeaf43265dfcbd80bf3b58e275e8f773315bd7a89769fd1a5d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.36,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.24,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/17-diferencias-diferencias.ipynb": {
+      "sha256": "f90c59d1ef60be5a92276080df97630b23e0640d9c5927120453194a9b65a98a",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.07,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.75,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/18-control-sintetico.ipynb": {
+      "sha256": "07b164ee0929fd476356da2f5fac3ca6095dcbb5a7ede551e5d97fcb13ac216d",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.69,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.29,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/19-mediacion-frontdoor.ipynb": {
+      "sha256": "790ddeb9d28d08497936c79a9f8669390af48e511059619c2a18977184108dae",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.86,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.86,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/20-longitudinal.ipynb": {
+      "sha256": "cc759b4f010c2de2a48db70707a8b620546a9fc11596000a37929406f3a97cbf",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.98,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.68,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/21-sensibilidad.ipynb": {
+      "sha256": "5fd0c24d6fb8eef41571974e2048c4ad005205171e8906d485633e2857724348",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.8,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.09,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/22-transportabilidad.ipynb": {
+      "sha256": "c5f4cf9756723a8edf852578afd8438e3083bcb87631d80cd6fc0ee594f27692",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.12,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.93,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/23-off-policy.ipynb": {
+      "sha256": "d3f02e14624dddff30becf93a741c031046a4046487376ae089d18742ced9863",
+      "figures_before": 2,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.03,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.86,
+          "code_cells": 12,
+          "executed_cells": 12,
+          "figures": 4,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/24-laboratorio-integrador.ipynb": {
+      "sha256": "39baf929eb92fd93c515ea85fa449716c9dbf84dde1bcaced12a623ba702a788",
+      "figures_before": 4,
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.38,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.17,
+          "code_cells": 14,
+          "executed_cells": 14,
+          "figures": 7,
+          "no_install_guard": true,
+          "package_manager_attempts": [],
+          "warnings": {}
+        }
+      }
+    }
+  }
+}

@@ -188,7 +188,7 @@ def vista_previa(d, previews=None):
     nombre = quote(Path(d["ruta"]).stem)
     titulo = html.escape(d["titulo"].replace("\\*", "*"), quote=True)
     return (f'<a href="docs/img/{nombre}.webp"><img src="docs/img/min/{nombre}.webp" width="32%" align="top" '
-            f'alt="{titulo} (cómo se ve al abrirlo y las figuras que dibuja)"></a>')
+            f'alt="{titulo} (vista previa histórica de presentación y figuras)"></a>')
 
 
 def tira(grupo, previews=None):

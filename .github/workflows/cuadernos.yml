@@ -215,36 +215,40 @@ jobs:
         run: python scripts/comprobar_f20.py --ejecutar
 
 
-  bootstrap-colab:
-    # Comprobar la rama de instalación, no solo el entorno ya resuelto.
+  colab-cpu-sin-instalacion:
+    # Entorno científico del backend Colab real, con los gestores de paquetes
+    # bloqueados y una red sin rutas para TODOS los procesos de Run All.
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - fasciculo: 13
-            cuaderno: 03-micro-transformer.ipynb
-          - fasciculo: 14
-            cuaderno: 05-modelos-clasicos.ipynb
-          - fasciculo: 16
-            cuaderno: 03-centralidad-comunidades.ipynb
-          - fasciculo: 17
-            cuaderno: 08-cp-sat.ipynb
-          - fasciculo: 18
-            cuaderno: 07-logistica.ipynb
-          - fasciculo: 19
-            cuaderno: 19-hmc-nuts.ipynb
+        fasciculo: [0, 13, 14, 15, 16, 17, 18, 19, 20]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      - name: Instalar solo controlador y kernel, sin dependencias científicas
-        run: python -m pip install -r requirements-dev.txt
-      - name: Bootstrap CPU y Run All desde entorno vacío
-        run: >-
-          python scripts/comprobar_run_all.py
-          --facsimil ${{ matrix.fasciculo }}
-          --solo ${{ matrix.cuaderno }}
-          --allow-install --forbid-ensurepip --timeout 1200 --parallel 1
+          cache: pip
+          cache-dependency-path: |
+            requirements-colab-cpu.txt
+            requirements-dev.txt
+      - name: Preparar herramientas del runner (fuera de los cuadernos)
+        run: |
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.14.1+cpu
+          python -m pip install -r requirements-colab-cpu.txt -r requirements-dev.txt
+          python -m pip check
+          python -c 'import importlib.util; assert importlib.util.find_spec("ortools") is None and importlib.util.find_spec("chronos") is None'
+      - name: Preparar recurso oficial del tokenizador antes de aislar red
+        run: |
+          export TIKTOKEN_CACHE_DIR="$RUNNER_TEMP/tiktoken"
+          echo "TIKTOKEN_CACHE_DIR=$TIKTOKEN_CACHE_DIR" >> "$GITHUB_ENV"
+          python -c 'import tiktoken; assert tiktoken.get_encoding("cl100k_base").n_vocab == 100277'
+      - name: Inventario inicial de bibliotecas
+        run: python -m pip list --format=json > "$RUNNER_TEMP/before.json"
+      - name: Run All fuera de red y sin instalaciones
+        run: bash scripts/run-offline-ci.sh scripts/comprobar_run_all.py --facsimil ${{ matrix.fasciculo }} --parallel 2 --report "$RUNNER_TEMP/native-run-all.json"
+      - name: Inventario final idéntico, sin cambios de paquetes
+        run: |
+          python -m pip list --format=json > "$RUNNER_TEMP/after.json"
+          cmp "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/after.json"

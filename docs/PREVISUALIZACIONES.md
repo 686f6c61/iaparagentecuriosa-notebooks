@@ -1,5 +1,7 @@
 # Vistas previas del catálogo
 
+> Las tarjetas son una selección de evidencia de referencia, no un registro de todas las figuras de cada Run All. La revisión sin instalación añade láminas y talleres visuales a los cuadernos; las imágenes de esta galería conservan las fuentes originales del kit y las capturas históricas legadas.
+
 Cada cuaderno del README tiene una imagen enlazada a su versión completa. No necesitas
 ejecutar nada para ver qué evidencia encontrarás, y el enlace de Colab de la lista
 sigue abriendo el cuaderno correspondiente.
