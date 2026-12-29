@@ -2,9 +2,9 @@
 
 # Capítulos del libro y cuadernos
 
-El libro contiene 19 fascículos y 230 capítulos; este repositorio los acompaña con 151 cuadernos vinculados (117 kits autónomos) y el [cuaderno cero](../00-antes-de-empezar.ipynb), que no corresponde a ningún capítulo.
+El libro contiene 20 fascículos y 254 capítulos; este repositorio los acompaña con 175 cuadernos vinculados (141 kits autónomos) y el [cuaderno cero](../00-antes-de-empezar.ipynb), que no corresponde a ningún capítulo.
 
-Hay 165 capítulos con al menos un cuaderno y 65 sin uno específico. La ausencia de un cuaderno no implica ausencia de actividad o ZIP en el libro. Un cuaderno de la edición 1.1 puede practicar varios capítulos; en las series autónomas hay uno por capítulo. Los nombres del libro y del cuaderno pueden diferir: se conservan ambos sin cambiar el archivo.
+Hay 189 capítulos con al menos un cuaderno y 65 sin uno específico. La ausencia de un cuaderno no implica ausencia de actividad o ZIP en el libro. Un cuaderno de la edición 1.1 puede practicar varios capítulos; en las series autónomas hay uno por capítulo. Los nombres del libro y del cuaderno pueden diferir: se conservan ambos sin cambiar el archivo.
 
 | Fascículo | Capítulos | Con cuaderno | Cuadernos |
 |---|---:|---:|---:|
@@ -27,6 +27,7 @@ Hay 165 capítulos con al menos un cuaderno y 65 sin uno específico. La ausenci
 | [Facsímil 17 · Optimización matemática y toma de decisiones con IA](https://iaparagentecuriosa.com/fasciculo-17/) | 18 | 18 | 18 |
 | [Facsímil 18 · Aprendizaje estadístico y teoría de la generalización](https://iaparagentecuriosa.com/fasciculo-18/) | 18 | 18 | 18 |
 | [Facsímil 19 · Aprendizaje probabilístico e inferencia bayesiana](https://iaparagentecuriosa.com/fasciculo-19/) | 22 | 22 | 22 |
+| [Facsímil 20 · Inferencia causal y diseño experimental aplicado a IA](https://iaparagentecuriosa.com/fasciculo-20/) | 24 | 24 | 24 |
 
 ## Facsímil 01 · Los cimientos
 
@@ -352,3 +353,32 @@ Hay 165 capítulos con al menos un cuaderno y 65 sin uno específico. La ausenci
 | 20 | [Inferencia variacional y amortizada](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-20) | [Inferencia variacional y amortizada](../Facs%C3%ADmil%2019/20-variacional.ipynb) |
 | 21 | [Programación probabilística, comprobaciones predictivas y SBC](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-21) | [Programación probabilística, comprobaciones predictivas y SBC](../Facs%C3%ADmil%2019/21-ppl-sbc.ipynb) |
 | 22 | [Laboratorio integrador: fiabilidad jerárquica de sistemas de IA](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-22) | [Laboratorio integrador: fiabilidad jerárquica de sistemas de IA](../Facs%C3%ADmil%2019/22-laboratorio-integrador.ipynb) |
+
+## Facsímil 20 · Inferencia causal y diseño experimental aplicado a IA
+
+| Capítulo | Título del capítulo | Cuadernos |
+|---:|---|---|
+| 1 | [Predecir no es intervenir: asociación, composición y causalidad](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-01) | [Predecir no es intervenir: asociación, composición y causalidad](../Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) |
+| 2 | [Resultados potenciales: ATE, ATT, CATE e intención de tratar](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-02) | [Resultados potenciales: ATE, ATT, CATE e intención de tratar](../Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) |
+| 3 | [DAG, modelos estructurales, do y contrafactuales](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-03) | [DAG, modelos estructurales, do y contrafactuales](../Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) |
+| 4 | [d-separación, backdoor, mediadores y colliders](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-04) | [d-separación, backdoor, mediadores y colliders](../Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) |
+| 5 | [Identificación: consistencia, intercambiabilidad, positividad e interferencia](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-05) | [Identificación: consistencia, intercambiabilidad, positividad e interferencia](../Facs%C3%ADmil%2020/05-identificacion.ipynb) |
+| 6 | [Diseño experimental y aleatorización: bloqueo y balance](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-06) | [Diseño experimental y aleatorización: bloqueo y balance](../Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) |
+| 7 | [Tamaño muestral, potencia, MDE e incertidumbre del experimento](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-07) | [Tamaño muestral, potencia, MDE e incertidumbre del experimento](../Facs%C3%ADmil%2020/07-potencia.ipynb) |
+| 8 | [A/B testing de IA: unidad, métricas, guardrails, SRM y peeking](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-08) | [A/B testing de IA: unidad, métricas, guardrails, SRM y peeking](../Facs%C3%ADmil%2020/08-ab-testing.ipynb) |
+| 9 | [Diseños factoriales, clústeres y experimentos switchback](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-09) | [Diseños factoriales, clústeres y experimentos switchback](../Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) |
+| 10 | [Ajuste por regresión, estandarización y g-fórmula](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-10) | [Ajuste por regresión, estandarización y g-fórmula](../Facs%C3%ADmil%2020/10-gformula.ipynb) |
+| 11 | [Propensity score, overlap y diagnóstico del diseño observacional](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-11) | [Propensity score, overlap y diagnóstico del diseño observacional](../Facs%C3%ADmil%2020/11-propensity.ipynb) |
+| 12 | [Matching y ponderación: de comparables a poblaciones objetivo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-12) | [Matching y ponderación: de comparables a poblaciones objetivo](../Facs%C3%ADmil%2020/12-matching-weighting.ipynb) |
+| 13 | [AIPW, doble robustez, cross-fitting y double machine learning](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-13) | [AIPW, doble robustez, cross-fitting y double machine learning](../Facs%C3%ADmil%2020/13-aipw-dml.ipynb) |
+| 14 | [Heterogeneidad, uplift y causal forests: aprender a quién ayudar](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-14) | [Heterogeneidad, uplift y causal forests: aprender a quién ayudar](../Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) |
+| 15 | [Variables instrumentales, cumplimiento y LATE](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-15) | [Variables instrumentales, cumplimiento y LATE](../Facs%C3%ADmil%2020/15-instrumentales.ipynb) |
+| 16 | [Regresión discontinua: una decisión en el umbral](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-16) | [Regresión discontinua: una decisión en el umbral](../Facs%C3%ADmil%2020/16-discontinuidad.ipynb) |
+| 17 | [Diferencias en diferencias y event study](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-17) | [Diferencias en diferencias y event study](../Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) |
+| 18 | [Control sintético: reconstruir un contrafactual agregado](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-18) | [Control sintético: reconstruir un contrafactual agregado](../Facs%C3%ADmil%2020/18-control-sintetico.ipynb) |
+| 19 | [Mediación causal y frontdoor: mecanismos con supuestos](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-19) | [Mediación causal y frontdoor: mecanismos con supuestos](../Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) |
+| 20 | [Causalidad longitudinal: confusores temporales y g-methods](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-20) | [Causalidad longitudinal: confusores temporales y g-methods](../Facs%C3%ADmil%2020/20-longitudinal.ipynb) |
+| 21 | [Sensibilidad a confusión no medida, placebos y controles negativos](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-21) | [Sensibilidad a confusión no medida, placebos y controles negativos](../Facs%C3%ADmil%2020/21-sensibilidad.ipynb) |
+| 22 | [Transportabilidad, cambio de población e interferencia](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-22) | [Transportabilidad, cambio de población e interferencia](../Facs%C3%ADmil%2020/22-transportabilidad.ipynb) |
+| 23 | [Evaluación off-policy y asignación causal con costes](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-23) | [Evaluación off-policy y asignación causal con costes](../Facs%C3%ADmil%2020/23-off-policy.ipynb) |
+| 24 | [Laboratorio integrador: decisión causal auditable para un sistema de IA](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-24) | [Laboratorio integrador: decisión causal auditable para un sistema de IA](../Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) |

@@ -2,7 +2,7 @@
 
 # Guía docente de laboratorios autónomos
 
-Esta guía cubre los 117 cuadernos de las series autónomas. La [guía de la edición 1.1](GUIA-DOCENTE.md) conserva las respuestas desarrolladas de los ejercicios originales (incluido el cuaderno cero).
+Esta guía cubre los 141 cuadernos de las series autónomas. La [guía de la edición 1.1](GUIA-DOCENTE.md) conserva las respuestas desarrolladas de los ejercicios originales (incluido el cuaderno cero).
 
 Cada ficha recoge literalmente la pregunta y la evidencia que el cuaderno propone contrastar. El ZIP incorporado, identificado por SHA-256, es la fuente del código, los datos, las pruebas, el README de la práctica y sus referencias. No se inventan soluciones ni un tiempo estimado de ejecución para los capítulos nuevos.
 
@@ -1469,5 +1469,297 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 **Evidencia que debes contrastar.** Jerarquía de ocho tareas, train65, val64, test144. Exacta mezcla de12 estados. Validación: Gibbs log-loss0,574443, VI0,574867; ambos gates pasan, elegido Gibbs. Anchos 90% exacta0,38802/Gibbs0,38745/VI0,31932. Test solo Gibbs y exacta: log-loss0,614755/0,615312; Brier0,212621/0,212832, gate pasa. Cobertura descriptiva8/8 en ambos, no calibración. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
 
 **Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`, `arviz==1.4.0`.
+
+**Evaluación por fases.** Validación, congelación del recibo y prueba posterior.
+
+<a name="facsimil-20"></a>
+
+## Facsímil 20 · Inferencia causal y diseño experimental aplicado a IA
+
+### C01 · Predecir no es intervenir: asociación, composición y causalidad
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · 19 celdas
+
+**Pregunta.** Reconstruye tasas agregadas y estratificadas a mano
+
+**Evidencia que debes contrastar.** El efecto agregado observado es −.30; con pesos comunes .5/.5 la diferencia estandarizada es +.10. Contrasta los denominadores y el control con asignación balanceada. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C02 · Resultados potenciales: ATE, ATT, CATE e intención de tratar
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · 19 celdas
+
+**Pregunta.** Calcula ATE y ATT con cuatro filas
+
+**Evidencia que debes contrastar.** ATE .1375, ATT .08052, CATE .07492/.22906, ITT .03573 y Wald .05713 frente a LATE finito .09770; compara proporción de ofertas/adopciones y error finito. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C03 · DAG, modelos estructurales, do y contrafactuales
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · 19 celdas
+
+**Pregunta.** Deduce pendiente observada del SCM
+
+**Evidencia que debes contrastar.** SCM: pendiente observada 3.5067, ajuste 1.9882, causal 2; contraste pareado de ruido y variante sin confusión. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C04 · d-separación, backdoor, mediadores y colliders
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · 19 celdas
+
+**Pregunta.** Dibuja los caminos abiertos del ejemplo
+
+**Evidencia que debes contrastar.** Ajuste suficiente 1.518, ajuste con collider .507, crudo 2.516; modelo de mediación: total 3.112, directo ajustado 1.499. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C05 · Identificación: consistencia, intercambiabilidad, positividad e interferencia
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2020/05-identificacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/05-identificacion.ipynb) · 19 celdas
+
+**Pregunta.** Calcula denominadores de las cuatro celdas
+
+**Evidencia que debes contrastar.** Celdas [[4014,948],[263,4775]], efecto std .15052 frente a .15. Al fijar p(acción=1|X=1) en uno se rechaza estimación de ATE total. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C06 · Diseño experimental y aleatorización: bloqueo y balance
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · 19 celdas
+
+**Pregunta.** Calcula estimación en una asignación
+
+**Evidencia que debes contrastar.** 600 asignaciones de 200 potenciales fijos: media simple .28480, bloqueada .30291, SD .22501/.12844; asignación por resultado base 3.07813. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C07 · Tamaño muestral, potencia, MDE e incertidumbre del experimento
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2020/07-potencia.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/07-potencia.ipynb) · 19 celdas
+
+**Pregunta.** Planifica n para efecto de cuatro puntos y potencia 80%
+
+**Evidencia que debes contrastar.** 1200 réplicas binomiales por n: potencia empírica .1367,.2525,.4933,.8283; referencia normal .1305,.2560,.4534,.8301 y nula cerca de .05. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C08 · A/B testing de IA: unidad, métricas, guardrails, SRM y peeking
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2020/08-ab-testing.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/08-ab-testing.ipynb) · 19 celdas
+
+**Pregunta.** Compara error estándar por usuario y sesión
+
+**Evidencia que debes contrastar.** 4000 usuarios, cuatro sesiones: SE .04484 vs .02259 inválido, SRM original p=.09374 vs pérdida p≈3.7e−21; peeking .15571 vs final .04714. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C09 · Diseños factoriales, clústeres y experimentos switchback
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · 19 celdas
+
+**Pregunta.** Calcula interacción del diseño 2×2
+
+**Evidencia que debes contrastar.** Factorial: coeficientes .21057,.35325,.57204; clúster SE .26925 vs .06670 ingenuo; switchback alternante .10 frente a inmediato .40 por arrastre. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C10 · Ajuste por regresión, estandarización y g-fórmula
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2020/10-gformula.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/10-gformula.ipynb) · 19 celdas
+
+**Pregunta.** Reconstruye medias potenciales por regresión
+
+**Evidencia que debes contrastar.** Crudo 1.84008, g-fórmula ATE .48989 vs verdad .49690; ATT .63558 vs .65927. Modelo sin interacción coincide aproximadamente con ATE por ponderación. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C11 · Propensity score, overlap y diagnóstico del diseño observacional
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2020/11-propensity.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/11-propensity.ipynb) · 19 celdas
+
+**Pregunta.** Ajusta propensity por logística
+
+**Evidencia que debes contrastar.** 7000 unidades, e ajustada: pendiente 2.76815, MAE propensity .001886, peso máximo 389.42, ESS 554.53; recorte conserva 56.43% y ESS 2658.68. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C12 · Matching y ponderación: de comparables a poblaciones objetivo
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · 19 celdas
+
+**Pregunta.** Rastrea cuántos controles se reutilizan
+
+**Evidencia que debes contrastar.** 1948/1956 tratados con pareja; 1165 reutilizaciones. Crudo 2.14913, matching .59584 y Hájek .63273 frente a efecto constante .6; balance raw 1.04737→.02003/.04032. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C13 · AIPW, doble robustez, cross-fitting y double machine learning
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · 19 celdas
+
+**Pregunta.** Deriva esperanza condicional del score
+
+**Evidencia que debes contrastar.** 5 folds de 1000, plug-in .40665, AIPW .47668 vs verdad .49975; intervalo de score aproximado [.43007,.52330]. Controles e correcta .44202, m correcta .50133, ambas mal .33368. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`, `scikit-learn==1.10.0`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C14 · Heterogeneidad, uplift y causal forests: aprender a quién ayudar
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · 19 celdas
+
+**Pregunta.** Compara ranking de riesgo y de beneficio
+
+**Evidencia que debes contrastar.** 4000 train /1800 validación, PEHE simulado .04430, beneficio al tratar 30%: uplift .12501, riesgo .02291, oráculo .12606, invertido −.06048. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`, `scikit-learn==1.10.0`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C15 · Variables instrumentales, cumplimiento y LATE
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2020/15-instrumentales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/15-instrumentales.ipynb) · 19 celdas
+
+**Pregunta.** Calcula Wald y LATE simulado
+
+**Evidencia que debes contrastar.** Primera etapa .54651, forma reducida .22147 y Wald .40524 frente a LATE .39602; romper exclusión añade .54894 al cociente. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C16 · Regresión discontinua: una decisión en el umbral
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · 19 celdas
+
+**Pregunta.** Calcula salto en regresión local
+
+**Evidencia que debes contrastar.** RD local estimada para h .12/.25/.5/1: .41879/.41494/.41463/.40523. Añadir salto ajeno de .5 da .91494. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C17 · Diferencias en diferencias y event study
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · 19 celdas
+
+**Pregunta.** Calcula DiD dos por dos
+
+**Evidencia que debes contrastar.** DiD .61269 frente a .6; tendencia diferencial .15t sesga +.75 y da 1.36269. Event study relativo al periodo −1 refleja amenaza pre. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C18 · Control sintético: reconstruir un contrafactual agregado
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · 19 celdas
+
+**Pregunta.** Calcula pesos y residuo pre
+
+**Evidencia que debes contrastar.** Simplex exacto: pre RMSE 4.03e−7, efecto .400008. Pequeño ruido pre RMSE .01372 pero efecto .49724; contagio de donante efecto .150008. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C19 · Mediación causal y frontdoor: mecanismos con supuestos
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-19) · [Cuaderno](../Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · 19 celdas
+
+**Pregunta.** Enumera tabla conjunta con U oculto
+
+**Evidencia que debes contrastar.** Conjunta exacta masa 1; medios interventional .385/.565 recuperados por frontdoor; crudo .2275/.7225. Otro SCM lineal: directo .25, indirecto .24, total .49. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C20 · Causalidad longitudinal: confusores temporales y g-methods
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-20) · [Cuaderno](../Facs%C3%ADmil%2020/20-longitudinal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/20-longitudinal.ipynb) · 19 celdas
+
+**Pregunta.** Enumera cuatro regímenes estáticos
+
+**Evidencia que debes contrastar.** 20.000 unidades, valor regímenes 00/01/10/11 por g-formula .15797/.66179/1.04528/1.54370, IPW similar, crudos distintos. Ajuste A0=.40196 directo, total .88. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C21 · Sensibilidad a confusión no medida, placebos y controles negativos
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-21) · [Cuaderno](../Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · 19 celdas
+
+**Pregunta.** Deriva descomposición OVB
+
+**Evidencia que debes contrastar.** Causa U omitida: efecto observado .79704, oráculo .42111, delta .48085, negativo .38304. Con gamma .8 corrección .41236. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C22 · Transportabilidad, cambio de población e interferencia
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-22) · [Cuaderno](../Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · 19 celdas
+
+**Pregunta.** Repondera CATE a composición destino
+
+**Evidencia que debes contrastar.** CATE fuente .05128/.25210; ATE fuente .09145 y destino .21193 vs .21. En anillo, directo .29918, exposición .39913, contraste todos vs ninguno .69831. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C23 · Evaluación off-policy y asignación causal con costes
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-23) · [Cuaderno](../Facs%C3%ADmil%2020/23-off-policy.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/23-off-policy.ipynb) · 19 celdas
+
+**Pregunta.** Calcula IPS y DR de cuatro filas
+
+**Evidencia que debes contrastar.** 16.000 contextos: valor política .62266 real, IPS .62003, SNIPS .62238, DR .62212; logging incorrecto y m=0 da .88916. ESS 10218. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
+
+**Comprobación.** Ejecuta el kit y sus pruebas, y revisa sus límites y variantes.
+
+### C24 · Laboratorio integrador: decisión causal auditable para un sistema de IA
+
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-24) · [Cuaderno](../Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · 22 celdas
+
+**Pregunta.** Formula estimando de beneficio neto de routing
+
+**Evidencia que debes contrastar.** 1797 imágenes históricas UCI transformadas a atributos, no benchmark clasificador; 897/450/450. Risk congelada en validación. Test base DR .39309, candidata .51207, ganancia .11898 [ .05881,.17915 ] normal descriptivo; verdad simulada .10080, cupo 180/450, deploy_authorized=false. Los valores exactos y controles se conservan en output/metrics.json; las figuras se generan desde ese archivo.
+
+**Entorno del kit.** `numpy==2.5.5`, `scipy==1.18.1`.
 
 **Evaluación por fases.** Validación, congelación del recibo y prueba posterior.

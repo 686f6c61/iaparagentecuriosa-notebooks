@@ -2679,5 +2679,509 @@
     "image_bytes": 42384,
     "thumbnail_sha256": "5747b70fe93b9d9fe6dd71538e415cc7aee1d003e9dcc32bdba7c012bbabffa8",
     "thumbnail_bytes": 11280
+  },
+  "Facsímil 20/01-predecir-intervenir.ipynb": {
+    "version": 1,
+    "notebook_sha256": "5657143679159dc98a7d132bc7c7810c231052fcba9326e213683881efd75041",
+    "kit_sha256": "8db7eccbe0826304d299503d3e6ee265cc58ce01080e2647ffea42f45166ba83",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "89534dffa87904857438656b25053933475918b8fa8ad25e8be77ce2aaf2c0b0"
+    },
+    "caption": "La composición invierte el contraste",
+    "image": "docs/img/autonomos/f20/01-predecir-intervenir.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/01-predecir-intervenir.webp",
+    "image_sha256": "f1bd6c150db3d35e0c4a8c443cce788e5f072a563cfaf93cc0638e2dd8c9de02",
+    "image_bytes": 40090,
+    "thumbnail_sha256": "e261c8d14337c6cd7cdb143f7dba3af26136322b585baf653993d37f8c295b33",
+    "thumbnail_bytes": 10858
+  },
+  "Facsímil 20/02-resultados-potenciales.ipynb": {
+    "version": 1,
+    "notebook_sha256": "d7bc25e3d2d1589cc93ab811c39b2d912701f75ec16616d3bc62c4f843a61149",
+    "kit_sha256": "3bf279e7afaf4e3004af643354a482fabce9e957d0ac04f4763a7d21b88c3256",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "27bc09ca28196e9d32f5702e341817c89d3a693000a6a16a8037a08efd683dd7"
+    },
+    "caption": "Estimandos de una oferta de IA",
+    "image": "docs/img/autonomos/f20/02-resultados-potenciales.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/02-resultados-potenciales.webp",
+    "image_sha256": "556c1e2586304e9dd2d4c89bd16d294740d516bcb0bbb2407eb24d23cdba0550",
+    "image_bytes": 39176,
+    "thumbnail_sha256": "ea3ae11bde648e5a89a81dd976e7148019464f6588b2f005e2239a640beb9545",
+    "thumbnail_bytes": 10880
+  },
+  "Facsímil 20/03-dag-scm-do.ipynb": {
+    "version": 1,
+    "notebook_sha256": "7dc583f4a6f21d679b9a7b54e5eb716d00dda9867660d8eff506eea40db440e7",
+    "kit_sha256": "d206ad68d83acaf79e3afb5ce8e1b06a21a18a574ba2cea733a75a8f48d22ab6",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "2f97aaac70e4ed2e0309f2296834c393e9bc58406123e30ff7f7b4e26240afc6"
+    },
+    "caption": "Condicionar no equivale a intervenir",
+    "image": "docs/img/autonomos/f20/03-dag-scm-do.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/03-dag-scm-do.webp",
+    "image_sha256": "a4f5faf0dca3bf4060aec8742edd3e6bf399223699924b157e95fd7e22b1ea97",
+    "image_bytes": 49208,
+    "thumbnail_sha256": "a034e556d12d251ed013b5096de588669679209994aecdbc1fbf512c00f0d693",
+    "thumbnail_bytes": 12946
+  },
+  "Facsímil 20/04-dseparacion-ajuste.ipynb": {
+    "version": 1,
+    "notebook_sha256": "443bfa540c9a71ffa558931390bf5fa3a0ac620a555251286b858808052cfe02",
+    "kit_sha256": "0baaf25cc61ac096fd66a018bca49a1dcf24cc6cc157c5b6799e973571c4d31e",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "cc02ce74b902e2504694c30320f4df08a60bd9ed60b5a75baaf63be5792ba798"
+    },
+    "caption": "Ajuste suficiente y apertura de collider",
+    "image": "docs/img/autonomos/f20/04-dseparacion-ajuste.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/04-dseparacion-ajuste.webp",
+    "image_sha256": "fcd48bf6602bb9e7bf014501672fe0bb955c4e390dc3a7285288355337035ff1",
+    "image_bytes": 37280,
+    "thumbnail_sha256": "490e3af6ac0646e956580612fce51d670ca568e05abf0fb99118c3a636d45936",
+    "thumbnail_bytes": 9744
+  },
+  "Facsímil 20/05-identificacion.ipynb": {
+    "version": 1,
+    "notebook_sha256": "3b3057a8d07cb8691ddbe929142aa39501e6c8d2ff33208391a19635d9c9bf1e",
+    "kit_sha256": "25118ab2fdbd897ba44b8d5a0157e97bb2bb47ec71333712b267da7a0e1170aa",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "e1fb96a57180e10757d4e29b8f790ef42465b2e8b9190e2bc54394308e012cfe"
+    },
+    "caption": "Apoyo observado: celdas del diseño",
+    "image": "docs/img/autonomos/f20/05-identificacion.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/05-identificacion.webp",
+    "image_sha256": "12b42ef58c8bcacfd3002f5a4de29ca7d49b04f93e8a7b413bb17ddae4d8cc7a",
+    "image_bytes": 43524,
+    "thumbnail_sha256": "73ea2607cda6442e159c889afaf1f65d545c404acb8b614842f528349aec83cb",
+    "thumbnail_bytes": 11892
+  },
+  "Facsímil 20/06-aleatorizacion.ipynb": {
+    "version": 1,
+    "notebook_sha256": "ce65a1b87066cf5d2c8a692ea5669813dac486fdba758f0d02b95f394ee22e38",
+    "kit_sha256": "845a14af99976b1c1f8403aad1e509bc8c5fc604dcd6d19aa1e97048c1bcd930",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "96289fd418acae161f24cfb9f19e57added4aa70a5784ccee40e9bbab201eac4"
+    },
+    "caption": "Variación atribuida a aleatorización",
+    "image": "docs/img/autonomos/f20/06-aleatorizacion.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/06-aleatorizacion.webp",
+    "image_sha256": "6c825db7f0fa37bcc53c22316a871ee7d02d1b9f74eff24fa44d0ddeece93224",
+    "image_bytes": 38094,
+    "thumbnail_sha256": "d7ebb99bebe7533596b7a68c5afa491d210ea7574f93e058185b3f790fbe72a6",
+    "thumbnail_bytes": 10190
+  },
+  "Facsímil 20/07-potencia.ipynb": {
+    "version": 1,
+    "notebook_sha256": "7a5e663a9e561647fa06492e757793134d85975399130e20d1b55d9d8c50bace",
+    "kit_sha256": "189663ee595c22572850220d92de343fd1af6198229b7587f241b223435dba38",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "24d0c7ec2bb81aeda65d4c378186ed7099cec00e6b9e636ed9a98c2e634443f1"
+    },
+    "caption": "Potencia con efecto de 4 puntos",
+    "image": "docs/img/autonomos/f20/07-potencia.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/07-potencia.webp",
+    "image_sha256": "9918ee064e648a713dbc6c12ca7a3f9a758ce5b1974d1075f36294196f39ac8b",
+    "image_bytes": 53394,
+    "thumbnail_sha256": "f7d17ed791e0b778b596948df595973cf945e45e053a4862fca4188601ae5be5",
+    "thumbnail_bytes": 14068
+  },
+  "Facsímil 20/08-ab-testing.ipynb": {
+    "version": 1,
+    "notebook_sha256": "18798bbb50ca0bd985be650950ba5f46a60ac72f7336b08c205f136bf8b4f140",
+    "kit_sha256": "6ac8248289a209b7ea1aee0a169ef50090f8a1b1b6abfffe674f7f31c02144db",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "33416d676383f2da68140d15d47da0be980d5daf90b1832644f5bb3e11c42a74"
+    },
+    "caption": "Mirar cada corte infla falsos positivos",
+    "image": "docs/img/autonomos/f20/08-ab-testing.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/08-ab-testing.webp",
+    "image_sha256": "d5060adfb60c340cceecc509704df4c50c7c0980bc54b9ee93d4446c23756b9e",
+    "image_bytes": 40044,
+    "thumbnail_sha256": "a8777a2f30b46e2a50210ef108645f4652dc6703bc6b828a15f849cbf1196a2c",
+    "thumbnail_bytes": 10868
+  },
+  "Facsímil 20/09-factoriales-cluster.ipynb": {
+    "version": 1,
+    "notebook_sha256": "e723a9c2d855057f9a9e43416ef9e98db78483142fab2dd53079b8d8b28e65b1",
+    "kit_sha256": "5f3e623395c7fdc9b0326f91f329c38fd7f2a46fce6dcb0d4117675fbda41590",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "cb205ff5b073649bd1479e0d8b645f3ea64c771bcec40f75379c3bd592b24626"
+    },
+    "caption": "Dependencia agrupada y arrastre",
+    "image": "docs/img/autonomos/f20/09-factoriales-cluster.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/09-factoriales-cluster.webp",
+    "image_sha256": "88886076c9db7dcf4aa5a6b6737e072c12239604731b3f4ef78d1ba553ffda42",
+    "image_bytes": 38670,
+    "thumbnail_sha256": "b6afc4aac65229bf83945525581cd2fe6a30bf2666414535f6c7c83b2fde6570",
+    "thumbnail_bytes": 10346
+  },
+  "Facsímil 20/10-gformula.ipynb": {
+    "version": 1,
+    "notebook_sha256": "f9eb7e02f01c1f29b657d7a75e3b0571df36e351594d36440cc0681fe5be7166",
+    "kit_sha256": "94ac44680a951cca3d99f8e25d394d128d6113973bd70111b8033fb3948b3bc5",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "f98af0983ea49fb8604229b1e8d28bd95104a9b92dafecf8eeea2dd7449613bc"
+    },
+    "caption": "Estandarizar a población objetivo",
+    "image": "docs/img/autonomos/f20/10-gformula.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/10-gformula.webp",
+    "image_sha256": "3d1152bcdb7e8c1371ee65542ebd487dc8416bc6d5da2ffa41243d61a7650ce5",
+    "image_bytes": 37190,
+    "thumbnail_sha256": "80503928f9c8c38eda8535938d6fa95607807149b5469aefa994e544fb3c94f4",
+    "thumbnail_bytes": 9950
+  },
+  "Facsímil 20/11-propensity.ipynb": {
+    "version": 1,
+    "notebook_sha256": "a64ca62d6d06cfc63f64cc31c741dce982f543860f9da83e7d228068e388cf5d",
+    "kit_sha256": "036cae3b00a18043b56393d8d79b5c9d66ee382c20c41aa63644ce9c17398582",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "9d96b8968b2d4e4e23860715a97466af297caa89f61b2ad24f76ba3e14388eb1"
+    },
+    "caption": "Distribución de propensity por brazo",
+    "image": "docs/img/autonomos/f20/11-propensity.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/11-propensity.webp",
+    "image_sha256": "82e5bbffdabb1b74f1ed36af091e25a474564ff9e17c77773b7be9560620ccd4",
+    "image_bytes": 54104,
+    "thumbnail_sha256": "14f29e4e370e1a923052d3b0b6539ab10d38df79350bf837ba3a09a2c8863aae",
+    "thumbnail_bytes": 14166
+  },
+  "Facsímil 20/12-matching-weighting.ipynb": {
+    "version": 1,
+    "notebook_sha256": "d9f3d34e119cca3498877b2f84d15aae168a7e61fd1200d5963dd6fc9c70ed70",
+    "kit_sha256": "9d44638b2c799a32e0bef8a55e137fbe0cc708a16029f479ed01dbac53628e71",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "dc6cbed0cf1642c8024aabecbcf998ed05884baa50187c2bd05959b16a90af59"
+    },
+    "caption": "Desequilibrio en X (media T − C)",
+    "image": "docs/img/autonomos/f20/12-matching-weighting.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/12-matching-weighting.webp",
+    "image_sha256": "73ba4ba9705a4357249f4fa59ebc07e861502961a1f5a2b74af0f57873c91bc0",
+    "image_bytes": 40162,
+    "thumbnail_sha256": "b69d9fac1d950dde2551e958082cafe18f1390a02f3612c7e8e0401cf7206604",
+    "thumbnail_bytes": 10882
+  },
+  "Facsímil 20/13-aipw-dml.ipynb": {
+    "version": 1,
+    "notebook_sha256": "dfc2047a0a982795ebe1a1db326d61aa0b31b25075c7ab289194420f14d67266",
+    "kit_sha256": "b7661a8d1b884010a889b05d5fa8fc5fac15047977103995eb98b1f49e4984ef",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "f06b1a94a4428888b46168a2c3e3a6b99a081a0885485d986f7d4314bfd6b433"
+    },
+    "caption": "Dos oportunidades de corregir sesgo",
+    "image": "docs/img/autonomos/f20/13-aipw-dml.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/13-aipw-dml.webp",
+    "image_sha256": "7c64d18e9a8c2f954ac175a5ab65719c1e2802349bf2b81ee61a1dfb067aec9d",
+    "image_bytes": 40746,
+    "thumbnail_sha256": "fa25bb4d76f7afe603fe7197179c19ef6da6691e2f8c9c3bee1ca74c7742177e",
+    "thumbnail_bytes": 11172
+  },
+  "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
+    "version": 1,
+    "notebook_sha256": "6d410d287bbc7fc0435c3307c55deab8d33b3cccc02f0139fcdf71a8dee2ba40",
+    "kit_sha256": "c34fa059ac02e0834c1732d4ab005fc8bb62ea4d15418a41037210424755838e",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "7226dbb716932b2b1fe99f4971b9de233db523188a3364c09b5e4a3f19eb939e"
+    },
+    "caption": "Heterogeneidad por quintil de uplift",
+    "image": "docs/img/autonomos/f20/14-uplift-heterogeneidad.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/14-uplift-heterogeneidad.webp",
+    "image_sha256": "052ed0839fe7ef2c6e521a1a5de51315cdabf2b5c7b53977ad040ac3a04e4093",
+    "image_bytes": 49342,
+    "thumbnail_sha256": "bd7b4b213e774df43862006595f8a807956a2afc163a58b240c65c4e403b833a",
+    "thumbnail_bytes": 12996
+  },
+  "Facsímil 20/15-instrumentales.ipynb": {
+    "version": 1,
+    "notebook_sha256": "122e5531e3d4f4ac2d69933d398fe3d0f523631fa9d963063679a1dfdd30aed2",
+    "kit_sha256": "978bbdcd56658c7c05205ff9c1f9456c03c1186c49ceed73e61794d92e697a44",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "7ca570ea1eddc3273eef2dd9e7bd2e044c37c15499747053c222463a7aae91f1"
+    },
+    "caption": "Wald ante violación de exclusión",
+    "image": "docs/img/autonomos/f20/15-instrumentales.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/15-instrumentales.webp",
+    "image_sha256": "5e0f5f5fef82dd1ce9e4618ba98f776039a792a52bd32964a5b36499395dee8c",
+    "image_bytes": 36340,
+    "thumbnail_sha256": "b45ea3f719f073fcd846777ce6f18bc13a046c6f26d3c35c438c6e7a6a8e23ce",
+    "thumbnail_bytes": 9776
+  },
+  "Facsímil 20/16-discontinuidad.ipynb": {
+    "version": 1,
+    "notebook_sha256": "c48d03e3c8af85a1d2a601c39086312d1059994cd7eb4080ea3139ba9582661a",
+    "kit_sha256": "18c76fe841eed66b27513d96cccf741c046745e777d2ecabc230466b9ce54209",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "2b22e266a08cf4c7f4995d87a7d802c713380b37bfd44a747164c7dab15d0100"
+    },
+    "caption": "Media por bins alrededor del umbral",
+    "image": "docs/img/autonomos/f20/16-discontinuidad.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/16-discontinuidad.webp",
+    "image_sha256": "cdb1f7907aa0e917632ccd9576faa99686cd2fb054857f55f0b45ff03f7e791c",
+    "image_bytes": 44148,
+    "thumbnail_sha256": "6a9d97be32cce0d23da769f3088d305187c308fed589c2241c789067fc533f13",
+    "thumbnail_bytes": 11994
+  },
+  "Facsímil 20/17-diferencias-diferencias.ipynb": {
+    "version": 1,
+    "notebook_sha256": "2bc70cccfae79ea78ee8c07aff635021dd780fb2e093b2ba54110acbe1603021",
+    "kit_sha256": "31e24fa938b22c088daef1af3b1eee5d01a244ebad434486e273ac8f81d5dd14",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "f856a86c1b550ac7cd586415046a028ea62531e902dbf9372d0c71ae9c0e1748"
+    },
+    "caption": "Event study respecto a −1",
+    "image": "docs/img/autonomos/f20/17-diferencias-diferencias.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/17-diferencias-diferencias.webp",
+    "image_sha256": "f43cef994916b70e58ee5d1cdd7e0c7ceeb964090b2bb6ac16115692fc72ff7c",
+    "image_bytes": 44584,
+    "thumbnail_sha256": "728544619cfdcab4e252d3d326b7c3d77ecab1924011307a7338d3e6c81976f0",
+    "thumbnail_bytes": 11756
+  },
+  "Facsímil 20/18-control-sintetico.ipynb": {
+    "version": 1,
+    "notebook_sha256": "ea2b8c4ab1deeba7f4cd76cce311b83d84bcdef5429073602bc2b897b7c42f06",
+    "kit_sha256": "8c539d114f277758390817162bad8d70c9868c5d7f8b3a2b3bfdd65a8f115eed",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "b387d138fea559b7ada5cd7d6c66b2d489ccf72f75201add4ef79eef612f9e59"
+    },
+    "caption": "Brecha y donante contaminado",
+    "image": "docs/img/autonomos/f20/18-control-sintetico.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/18-control-sintetico.webp",
+    "image_sha256": "4cf4402491e8b59e6c2cb8d1a6953d388f940eafc6655d14a851e37ae475a870",
+    "image_bytes": 47248,
+    "thumbnail_sha256": "970abaf5928775ed486d1ef9851969c68702a108268f16570b891316e96bafc0",
+    "thumbnail_bytes": 12630
+  },
+  "Facsímil 20/19-mediacion-frontdoor.ipynb": {
+    "version": 1,
+    "notebook_sha256": "62c433cc311b8e4a3c3bcd362132033f1b73a8237fadaa025d828cd2e4649b59",
+    "kit_sha256": "389a492f15f894e6c1e935a630516604edf74cd084b8472382e7f70528df2426",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "ad87a828a3584967dc4502e0bfcf90cdd3aa26a0d9a7e8221287402998fc2ea8"
+    },
+    "caption": "Frontdoor identifica bajo hipótesis estrictas",
+    "image": "docs/img/autonomos/f20/19-mediacion-frontdoor.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/19-mediacion-frontdoor.webp",
+    "image_sha256": "84263085e8fc6d87b7eca3e5c69da835de197cfb86ebad2634cf85fb44d9e6ce",
+    "image_bytes": 39466,
+    "thumbnail_sha256": "2a7baf15f2c70b0a9627a3784e696828fe199533b63df874b2b77693cba96307",
+    "thumbnail_bytes": 10592
+  },
+  "Facsímil 20/20-longitudinal.ipynb": {
+    "version": 1,
+    "notebook_sha256": "956313aced93d61c5ccdd53c430146c0b1820c0076c2f70e0a01b58581d706b6",
+    "kit_sha256": "f62cb7b347c01ed7ef0b6a8ce60b31de48ccab0a6afef64aa005f541f20bb993",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "1d84602b11d7407b115c5cf36739fb0a2f51e6cc3d1d3caa1203916a9dda8d32"
+    },
+    "caption": "Valor de cuatro regímenes estáticos",
+    "image": "docs/img/autonomos/f20/20-longitudinal.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/20-longitudinal.webp",
+    "image_sha256": "c23347e8c807a01774d9cb13dcf0adfd8dc1821dcd30a9e292318750fe299de6",
+    "image_bytes": 52076,
+    "thumbnail_sha256": "7cbfca948840c03a61ec3e1c245b077226ca40906c65a4accece64709f379f86",
+    "thumbnail_bytes": 13784
+  },
+  "Facsímil 20/21-sensibilidad.ipynb": {
+    "version": 1,
+    "notebook_sha256": "e7f6908fce4bb2cf038dc2f50fcdfe9e32fb35046c619923e55140378524e694",
+    "kit_sha256": "14558ea408c7b71646ec1f4f80c9a2999dc5b05d15d1dada80576acb97262714",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "d546ba90ad86331dafbeddb66001de2b86f9a69bb39f5e0c2ef2147910c2d169"
+    },
+    "caption": "Análisis de sensibilidad de un parámetro",
+    "image": "docs/img/autonomos/f20/21-sensibilidad.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/21-sensibilidad.webp",
+    "image_sha256": "2cadc1aac660c41bb33b6390e1a3501485aa969fb60c933654247ad44c768cc9",
+    "image_bytes": 48614,
+    "thumbnail_sha256": "5602aa94382ec14bec9b1643591fc3ed4a99254df02dcef2e3a4cc904065b2ad",
+    "thumbnail_bytes": 12886
+  },
+  "Facsímil 20/22-transportabilidad.ipynb": {
+    "version": 1,
+    "notebook_sha256": "85c1287958bdd4079dc9e1992a964e1070bdb7a09407fa673d600d9aac7726d4",
+    "kit_sha256": "efd4c127da46741afba09a163ced78c82fed74c6a27082690de33b63655bfba3",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "e4179258fea37d6bd0c46384f3b1d92d2b5d9aa929775dc047fded8e55d27ceb"
+    },
+    "caption": "Interferencia: no solo el vecino tratado",
+    "image": "docs/img/autonomos/f20/22-transportabilidad.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/22-transportabilidad.webp",
+    "image_sha256": "a507d62b202eef9b22b9af4b842b0210d35561bacd03c05b80d53d7e34a70615",
+    "image_bytes": 39764,
+    "thumbnail_sha256": "472470f7efed04173f842d14a11390ba83bb729d876b25acb7e466897d23ecbb",
+    "thumbnail_bytes": 10702
+  },
+  "Facsímil 20/23-off-policy.ipynb": {
+    "version": 1,
+    "notebook_sha256": "3edd27ee03fe30da315da1f4a9a372b264bff65031f3d878fe0aa8536d6564c2",
+    "kit_sha256": "9e7d7d86f6bbb131daeab541d6c9b7deeeccc005c35968f9342b2cc8246563c3",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-01.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-01.svg": "c70165eb25982e04b973a5d460e1ecf53b10e232f645ea881969894a20d76013"
+    },
+    "caption": "Evaluar política sin desplegar",
+    "image": "docs/img/autonomos/f20/23-off-policy.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/23-off-policy.webp",
+    "image_sha256": "9e6b7599102475bec06ff8ab8b0b2aa4efba52855ed80861f670f6be2292c63c",
+    "image_bytes": 39826,
+    "thumbnail_sha256": "2a90ca10aafd7cb14327c32a662e2f47e3823b3e795195ff7be1cd3dd24497de",
+    "thumbnail_bytes": 10580
+  },
+  "Facsímil 20/24-laboratorio-integrador.ipynb": {
+    "version": 1,
+    "notebook_sha256": "56e1fe0eb9e2256b262424249215c77fb68d3da1b5284207ccd7bba7fefd6035",
+    "kit_sha256": "7d80315d00c3ead777115734f0eeebc9b86c37eced7d750cd0c1a42019d90ef3",
+    "recipe": {
+      "mode": "svg",
+      "sources": [
+        "output/figure-02.svg"
+      ]
+    },
+    "sources_sha256": {
+      "output/figure-02.svg": "0eb064a26e1916167d585853995fba0a7e5dfb73d5a40e9e6c13b41f1d20df09"
+    },
+    "caption": "Prueba: solo candidato congelado y base",
+    "image": "docs/img/autonomos/f20/24-laboratorio-integrador.webp",
+    "thumbnail": "docs/img/autonomos/f20/min/24-laboratorio-integrador.webp",
+    "image_sha256": "8b3cff85f8d8d1bb7aea06295f45852bb1167d72c6a99838dec015429fa39329",
+    "image_bytes": 46486,
+    "thumbnail_sha256": "b8b556fc1156c83d5f36116acf201490e60b5aa50fdab7df4d72127439fadf1b",
+    "thumbnail_bytes": 12404
   }
 }

@@ -7,7 +7,7 @@ sigue abriendo el cuaderno correspondiente.
 - **Edición 1.1 (F01–F12 más el cuaderno cero):** 35 vistas históricas de la portada
   de Jupyter y las figuras que producía el cuaderno. Cuando el cuaderno no dibuja gráficos,
   se conserva su portada; no se le ha añadido una falsa salida. Se mantienen los WebP originales.
-- **Kits autónomos:** 117 tarjetas, una por cuaderno de F13–F19. 103 utilizan un SVG original,
+- **Kits autónomos:** 141 tarjetas, una por cuaderno de F13–F20. 127 utilizan un SVG original,
   una monta tres imágenes PNG originales y 13 dibujan métricas de referencia del ZIP.
   La tarjeta identifica claramente estas últimas como «Gráfico derivado de métricas archivadas».
   No son capturas simuladas de Colab ni prometen que una ejecución distinta dé los mismos resultados.
@@ -86,7 +86,7 @@ La edición 1.1 conserva su flujo independiente de `generar_imagenes.py`.
   sin cambiar los datos; cuando se actualiza una tarjeta, se revisa visualmente y se
   versiona el manifiesto actualizado junto con ella.
 
-Para F20 y siguientes, sincroniza el cuaderno y su kit/manifiesto desde el libro,
+Para F21 y siguientes, sincroniza el cuaderno y su kit/manifiesto desde el libro,
 ejecuta el generador y revisa las tarjetas por fascículo (contact sheet y tamaño
 completo, especialmente figuras muy anchas). El chequeo del README ya incluye
 `generar_previsualizaciones.py --check`: falla si falta una vista, si el origen ha
