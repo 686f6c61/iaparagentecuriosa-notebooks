@@ -23,6 +23,14 @@ def inspect(nb,autonomous):
     assert len(set(c['id'] for c in cells))==len(cells),'IDs repetidos'
     assert all(c.get('execution_count') is None and not c.get('outputs') for c in cells if c['cell_type']=='code'),'salidas guardadas'
     trees=[ast.parse(s) for s in code]
+    # Rechazar gestión de paquetes también en los legados. El payload ZIP es
+    # literal y los scripts de práctica se verifican por AST aparte.
+    for source,tree in zip(code,trees):
+        imports=[x.name for n in ast.walk(tree) if isinstance(n,ast.Import) for x in n.names]+[(n.module or '') for n in ast.walk(tree) if isinstance(n,ast.ImportFrom)]
+        assert not any(x.split('.')[0] in ('pip','venv','ensurepip') for x in imports),'instalador importado'
+        assert 'venv.EnvBuilder' not in source and 'ensurepip' not in source, 'instalación o venv en Run All'
+        assert not re.search(r"(?i)['\"](?:pip(?:3)?|apt(?:-get)?|conda|ensurepip|venv)['\"]\s*,?\s*['\"](?:install|create|update|upgrade)['\"]",source),'instalación de paquetes en Run All'
+    assert any('display(' in s or 'plt.show(' in s for s in code),'sin visualización visible'
     assert not any(isinstance(n,ast.Call) and isinstance(n.func,ast.Name) and n.func.id=='input' for t in trees for n in ast.walk(t)),'input interactivo en Run All'
     assert re.search(r'(?i)errores comunes|límite|limitación',text),'sin límites'
     if autonomous:
@@ -43,9 +51,9 @@ def inspect(nb,autonomous):
         assert isinstance(root_assignment.value,ast.BinOp) and isinstance(root_assignment.value.op,ast.Div) and isinstance(root_assignment.value.right,ast.Constant) and str(root_assignment.value.right.value).startswith(canonical),'el ZIP debe extraerse en carpeta interna canónica de capítulo'
 
         assert any('def run_visible' in s for s in code),'salida de subprocess no capturada'
-        installers=[s for s in code if 'venv.EnvBuilder' in s]
-        assert len(installers)==1 and 'with_pip=False' in installers[0], 'bootstrap no compatible con Colab sin ensurepip'
-        assert "'--python',python_lab" in installers[0] and 'with_pip=True' not in installers[0], 'pip anfitrión debe apuntar al entorno aislado'
+        assert sum('python_lab = sys.executable' in s for s in code)==1,'el laboratorio debe usar Python preinstalado'
+        assert all('venv.EnvBuilder' not in s and 'ensurepip' not in s for s in code),'Run All no debe crear entornos ni ejecutar ensurepip'
+        assert any('display(SVG(data=svg_capitulo))' in s or 'for p in figs:' in s for s in code),'faltan las figuras del capítulo' # Si el kit ya las muestra, no duplicarlas
 
     else:
         for heading in ('### Qué vas a aprender','### Prerrequisitos','Pruébalo tú','Errores comunes','Qué te llevas'):

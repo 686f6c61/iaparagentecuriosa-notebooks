@@ -23,8 +23,8 @@ def guia():
            "soluciones ni un tiempo estimado de ejecución para los capítulos nuevos.", "",
            "## Cómo preparar una sesión", "",
            "1. Lee el capítulo enlazado y la pregunta; pide una hipótesis antes de abrir la evidencia.",
-           "2. Ejecuta el cuaderno en un entorno limpio de Python 3.12 o 3.13 y CPU. La instalación se "
-           "ajusta a las versiones del kit mediante un entorno aislado si difieren, sin reiniciar el kernel; conserva el output de referencia y el nuevo por separado.",
+           "2. Pulsa Ejecutar todas en Google Colab CPU. Usa bibliotecas preinstaladas sin instalar paquetes, "
+           "crear venv ni reiniciar; conserva las cifras de referencia y las nuevas por separado. Lee los casos F13.08, F14.08/11/12 y F17.08 en la auditoría de compatibilidad. Si usas Jupyter local, prepara antes el entorno fijado.",
            "3. Comprueba los invariantes y controles negativos. Cambia en una copia un único supuesto "
            "del contrato, y escribe qué predices que ocurrirá y qué observaste.",
            "4. Pide una entrega con hipótesis, código/contrato, evidencia, comparación, denominadores, "

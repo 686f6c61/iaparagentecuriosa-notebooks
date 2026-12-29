@@ -3,6 +3,15 @@
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
 
+## Google Colab CPU sin instalaciones y taller visual · 29/12/2026
+
+- Ejecutar todas reutiliza el runtime CPU preinstalado de Google Colab. Se eliminan las llamadas a gestores de paquetes, venv y reinicio; la matriz nativa usa el inventario real observado el 29/12 y una red sin rutas para los subprocess.
+- F13.08 conserva la puerta de versiones y test reservado: en un entorno distinto se prueba la negativa, controles originales de integridad e inferencia sobre una secuencia nueva; el informe original queda archivado. F17.08 muestra el CP-SAT original y, si OR-Tools falta, certifica la misma instancia pequeña mediante enumeración propia, sin llamarla CP-SAT. F19 adapta interfaces PyMC/ArviZ y recalcula NUTS real. Chronos sigue opcional fuera de Run All.
+- Se incorporan esquemas SVG originales del capítulo, sin duplicar imágenes del kit que ya se muestran. F14–F16 eliminan el máximo de tres salidas gráficas y señalan su huella. Nuevos talleres editables: trazas de agentes, errores de contrato, seguridad, privacidad, fuga, slices, horizonte, selección, predictiva y franja de cupo causal.
+- Se corrige el denominador de FPR/FNR de F08.05 y su guía: cada tasa divide por la clase verdadera correspondiente, no por todo el grupo. La matriz de confusión por slice muestra conteos y denominadores.
+- Los ZIP y datos de referencia no cambian. La comprobación de ejecución impide el uso de gestores de paquetes, registra intentos incluso capturados por try/except y verifica que el inventario de librerías es idéntico antes y después.
+
+
 ## Corrección de arranque en Google Colab · 29/12/2026
 
 El canary real F20.24 detectó que el runtime Ubuntu de Colab no permite que venv

@@ -1,61 +1,61 @@
 {
   "01-anatomia-serie.ipynb": {
-    "notebook_sha256": "1e41a38e6348a67a369c184e5315f8a074098a4e53a1334fcc3f3b849f6ee211",
+    "notebook_sha256": "785a52f0d9104604612bba340991c620eeb1c3a160b084ddbc89d9111202b926",
     "kit_sha256": "ab662dea13e9b15c62c2ec190c75f9d18c84f8e177d1dbc20039aa478c1c00b0",
-    "cells": 28
+    "cells": 40
   },
   "02-calidad-tiempo.ipynb": {
-    "notebook_sha256": "096b06016f69103d07643fefea7d8fe06c3d7aa09c719dcf5299cc72a0ee764a",
+    "notebook_sha256": "0bbef576cce1129d34fc3b1122885afbe74d8141b5fde5d2177b447b600cb8d4",
     "kit_sha256": "704d0ef61d37f3e450397e7b86f88f17606e314539b3ea52fec31b52b6653489",
-    "cells": 28
+    "cells": 43
   },
   "03-tendencia-estacionalidad.ipynb": {
-    "notebook_sha256": "38a30c81e698ac5311655637c929484d72268147ae7122e15d6387325bc80268",
+    "notebook_sha256": "83046a646ec442f7226e27f758c5f97152629f59f20ab2aaf55a33e42a68876d",
     "kit_sha256": "7f9a77419d9838139f72e0d91b878eca211a65d2bda41d3bbdb5c9ebe30fe10e",
-    "cells": 31
+    "cells": 46
   },
   "04-ventanas-fuga.ipynb": {
-    "notebook_sha256": "729fcb72ebeb20a04c609976e8969a0ffa17c03c24f164b799913ee6f5e2a72a",
+    "notebook_sha256": "4306670e810bd530161a9931aa5de3c3f02a10cc1ac53d79c32b09f983271a94",
     "kit_sha256": "12b138a21b414ac4ae0e60f14358d00fcb8f6af91a6974448fe58b409b641b31",
-    "cells": 33
+    "cells": 48
   },
   "05-modelos-clasicos.ipynb": {
-    "notebook_sha256": "19306728d9fa49f8f9c47c0cb45c7ebfee327f9b45c07a487f3091cd34e04988",
+    "notebook_sha256": "9c78070543c82d9740d2ddd5f74ad926f86876996a4e234dd4e8dc60ca05fa8a",
     "kit_sha256": "5772b71db7009c0da86c87352d39f20ec4654d462cd8b4dd12baf7ba226d12aa",
-    "cells": 37
+    "cells": 52
   },
   "06-machine-learning.ipynb": {
-    "notebook_sha256": "4f7e60dc44b035766047b1087c70048d6d4250b9b58f52f61bec77c4bb83728f",
+    "notebook_sha256": "35acfc2d1380785da96dba8faf067baba724e57e37d5c255a01459249add195d",
     "kit_sha256": "5dbeed8f5d093aa55a833b9046e057518877e1649a79d44bc180e1bcf6ba4906",
-    "cells": 36
+    "cells": 51
   },
   "07-redes-neuronales.ipynb": {
-    "notebook_sha256": "9fec02bb5e31914ff76de283e4f698727ad799e5a5c1013f8af98fe1c1911c43",
+    "notebook_sha256": "20397d953834c80d0a522073bd604902b378fe04e46c540ccbba446b47e45ce7",
     "kit_sha256": "bdd9291f5ac974b286c41b586ab4c8ce964b76cb49fe1d1b71e516c7a6d0dcf7",
-    "cells": 32
+    "cells": 44
   },
   "08-modelos-fundacionales.ipynb": {
-    "notebook_sha256": "445b1c6f43c405c81b8f0484ed5ad83fb3fcf033a387f0614861e02db9123bbd",
+    "notebook_sha256": "748feb83bb7c794581b8fb3be011150e8075130245c8776c65f4cec322505158",
     "kit_sha256": "fe8594657fbc511542dd96cda8ad394b517a87f5b872e909265fe6635a61d7b6",
-    "cells": 35
+    "cells": 47
   },
   "09-multivariante-jerarquica.ipynb": {
-    "notebook_sha256": "a2c0156c2bba6e1177b44c6f6666de1a7eb4f95a87d8062c170e4ccd31c9e488",
+    "notebook_sha256": "2af3026d3d7302a09dc0c0ebbb0929c919352a5d9efb6be6364f42cad35ddf39",
     "kit_sha256": "c136e1b458b4ded21e4edad19cd2ff84a7704f0d8bf7a6fbe05ac7017cd219bc",
-    "cells": 33
+    "cells": 36
   },
   "10-anomalias-regimen.ipynb": {
-    "notebook_sha256": "8400cae39a235fabf470364c18b261b1e77befcd5dace2dfc75ad909ba6c0a0c",
+    "notebook_sha256": "8975fbcbd3f1f7e39fc126b6f311cebe4aba53eeb77ec6f4d433ef3ff9c322e3",
     "kit_sha256": "6fc4b6cb9dd4e4424e443bf14f1d7967b281dde38dd981a09c8f89ff8a3104a1",
-    "cells": 33
+    "cells": 36
   },
   "11-evaluacion-monitorizacion.ipynb": {
-    "notebook_sha256": "3bdcce7f06d3c3d47be095fb50c02c826f7dd3f8b9664b5335376838ecf2b46d",
+    "notebook_sha256": "ac1c2edd307ac43365f6eb27e8fa1ccb355ff2e2769ef1f659e8067236e92b22",
     "kit_sha256": "f45650adcc2245131d9776b16372201aa4f1148bbe928a277d7234941cda90d9",
     "cells": 31
   },
   "12-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "d92e3ad8517208634b5ccda7b4be575dc58db6f59a8a3bd508a3f82791151c50",
+    "notebook_sha256": "cb9359f3b676ba1cb2a05ecc7305bb05834bfdf2edc9650a9f1dcb4a95678755",
     "kit_sha256": "a80a560eb2ee5cc8b501f7fbc27f860ff6f3d2e9dcb4395d3553cc05e1703943",
     "cells": 31
   }

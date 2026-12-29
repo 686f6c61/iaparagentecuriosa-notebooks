@@ -34,7 +34,7 @@ cuaderno cambia y la guía no, la comprobación avisa.
   dependen de la máquina.
 - **Llegan sin salidas a propósito.** Los números y las figuras aparecen al ejecutar. En Google Colab viene todo
   suele haber paquetes disponibles, pero no se garantiza que estén todos o en las versiones correctas.
-  En un ordenador propio, `python -m pip install -r requirements.txt`. Para los kits autónomos,
+  En Colab, Ejecutar todas utiliza el runtime preinstalado sin instalaciones ni reinicios. En un ordenador propio, prepara antes `python -m pip install -r requirements.txt`. Para los kits autónomos,
   sigue las instrucciones de cada cuaderno.
 - **Cuánto duran.** Lo que estima la portada de cada uno suma unas diez horas para los 35. La mayoría van de 15 a
   20 minutos; los seis del facsímil 12 son los más largos, y el mini-GPT es el único cuya ejecución tarda más de
@@ -1228,8 +1228,9 @@ de un segundo: sobra tiempo incluso en una clase corta.
 **Qué debería salir.** Ejecutado de arriba abajo, sin cambiar nada:
 - El acierto global sale 0,832, pero por grupos: 0,916 en A (510 casos de test) y 0,356 en B (90 casos):
   el promedio se parece al de la mayoría.
-- El desglose por tipo de error muestra en B un 25,6% de falsos positivos y un 38,9% de falsos negativos,
-  frente al 4,7% y el 3,7% del grupo A.
+- El desglose por tipo de error muestra en B un 67,6% de falsos positivos entre los «no» reales y un 62,5% de falsos negativos
+  entre los «sí» reales, frente al 10,2% y el 6,9% del grupo A. Los denominadores son por clase verdadera;
+  no se divide por todo el grupo.
 - Al adelgazar B (del 40% al 5% de los casos) el acierto global sube de 0,682 a 0,950 mientras el de B
   cae de 0,549 a 0,286: cuanto más pequeño el grupo, más invisible para el promedio.
 - Con un tercer grupo C todavía más pequeño (25 casos de test) el global queda en 0,787 y C no asoma en
@@ -1246,8 +1247,8 @@ de un segundo: sobra tiempo incluso en una clase corta.
    A cae de 0.916 a 0.720, unos 20 puntos sacrificados para que B suba a 0.656.
 3. **Haz el grupo B aún más raro** Con B al 2%, el global sube a 0.988 y B se queda en 0.286, medido con
    una decena de casos de test: para el promedio, B ya no existe.
-4. **Mira los falsos positivos y negativos** Con B bajan los dos tipos (falsos positivos del 25.6% al
-   14.4% y falsos negativos del 38.9% al 20.0%) y con A suben los dos (4.7% a 13.3% y 3.7% a 14.7%): el
+4. **Mira los falsos positivos y negativos** Con B bajan los dos tipos (falsos positivos del 67.6% al
+   38.2% y falsos negativos del 62.5% al 32.1%) y con A suben los dos (10.2% a 28.8% y 6.9% a 27.4%): el
    reequilibrio cambia quién recibe cada tipo de daño, no solo cuántos hay.
 5. **Invierte las proporciones:** Con 300 casos de A y 1700 de B, el global se queda en 0.853 y el
    abandonado es ahora A, con 0.344 frente al 0.943 de B: el promedio siempre se parece a la mayoría.
@@ -1257,7 +1258,8 @@ de un segundo: sobra tiempo incluso en una clase corta.
 - Confundir el denominador: los falsos positivos y negativos van sobre los reales de cada clase, no
   sobre las predicciones.
 - Creer que reequilibrar «arregla»: sube a B a costa de A, y con peso 10 o 20 la brecha rebrota (0,249
-  y 0,441); el peso se elige mirando la tabla, no por intuición.
+  y 0,441); la tabla es una exploración diagnóstica posterior, no un lugar para elegir peso definitivo. Para
+  elegirlo, usa validación separada y evalúa de nuevo en una prueba reservada.
 - Fiararse de la cifra exacta de un grupo pequeño: con 25 casos de test, el acierto de C baila de una
   partición a otra; la lección es la tendencia, no el tercer decimal.
 
