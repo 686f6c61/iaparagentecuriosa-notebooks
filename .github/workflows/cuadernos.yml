@@ -114,3 +114,16 @@ jobs:
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 ortools==9.15.6755 nbformat ipython
       - name: Validar y ejecutar los dieciocho cuadernos autónomos
         run: python scripts/comprobar_f17.py --ejecutar
+
+  facsimil-18:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Entorno fijado de F18 (CPU)
+        run: python -m pip install numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 nbformat ipython
+      - name: Validar y ejecutar los dieciocho cuadernos autónomos
+        run: python scripts/comprobar_f18.py --ejecutar
