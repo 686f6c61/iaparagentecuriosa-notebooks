@@ -1,101 +1,101 @@
 {
   "01-del-dato-al-grafo.ipynb": {
-    "notebook_sha256": "3847170652310963f947f1eec914bf8d9325fa783b00c0acab2eadf3a70316ad",
+    "notebook_sha256": "fb026680f8e5c3b2dfea38b475f6b49949c553a49e4967c0ed38aa7c22515c11",
     "kit_sha256": "94268b2b3a857c178f56c1a469624d445717cbfe3f373f41b588ac6fcf4f80e1",
     "cells": 34
   },
   "02-matrices-grafos.ipynb": {
-    "notebook_sha256": "b2aed7fd90769c66da62203414ed90d71db1a9725ceb6e6dbffc3cdb5571bc6b",
+    "notebook_sha256": "155672ce40a1ec6ce12d12b2f07e3a1d0458c5f0748a0518179e415390f3b50d",
     "kit_sha256": "47fa422f9a5a7fbcbe943df802cfde5045217db48c212f8d538e425c1f7fea6a",
     "cells": 34
   },
   "03-centralidad-comunidades.ipynb": {
-    "notebook_sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48",
+    "notebook_sha256": "d50f3d25f6e9ae2e9d2c6bf78e8c8af40bdfc2dfbd320c1e85685031df5336b2",
     "kit_sha256": "7e5a3ed1f7f3bf9d6999416b778b5d077a3295d057ed11630c001e23694a3250",
     "cells": 34
   },
   "04-embeddings-nodos.ipynb": {
-    "notebook_sha256": "b9a18dae7f319946da761dac28bf2dc7d436eabbf700b52e6631390cadd4aa15",
+    "notebook_sha256": "a0200ff4df5218cd1291b416cff9e3e4192aefe9d092f80e8883e0e615f51c83",
     "kit_sha256": "231bd6665d29f0d9432ab388c604f92ae5c2780c438cd7fa3437cd6881ef4201",
     "cells": 34
   },
   "05-message-passing.ipynb": {
-    "notebook_sha256": "31a9a58a785305b57552f6c865091d6399603cef2225307141f5d85d5419a185",
+    "notebook_sha256": "5ad266ace78f0fdb914392ee8887ee07d8234179bfc0bb323877721f0f1d9ffd",
     "kit_sha256": "97f3e2af595d03d5089de2c8bd3c0a28ea9b65039f13567499a1212b203565b6",
     "cells": 32
   },
   "06-gcn.ipynb": {
-    "notebook_sha256": "88cf0e1521bb69bf0e17a02337ad950be8a27e7aee3d1d93aca33c631ffd1cb7",
+    "notebook_sha256": "11c7a5164ea7e03ca8bd9b2f4fcb37dd7bb441cbfa0c0223fdf0c0f2cb366c77",
     "kit_sha256": "fe73e30dd40330b7f56f428e78246afa5503f2e648ee13904d3a72d860ec3350",
     "cells": 32
   },
   "07-graphsage.ipynb": {
-    "notebook_sha256": "30928a30e82c97d2f832774229e05d0393253969a1b2ea4f067fb139d5bac1f3",
+    "notebook_sha256": "48b568e022071980115e378faff18e36fbba522d20c53ba4bdca1e17e7d29fd5",
     "kit_sha256": "e955686227d302fd360568d86b805fb8ea60589706e3854e35278f6ebf1f4371",
     "cells": 32
   },
   "08-gat.ipynb": {
-    "notebook_sha256": "b774bc15caa6f32fe85b0c0aa54b16d742e337ce760d213149f91f7e4fd9d0c7",
+    "notebook_sha256": "761952c2c4d8035456da488e7d35e5d531282a05ffd2c7b2392e7331c181de08",
     "kit_sha256": "a185dadff82d38ed63c2c1354d7d4eb638bf865e2a2c42b2def0ff941e99a5d5",
     "cells": 32
   },
   "09-tareas-grafos.ipynb": {
-    "notebook_sha256": "edf776cb18173bc590dbf3b7f9f43cbbcb435dad72fb701cfc3d1f43251a298b",
+    "notebook_sha256": "50c1226e183ff235fb226de2865f251880407f0ca10195c4c102ff8b4ef7cdce",
     "kit_sha256": "e639a002785a365affcd009e67a7a411f35cfe0fcd2fc2cfe0f86a95200e8e99",
     "cells": 30
   },
   "10-heterogeneos-temporales.ipynb": {
-    "notebook_sha256": "87f9a2910c67bebf3ca73250478fa87df174a151cdf331e311bc9d214427a16d",
+    "notebook_sha256": "332edf92670e77ab37f865cd3e233dc559d736d5381ced85b664523d20f90d91",
     "kit_sha256": "54d7300cb3e681a4fbe1dbe4743855ccac2ee67e7e3d9ac5a8e7734c5d4b7b2f",
     "cells": 30
   },
   "11-recomendadores.ipynb": {
-    "notebook_sha256": "9df03567280bc8fbb35ce47aa134d945ed55cd0bbe44910e33b6d6980977a78a",
+    "notebook_sha256": "0d6113434a6977426f49a9baba47970032edc9b36c059e5eedd98b469f54af7b",
     "kit_sha256": "973df20518b19d3aed0fe6f80523651a6458b9a91da6722e803c2a6e4c506dc2",
     "cells": 30
   },
   "12-graph-transformers.ipynb": {
-    "notebook_sha256": "256a1df60a6e0123170827e3e119ad11327f79a49c06c7c1a759ed6360cc6d76",
+    "notebook_sha256": "93859c453fc76c20f99e27c7c6351a631e9a2a285b491aec373db715c224cf91",
     "kit_sha256": "809e379676eb3fedbcc0fe9326f43f8a166726e5e7549aaf71854fdea2821a5a",
     "cells": 30
   },
   "13-grafos-conocimiento.ipynb": {
-    "notebook_sha256": "1940bcf2db2624f0cdd3452e0addc4b6b868c59af73bf414edc3666d140cf7b8",
+    "notebook_sha256": "791d87bfa007486f9dfa6d48661ee875ddc8ad28c174cead8ac925cefa56fa60",
     "kit_sha256": "ebffa8b1d7d48be57b8c3565bb9f85401b01018b08b54cd6c3cfb3e1af79c0ce",
     "cells": 34
   },
   "14-autosupervisado.ipynb": {
-    "notebook_sha256": "aace121bd8f89fd50f0bdd9388f7c3f7781eebb219b01c409d19fe15f7dba8a1",
+    "notebook_sha256": "0a25822dac35215ca9d030113ef0cba8b9a13b57c77d4a8be0dafc35ae8e0add",
     "kit_sha256": "cc3ad5815bf509844dad9accb191515b3751bcb727062585a0ef108f2a7cf32f",
     "cells": 35
   },
   "15-clasificacion-grafos.ipynb": {
-    "notebook_sha256": "aed71b753079a105694cdc9d241784326416b70be3fb444e7d993a81ff2b393e",
+    "notebook_sha256": "84df128efcc605339579ee960c023d987bd5110ba0c615fd1cd02904defe71b5",
     "kit_sha256": "8a0bdb358da36bbfc5747c0554e80992e2c0c6b85475a9697fb1fb935354bba8",
     "cells": 34
   },
   "16-geometria-equivarianza.ipynb": {
-    "notebook_sha256": "a9b45c848765cd65908c6c1f5aad74c3289e317f011fe4633d7dea893c53b497",
+    "notebook_sha256": "07335a6b3a2b6382bd9b08107a7a2d5ba86590141f6f978620adead61ddbd852",
     "kit_sha256": "3e059e1c0f8e10bee180ce8345aac38107daa3fa9a6094683760c1a20b5d8251",
     "cells": 26
   },
   "17-expresividad-limites.ipynb": {
-    "notebook_sha256": "5ee09d6937741c0c4029eef53ac8630432c553d195e0baee6fc390eaf2c5eef8",
+    "notebook_sha256": "54ef217ae9cc30982747acf79d05f6f18d68fd5b8ab40f4ddabb68ec19c3beeb",
     "kit_sha256": "1530025d8a65887e6cb6bcd3083f5cf710c3fdaa735f530703a259efeff503c7",
     "cells": 26
   },
   "18-generacion-grafos.ipynb": {
-    "notebook_sha256": "ef950e73eacb0d2f1d736a513bc409f4701ad269f746c123ca3a7895c07bae79",
+    "notebook_sha256": "1faf11e852141fc930e9460d10676741aff592d30e33adfdaaec3a145c196fc9",
     "kit_sha256": "1fba852f9c7fa102d442d65dce492b4a109b1a502c2a0353fffa7ca8282bb16d",
     "cells": 26
   },
   "19-evaluacion-grafos.ipynb": {
-    "notebook_sha256": "10a5b7502586920027e12a9ebea449c24ecaf0632608aa9f85d78178e6593171",
+    "notebook_sha256": "bb07b511066f722b04351881bffb0d1bd9bceec31808895cd4adc842e3643e4d",
     "kit_sha256": "36735953ecd2123b5b6d1c7b4e13ae56940e79c05dec02b790e87b1e7b435414",
     "cells": 34
   },
   "20-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "f32513952eddf48d3bdc40a291ce45363a63fb008aff150d09a2195907b9d54d",
+    "notebook_sha256": "f701a7a807e0a8cab2f6df3aee9ea9da15de576c6b5db827131c06584f49cb7f",
     "kit_sha256": "6c19e61c13d413d696b862212109326b5f6216fc201a13ef732cb01b703fbf1c",
     "cells": 36
   }

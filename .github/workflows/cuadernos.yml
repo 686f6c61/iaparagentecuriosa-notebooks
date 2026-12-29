@@ -247,4 +247,4 @@ jobs:
           python scripts/comprobar_run_all.py
           --facsimil ${{ matrix.fasciculo }}
           --solo ${{ matrix.cuaderno }}
-          --allow-install --timeout 1200 --parallel 1
+          --allow-install --forbid-ensurepip --timeout 1200 --parallel 1

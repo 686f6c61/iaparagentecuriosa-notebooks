@@ -38,67 +38,76 @@
   },
   "fresh_setup": [
     {
+      "path": "Facsímil 13/03-micro-transformer.ipynb",
+      "python": "3.13",
+      "seconds": 68.56,
+      "status": "ok",
+      "sha256": "8131c62e10467c2e604b0571f21a906e2d45515cda66db077380bfe69a6dbffb",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 14/05-modelos-clasicos.ipynb",
+      "python": "3.13",
+      "seconds": 59.34,
+      "status": "ok",
+      "sha256": "19306728d9fa49f8f9c47c0cb45c7ebfee327f9b45c07a487f3091cd34e04988",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 16/03-centralidad-comunidades.ipynb",
+      "python": "3.13",
+      "seconds": 15.31,
+      "status": "ok",
+      "sha256": "d50f3d25f6e9ae2e9d2c6bf78e8c8af40bdfc2dfbd320c1e85685031df5336b2",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 17/08-cp-sat.ipynb",
+      "python": "3.13",
+      "seconds": 35.02,
+      "status": "ok",
+      "sha256": "59e35f47358724e9fa472197a70bbd917a0034d2fd85e2f8d696e762aae4ba5f",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 18/07-logistica.ipynb",
+      "python": "3.13",
+      "seconds": 38.13,
+      "status": "ok",
+      "sha256": "34a81a044ba762f19d3d65832e72d63f8c22818f2fc937bcd77a47475b11e586",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 19/19-hmc-nuts.ipynb",
+      "python": "3.13",
+      "seconds": 69.32,
+      "status": "ok",
+      "sha256": "f582c607bbbe91f7a56626b0f2f57f11960cfe9d26d766328c9c209ec47525e4",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
+      "path": "Facsímil 20/24-laboratorio-integrador.ipynb",
+      "python": "3.13",
+      "seconds": 9.91,
+      "status": "ok",
+      "sha256": "ec489196a4f5efd7bc01b2dbd7d5ce53b4fec14229d934afbaa93c6e5ff9b9db",
+      "ensurepip_blocked": true,
+      "host_packages_verified_unchanged": true
+    },
+    {
       "path": "Facsímil 04/01-tokens-contexto-coste.ipynb",
       "python": "3.13",
       "seconds": 31.78,
       "status": "ok",
-      "sha256": "8c48f6bfbf05f546ed11178518e1b8fb90e4f983541006ccb1a4e8b97c725b1a"
-    },
-    {
-      "path": "Facsímil 13/01-contrato-experimento.ipynb",
-      "python": "3.13",
-      "seconds": 25.7,
-      "status": "ok",
-      "sha256": "b10f7b177faad5ed4a05c0dcd6bddf3ad1f4671ac0b133819eb723609f6d0f62"
-    },
-    {
-      "path": "Facsímil 13/03-micro-transformer.ipynb",
-      "python": "3.12",
-      "seconds": 86.91,
-      "status": "ok",
-      "sha256": "5e27e5680e2b7421d2c5de13ae3cb2149e9943027dcdb5806c08d865454c552b"
-    },
-    {
-      "path": "Facsímil 14/05-modelos-clasicos.ipynb",
-      "python": "3.12",
-      "seconds": 72.18,
-      "status": "ok",
-      "sha256": "d9cfcd0a75479b78a2294ee07d93192e517cf4bcdb1979666820953fe99c83a4"
-    },
-    {
-      "path": "Facsímil 16/03-centralidad-comunidades.ipynb",
-      "python": "3.12",
-      "seconds": 22.52,
-      "status": "ok",
-      "sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48"
-    },
-    {
-      "path": "Facsímil 17/08-cp-sat.ipynb",
-      "python": "3.12",
-      "seconds": 36.84,
-      "status": "ok",
-      "sha256": "cf85dc3e3777df795bd6cf0ad135b1762a2d9d834dbdb4ca36c5a06110e1889f"
-    },
-    {
-      "path": "Facsímil 18/07-logistica.ipynb",
-      "python": "3.12",
-      "seconds": 44.12,
-      "status": "ok",
-      "sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd"
-    },
-    {
-      "path": "Facsímil 19/19-hmc-nuts.ipynb",
-      "python": "3.13",
-      "seconds": 74.91,
-      "status": "ok",
-      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101"
-    },
-    {
-      "path": "Facsímil 19/19-hmc-nuts.ipynb",
-      "python": "3.12",
-      "seconds": 87.85,
-      "status": "ok",
-      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101"
+      "sha256": "8c48f6bfbf05f546ed11178518e1b8fb90e4f983541006ccb1a4e8b97c725b1a",
+      "ensurepip_blocked": false,
+      "host_packages_verified_unchanged": false
     }
   ],
   "notebooks": {
@@ -1118,7 +1127,7 @@
       }
     },
     "Facsímil 13/01-contrato-experimento.ipynb": {
-      "sha256": "b10f7b177faad5ed4a05c0dcd6bddf3ad1f4671ac0b133819eb723609f6d0f62",
+      "sha256": "907b65a60924de46650c324b9fb81a9c77009608cef30f4791cc018083c379e9",
       "before": {
         "words": 425,
         "markdown_cells": 8,
@@ -1132,14 +1141,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.49,
+          "seconds": 1.4,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.47,
+          "seconds": 2.05,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1147,7 +1156,7 @@
       }
     },
     "Facsímil 13/02-tokenizador-lotes.ipynb": {
-      "sha256": "e6ad97b4e8845b42c05c48c530dbd77c09d951cd32ab97a7aebe1781f0b34f37",
+      "sha256": "5fa652a4f3b87587b0028100721dcd9dbaa8d25376088dc37041f56532b0c4a6",
       "before": {
         "words": 396,
         "markdown_cells": 7,
@@ -1161,14 +1170,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.65,
+          "seconds": 0.99,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.62,
+          "seconds": 1.4,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1176,7 +1185,7 @@
       }
     },
     "Facsímil 13/03-micro-transformer.ipynb": {
-      "sha256": "a248d11523e8037d606bd375e36eb119be6b735e9fbc81abe3db657c8fc4bec8",
+      "sha256": "8131c62e10467c2e604b0571f21a906e2d45515cda66db077380bfe69a6dbffb",
       "before": {
         "words": 461,
         "markdown_cells": 9,
@@ -1190,14 +1199,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 9.98,
+          "seconds": 11.54,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 31.99,
+          "seconds": 13.61,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1205,7 +1214,7 @@
       }
     },
     "Facsímil 13/04-checkpoints-reanudacion.ipynb": {
-      "sha256": "96f587e54c4dc8035b33ffb37af6cb62815f69de2df9a57fb01cf95f70b3b62c",
+      "sha256": "cd0009357612f1e24964b287518ef79b4f568f885cf4fdc7676861b05fedea73",
       "before": {
         "words": 415,
         "markdown_cells": 8,
@@ -1219,14 +1228,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 24.5,
+          "seconds": 14.7,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 53.49,
+          "seconds": 18.82,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1234,7 +1243,7 @@
       }
     },
     "Facsímil 13/05-sft-lora.ipynb": {
-      "sha256": "2ece052d09cdeb82f3bf51269d244de9592a8f8bcccb3bb3f60eb8de9e217fb7",
+      "sha256": "9bc06904d693bbe0afa22d3496d0dfb2499b6a4d2df55517955e4e67c1e08ed5",
       "before": {
         "words": 441,
         "markdown_cells": 9,
@@ -1248,14 +1257,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 13.66,
+          "seconds": 16.85,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 40.68,
+          "seconds": 20.34,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1263,7 +1272,7 @@
       }
     },
     "Facsímil 13/06-memoria-precision-distribuido.ipynb": {
-      "sha256": "614124e655ac2562ef1dcaabd148418302f4b9128031f9aa4b23f646109671c1",
+      "sha256": "91cf12161c1a93ba9910e35fa508e79ab48fc2939d1b1e51d3accef44b0797fd",
       "before": {
         "words": 454,
         "markdown_cells": 9,
@@ -1277,14 +1286,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 15.12,
+          "seconds": 18.75,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 45.5,
+          "seconds": 20.84,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1292,7 +1301,7 @@
       }
     },
     "Facsímil 13/07-sobreajuste-olvido-regresiones.ipynb": {
-      "sha256": "ad67d5fd4ed2f2779fa964e0b52e508861b8550700f648fc56737ef295b7d570",
+      "sha256": "d0e4c6e880c529d1c66e6c2f5fcb5daf12d3a085f3331deb3b6420533723e56c",
       "before": {
         "words": 445,
         "markdown_cells": 9,
@@ -1306,14 +1315,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.83,
+          "seconds": 9.27,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 20.74,
+          "seconds": 12.43,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1321,7 +1330,7 @@
       }
     },
     "Facsímil 13/08-laboratorio-integrador.ipynb": {
-      "sha256": "9edeae1125b6678eca515256d0ddcf2fa2a2189ff818eadb16266a1b78899a30",
+      "sha256": "1aab43f6e2396db6269c1fce7572343c2d019b31f37fac96c1da9881606ea300",
       "before": {
         "words": 458,
         "markdown_cells": 9,
@@ -1335,14 +1344,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 8.73,
+          "seconds": 8.64,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 23.28,
+          "seconds": 12.19,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -1350,7 +1359,7 @@
       }
     },
     "Facsímil 14/01-anatomia-serie.ipynb": {
-      "sha256": "00534ced62765a20c7d826e9e2f9b576a5c010641ed4f5b03ac1bbf8b70720bb",
+      "sha256": "1e41a38e6348a67a369c184e5315f8a074098a4e53a1334fcc3f3b849f6ee211",
       "before": {
         "words": 383,
         "markdown_cells": 10,
@@ -1364,14 +1373,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.0,
+          "seconds": 1.47,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.54,
+          "seconds": 3.28,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -1379,7 +1388,7 @@
       }
     },
     "Facsímil 14/02-calidad-tiempo.ipynb": {
-      "sha256": "323dfeef863ecc1153ae55456c94e3656d9abf794ed5cd297ece83062b7c9c79",
+      "sha256": "096b06016f69103d07643fefea7d8fe06c3d7aa09c719dcf5299cc72a0ee764a",
       "before": {
         "words": 391,
         "markdown_cells": 10,
@@ -1393,14 +1402,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.22,
+          "seconds": 1.45,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.74,
+          "seconds": 3.29,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -1408,7 +1417,7 @@
       }
     },
     "Facsímil 14/03-tendencia-estacionalidad.ipynb": {
-      "sha256": "e5bcfb1f016af0630a35caea033ab3bd6b381c303a2d5f96f72df5b7390db675",
+      "sha256": "38a30c81e698ac5311655637c929484d72268147ae7122e15d6387325bc80268",
       "before": {
         "words": 365,
         "markdown_cells": 10,
@@ -1422,14 +1431,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 8.38,
+          "seconds": 9.71,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 25.23,
+          "seconds": 19.38,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -1437,7 +1446,7 @@
       }
     },
     "Facsímil 14/04-ventanas-fuga.ipynb": {
-      "sha256": "d6ac7cccedc03b50cfd10ec0d3dfda653e3096e1c318d8f53d3ebbe6dc29bc95",
+      "sha256": "729fcb72ebeb20a04c609976e8969a0ffa17c03c24f164b799913ee6f5e2a72a",
       "before": {
         "words": 381,
         "markdown_cells": 10,
@@ -1451,14 +1460,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.74,
+          "seconds": 1.38,
           "cells": 11,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.12,
+          "seconds": 3.25,
           "cells": 11,
           "figures": 1,
           "warnings": {}
@@ -1466,7 +1475,7 @@
       }
     },
     "Facsímil 14/05-modelos-clasicos.ipynb": {
-      "sha256": "d9cfcd0a75479b78a2294ee07d93192e517cf4bcdb1979666820953fe99c83a4",
+      "sha256": "19306728d9fa49f8f9c47c0cb45c7ebfee327f9b45c07a487f3091cd34e04988",
       "before": {
         "words": 375,
         "markdown_cells": 10,
@@ -1480,7 +1489,7 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 22.5,
+          "seconds": 13.02,
           "cells": 11,
           "figures": 1,
           "warnings": {
@@ -1489,7 +1498,7 @@
         },
         "3.13": {
           "status": "ok",
-          "seconds": 44.91,
+          "seconds": 21.28,
           "cells": 11,
           "figures": 1,
           "warnings": {
@@ -1499,7 +1508,7 @@
       }
     },
     "Facsímil 14/06-machine-learning.ipynb": {
-      "sha256": "2ecd9247b2c33e746b1784b744f931d6bd08561c47940a006a148ed16b94347d",
+      "sha256": "4f7e60dc44b035766047b1087c70048d6d4250b9b58f52f61bec77c4bb83728f",
       "before": {
         "words": 379,
         "markdown_cells": 10,
@@ -1513,14 +1522,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 11.2,
+          "seconds": 6.81,
           "cells": 11,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 25.5,
+          "seconds": 11.49,
           "cells": 11,
           "figures": 1,
           "warnings": {}
@@ -1528,7 +1537,7 @@
       }
     },
     "Facsímil 14/07-redes-neuronales.ipynb": {
-      "sha256": "759ffa77baab0adfe7e5461de06ec90d1b38dea660aa4f68089d7e9c12752c53",
+      "sha256": "9fec02bb5e31914ff76de283e4f698727ad799e5a5c1013f8af98fe1c1911c43",
       "before": {
         "words": 370,
         "markdown_cells": 10,
@@ -1542,14 +1551,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 45.95,
+          "seconds": 58.65,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 76.0,
+          "seconds": 72.33,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -1557,7 +1566,7 @@
       }
     },
     "Facsímil 14/08-modelos-fundacionales.ipynb": {
-      "sha256": "d5dd91b6af23282d567afcce4aa217d47d3fe5a9e229e510b8aee700fa58bf7e",
+      "sha256": "445b1c6f43c405c81b8f0484ed5ad83fb3fcf033a387f0614861e02db9123bbd",
       "before": {
         "words": 455,
         "markdown_cells": 11,
@@ -1571,14 +1580,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.62,
+          "seconds": 3.74,
           "cells": 11,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 13.13,
+          "seconds": 7.32,
           "cells": 11,
           "figures": 1,
           "warnings": {}
@@ -1586,7 +1595,7 @@
       }
     },
     "Facsímil 14/09-multivariante-jerarquica.ipynb": {
-      "sha256": "659f1052eaf768950d54d6c2c6ccdd7872017953b5dce75889e0f7375065a441",
+      "sha256": "a2c0156c2bba6e1177b44c6f6666de1a7eb4f95a87d8062c170e4ccd31c9e488",
       "before": {
         "words": 374,
         "markdown_cells": 10,
@@ -1600,14 +1609,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.88,
+          "seconds": 3.79,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.03,
+          "seconds": 5.29,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -1615,7 +1624,7 @@
       }
     },
     "Facsímil 14/10-anomalias-regimen.ipynb": {
-      "sha256": "707bf66ed24fae6222d96061aac2b990ff52b623d1ba6be744e769875d106056",
+      "sha256": "8400cae39a235fabf470364c18b261b1e77befcd5dace2dfc75ad909ba6c0a0c",
       "before": {
         "words": 376,
         "markdown_cells": 10,
@@ -1629,14 +1638,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.4,
+          "seconds": 2.41,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.25,
+          "seconds": 3.93,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -1644,7 +1653,7 @@
       }
     },
     "Facsímil 14/11-evaluacion-monitorizacion.ipynb": {
-      "sha256": "2229458e680b2b03c6bda84d2a48b70d61bf59d2b8206a26e2aa81e725afd8c0",
+      "sha256": "3bdcce7f06d3c3d47be095fb50c02c826f7dd3f8b9664b5335376838ecf2b46d",
       "before": {
         "words": 462,
         "markdown_cells": 11,
@@ -1658,14 +1667,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.91,
+          "seconds": 2.98,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.63,
+          "seconds": 5.08,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -1673,7 +1682,7 @@
       }
     },
     "Facsímil 14/12-laboratorio-integrador.ipynb": {
-      "sha256": "fe8c4598a77212d1ac66984451bfef1ae0b264ad559ac6be9028da0711111d59",
+      "sha256": "d92e3ad8517208634b5ccda7b4be575dc58db6f59a8a3bd508a3f82791151c50",
       "before": {
         "words": 467,
         "markdown_cells": 11,
@@ -1687,14 +1696,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.4,
+          "seconds": 4.48,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 9.71,
+          "seconds": 6.11,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -1702,7 +1711,7 @@
       }
     },
     "Facsímil 15/01-generar-distribuciones.ipynb": {
-      "sha256": "3cb704dd2360e6f0eb1df7e2549a80b8d03567a92d3646af4973b8b743075e49",
+      "sha256": "ec080c6f133d39374cfedd9080b5a4abc02781eb1d89e6b1bb5a87003b2652f3",
       "before": {
         "words": 310,
         "markdown_cells": 10,
@@ -1716,14 +1725,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.76,
+          "seconds": 1.61,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.78,
+          "seconds": 1.42,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1731,7 +1740,7 @@
       }
     },
     "Facsímil 15/02-datos-contrato.ipynb": {
-      "sha256": "d0958cf6621a6cd5e0e47d9b8c86239ea76f955d4811a212c45ba8ea8ae39390",
+      "sha256": "13c9f33a7247ad05dcc0be97e6fe7dd1d288d4663bb6b30120da18845f4f83be",
       "before": {
         "words": 311,
         "markdown_cells": 10,
@@ -1745,14 +1754,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.97,
+          "seconds": 6.96,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 17.43,
+          "seconds": 5.52,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1760,7 +1769,7 @@
       }
     },
     "Facsímil 15/03-espacios-latentes.ipynb": {
-      "sha256": "91ca722b96bf628987b5699f96c2ae1b8e74cdc5beaa3d80f644d7327521d680",
+      "sha256": "176f38c2751680be9979de14626c7099143c3dfa20d4a7e916f2b669f78491c1",
       "before": {
         "words": 310,
         "markdown_cells": 10,
@@ -1774,14 +1783,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.54,
+          "seconds": 8.96,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 21.06,
+          "seconds": 7.01,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1789,7 +1798,7 @@
       }
     },
     "Facsímil 15/04-gan-autoregresivos.ipynb": {
-      "sha256": "e79b6685e591e6d14dac9012ab570a107edc81a23e2dff5b586c46006493d1d9",
+      "sha256": "e331916cd252cc8d4f50290b231f2c459541d86523921e988010054fdc91c1a8",
       "before": {
         "words": 316,
         "markdown_cells": 10,
@@ -1803,14 +1812,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 8.4,
+          "seconds": 9.72,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 23.81,
+          "seconds": 8.75,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1818,7 +1827,7 @@
       }
     },
     "Facsímil 15/05-difusion-forward.ipynb": {
-      "sha256": "056006e9eca0724518a790c66e861e75a6d90945593f48961c6c5f6118f8022d",
+      "sha256": "ef9435a6a6d7ec62a72b3ea761f17cf895500db3dc91c81c87f9002fdc167aa8",
       "before": {
         "words": 299,
         "markdown_cells": 10,
@@ -1839,7 +1848,7 @@
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.08,
+          "seconds": 2.88,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1847,7 +1856,7 @@
       }
     },
     "Facsímil 15/06-denoiser-unet.ipynb": {
-      "sha256": "13a486ec3ecbf15ccfc4982247b0faff78abc4957d2d8cd94691c549ca871a2f",
+      "sha256": "9d211a87e17f85d65e02c03ded72ed3dd5622fcc75b7bbd36e71c0a53126db3d",
       "before": {
         "words": 301,
         "markdown_cells": 10,
@@ -1861,14 +1870,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 16.61,
+          "seconds": 18.12,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 27.47,
+          "seconds": 16.63,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1876,7 +1885,7 @@
       }
     },
     "Facsímil 15/07-sampling.ipynb": {
-      "sha256": "5782365fcbb05e7947415b21b64e45ce98da36fe8b35d925a666f0d3a3f63ab3",
+      "sha256": "b500491f06422d1b0401c460ec653d5fd79016499164cce7a8a8a5b6f44f6e0a",
       "before": {
         "words": 303,
         "markdown_cells": 10,
@@ -1890,14 +1899,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 11.75,
+          "seconds": 13.09,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 19.87,
+          "seconds": 12.09,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -1905,7 +1914,7 @@
       }
     },
     "Facsímil 15/08-condicionamiento.ipynb": {
-      "sha256": "71e8a000a6981b9bb8d465145c4f10effe0839f17cfe922eb02a019d55ff520b",
+      "sha256": "b1ec167604430e039ef9bfefd86f1afab8ccfe879924add0e5ac79c7c1da7852",
       "before": {
         "words": 327,
         "markdown_cells": 10,
@@ -1919,14 +1928,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 20.06,
+          "seconds": 19.65,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 29.09,
+          "seconds": 14.86,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1934,7 +1943,7 @@
       }
     },
     "Facsímil 15/09-difusion-latente.ipynb": {
-      "sha256": "90b709cbd2d2fcdaf2a6f08146ffe6a5eeb1d5eece0ed34911859842be364602",
+      "sha256": "7aa5c37509304f8cab61df80ab3930b6199e3d6c65cc23a0fc2b68a104334f43",
       "before": {
         "words": 315,
         "markdown_cells": 10,
@@ -1948,14 +1957,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 11.26,
+          "seconds": 11.35,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 20.51,
+          "seconds": 8.73,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1963,7 +1972,7 @@
       }
     },
     "Facsímil 15/10-dit.ipynb": {
-      "sha256": "ac7c22790cc0906586685abaec2224a2aa0f6021fa13f2d179191dc20c88a184",
+      "sha256": "79903cc8bd25ddb9a31363439f9e8a483af30366e29e59409a7443717f552157",
       "before": {
         "words": 322,
         "markdown_cells": 10,
@@ -1977,14 +1986,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 21.7,
+          "seconds": 23.21,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 25.26,
+          "seconds": 15.31,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -1992,7 +2001,7 @@
       }
     },
     "Facsímil 15/11-flow-matching.ipynb": {
-      "sha256": "4da40ff096f8e7824b8aadd91956b14b0f9fcbc7542960bd2ece5b924e7dfb2f",
+      "sha256": "31faaf14c31d197c5fb988cfde2bb9ce03f2a5eafd0f061d33a746910303059e",
       "before": {
         "words": 322,
         "markdown_cells": 10,
@@ -2006,14 +2015,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 14.49,
+          "seconds": 16.13,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 17.01,
+          "seconds": 11.26,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2021,7 +2030,7 @@
       }
     },
     "Facsímil 15/12-pocos-pasos.ipynb": {
-      "sha256": "7906390fbf0e01c68dcca9ed426f699903b7a824917312a9ced2df1436470859",
+      "sha256": "991dda028c39751b6c2895c7fd5ca55c61de04f2b5a43ed7e7f0e86bbcb3f7c0",
       "before": {
         "words": 319,
         "markdown_cells": 10,
@@ -2035,14 +2044,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 28.96,
+          "seconds": 17.1,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 14.14,
+          "seconds": 10.04,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2050,7 +2059,7 @@
       }
     },
     "Facsímil 15/13-edicion.ipynb": {
-      "sha256": "a62a04c00d12e8e1889c4e42a1e4a5044c4da5f37984c19c1f3e0085ed569c86",
+      "sha256": "1b972d918992f59e41b004868877623b059547014c377c0f7f3dcca4563eee13",
       "before": {
         "words": 312,
         "markdown_cells": 10,
@@ -2064,14 +2073,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 13.43,
+          "seconds": 5.57,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.95,
+          "seconds": 3.52,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2079,7 +2088,7 @@
       }
     },
     "Facsímil 15/14-video.ipynb": {
-      "sha256": "e7045a61dbb466669de54c3d01da3aa0f1f8103adbe410dcc5e0438a4aed06be",
+      "sha256": "622c49f02e6554ebf4f030fe526286724d14c0bbf31e60e9959bba9a552ebe65",
       "before": {
         "words": 328,
         "markdown_cells": 10,
@@ -2093,14 +2102,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.97,
+          "seconds": 1.69,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 1.55,
+          "seconds": 1.25,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2108,7 +2117,7 @@
       }
     },
     "Facsímil 15/15-audio.ipynb": {
-      "sha256": "349dedd5a176b74f1e2f756d10293f0b50fe47df830a0ad73fbcf5022b2c2b49",
+      "sha256": "0efebcec67bc14ed55ccc185f497d1cc72be178716b84cbaa3d755a5654b1a74",
       "before": {
         "words": 327,
         "markdown_cells": 10,
@@ -2122,14 +2131,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.54,
+          "seconds": 1.66,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 1.61,
+          "seconds": 1.12,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2137,7 +2146,7 @@
       }
     },
     "Facsímil 15/16-generacion-3d.ipynb": {
-      "sha256": "c4280b55f94f14d41642c62168e0cb7203267794af6bc92451c85e4b4ae8b4d0",
+      "sha256": "5144ea5e18f816f289bde2be4ab5170f7308600ddf8238700e76f4e9b0f2cf54",
       "before": {
         "words": 315,
         "markdown_cells": 10,
@@ -2151,14 +2160,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.54,
+          "seconds": 1.3,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 1.4,
+          "seconds": 0.92,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2166,7 +2175,7 @@
       }
     },
     "Facsímil 15/17-evaluacion-produccion.ipynb": {
-      "sha256": "900211816cdda7fcf67a3da234fc9d7d99903e4bb68d23b377090a00fb0d7102",
+      "sha256": "6347758615a0ab5f985f73c9b3172ab53cd2f91c1e2d0fe41eea41eb5b567010",
       "before": {
         "words": 334,
         "markdown_cells": 10,
@@ -2180,14 +2189,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.84,
+          "seconds": 4.68,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.39,
+          "seconds": 2.73,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2195,7 +2204,7 @@
       }
     },
     "Facsímil 15/18-procedencia.ipynb": {
-      "sha256": "d6bf96b66edf298b48a6257e89e6ea02fa3bc5aae5b4ce59beac8e73abcd3f2c",
+      "sha256": "9ab60b0ccc668eb8d9ad043ea93648d523f5830abcb544fa3c257a6f67f66dc9",
       "before": {
         "words": 343,
         "markdown_cells": 10,
@@ -2209,14 +2218,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.23,
+          "seconds": 1.69,
           "cells": 9,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 1.44,
+          "seconds": 1.13,
           "cells": 9,
           "figures": 3,
           "warnings": {}
@@ -2224,7 +2233,7 @@
       }
     },
     "Facsímil 15/19-laboratorio-integrador.ipynb": {
-      "sha256": "7c4d3001f0efcdd715964237b3b73adbef0b6ce128263cf0c54d9a4dd8c27a0d",
+      "sha256": "a56b83fa7ce5741c5cffc01dfa2df456abba279261ff384f0f88e1aaa6a3f70f",
       "before": {
         "words": 356,
         "markdown_cells": 10,
@@ -2238,14 +2247,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 15.55,
+          "seconds": 7.25,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.55,
+          "seconds": 4.67,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -2253,7 +2262,7 @@
       }
     },
     "Facsímil 16/01-del-dato-al-grafo.ipynb": {
-      "sha256": "3847170652310963f947f1eec914bf8d9325fa783b00c0acab2eadf3a70316ad",
+      "sha256": "fb026680f8e5c3b2dfea38b475f6b49949c553a49e4967c0ed38aa7c22515c11",
       "before": {
         "words": 300,
         "markdown_cells": 10,
@@ -2267,14 +2276,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.43,
+          "seconds": 1.29,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.53,
+          "seconds": 1.69,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2282,7 +2291,7 @@
       }
     },
     "Facsímil 16/02-matrices-grafos.ipynb": {
-      "sha256": "b2aed7fd90769c66da62203414ed90d71db1a9725ceb6e6dbffc3cdb5571bc6b",
+      "sha256": "155672ce40a1ec6ce12d12b2f07e3a1d0458c5f0748a0518179e415390f3b50d",
       "before": {
         "words": 289,
         "markdown_cells": 10,
@@ -2296,14 +2305,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.65,
+          "seconds": 1.51,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.07,
+          "seconds": 2.15,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2311,7 +2320,7 @@
       }
     },
     "Facsímil 16/03-centralidad-comunidades.ipynb": {
-      "sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48",
+      "sha256": "d50f3d25f6e9ae2e9d2c6bf78e8c8af40bdfc2dfbd320c1e85685031df5336b2",
       "before": {
         "words": 287,
         "markdown_cells": 10,
@@ -2325,14 +2334,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.15,
+          "seconds": 2.42,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.98,
+          "seconds": 3.98,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2340,7 +2349,7 @@
       }
     },
     "Facsímil 16/04-embeddings-nodos.ipynb": {
-      "sha256": "b9a18dae7f319946da761dac28bf2dc7d436eabbf700b52e6631390cadd4aa15",
+      "sha256": "a0200ff4df5218cd1291b416cff9e3e4192aefe9d092f80e8883e0e615f51c83",
       "before": {
         "words": 297,
         "markdown_cells": 10,
@@ -2354,14 +2363,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.25,
+          "seconds": 3.64,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.37,
+          "seconds": 3.64,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2369,7 +2378,7 @@
       }
     },
     "Facsímil 16/05-message-passing.ipynb": {
-      "sha256": "31a9a58a785305b57552f6c865091d6399603cef2225307141f5d85d5419a185",
+      "sha256": "5ad266ace78f0fdb914392ee8887ee07d8234179bfc0bb323877721f0f1d9ffd",
       "before": {
         "words": 275,
         "markdown_cells": 10,
@@ -2383,14 +2392,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 12.71,
+          "seconds": 6.8,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.46,
+          "seconds": 6.48,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -2398,7 +2407,7 @@
       }
     },
     "Facsímil 16/06-gcn.ipynb": {
-      "sha256": "88cf0e1521bb69bf0e17a02337ad950be8a27e7aee3d1d93aca33c631ffd1cb7",
+      "sha256": "11c7a5164ea7e03ca8bd9b2f4fcb37dd7bb441cbfa0c0223fdf0c0f2cb366c77",
       "before": {
         "words": 285,
         "markdown_cells": 10,
@@ -2412,14 +2421,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 13.17,
+          "seconds": 6.58,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.99,
+          "seconds": 6.3,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -2427,7 +2436,7 @@
       }
     },
     "Facsímil 16/07-graphsage.ipynb": {
-      "sha256": "30928a30e82c97d2f832774229e05d0393253969a1b2ea4f067fb139d5bac1f3",
+      "sha256": "48b568e022071980115e378faff18e36fbba522d20c53ba4bdca1e17e7d29fd5",
       "before": {
         "words": 279,
         "markdown_cells": 10,
@@ -2441,14 +2450,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 18.36,
+          "seconds": 9.09,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 18.37,
+          "seconds": 8.7,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -2456,7 +2465,7 @@
       }
     },
     "Facsímil 16/08-gat.ipynb": {
-      "sha256": "b774bc15caa6f32fe85b0c0aa54b16d742e337ce760d213149f91f7e4fd9d0c7",
+      "sha256": "761952c2c4d8035456da488e7d35e5d531282a05ffd2c7b2392e7331c181de08",
       "before": {
         "words": 291,
         "markdown_cells": 10,
@@ -2470,14 +2479,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 13.29,
+          "seconds": 6.96,
           "cells": 9,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 16.32,
+          "seconds": 6.29,
           "cells": 9,
           "figures": 1,
           "warnings": {}
@@ -2485,7 +2494,7 @@
       }
     },
     "Facsímil 16/09-tareas-grafos.ipynb": {
-      "sha256": "edf776cb18173bc590dbf3b7f9f43cbbcb435dad72fb701cfc3d1f43251a298b",
+      "sha256": "50c1226e183ff235fb226de2865f251880407f0ca10195c4c102ff8b4ef7cdce",
       "before": {
         "words": 315,
         "markdown_cells": 10,
@@ -2499,14 +2508,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 12.0,
+          "seconds": 6.94,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.47,
+          "seconds": 7.38,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2514,7 +2523,7 @@
       }
     },
     "Facsímil 16/10-heterogeneos-temporales.ipynb": {
-      "sha256": "87f9a2910c67bebf3ca73250478fa87df174a151cdf331e311bc9d214427a16d",
+      "sha256": "332edf92670e77ab37f865cd3e233dc559d736d5381ced85b664523d20f90d91",
       "before": {
         "words": 305,
         "markdown_cells": 10,
@@ -2528,14 +2537,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 14.87,
+          "seconds": 8.45,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 16.41,
+          "seconds": 7.99,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2543,7 +2552,7 @@
       }
     },
     "Facsímil 16/11-recomendadores.ipynb": {
-      "sha256": "9df03567280bc8fbb35ce47aa134d945ed55cd0bbe44910e33b6d6980977a78a",
+      "sha256": "0d6113434a6977426f49a9baba47970032edc9b36c059e5eedd98b469f54af7b",
       "before": {
         "words": 301,
         "markdown_cells": 10,
@@ -2557,14 +2566,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.4,
+          "seconds": 1.63,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.1,
+          "seconds": 1.72,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2572,7 +2581,7 @@
       }
     },
     "Facsímil 16/12-graph-transformers.ipynb": {
-      "sha256": "256a1df60a6e0123170827e3e119ad11327f79a49c06c7c1a759ed6360cc6d76",
+      "sha256": "93859c453fc76c20f99e27c7c6351a631e9a2a285b491aec373db715c224cf91",
       "before": {
         "words": 319,
         "markdown_cells": 10,
@@ -2586,14 +2595,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.36,
+          "seconds": 10.1,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 16.09,
+          "seconds": 9.3,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2601,7 +2610,7 @@
       }
     },
     "Facsímil 16/13-grafos-conocimiento.ipynb": {
-      "sha256": "1940bcf2db2624f0cdd3452e0addc4b6b868c59af73bf414edc3666d140cf7b8",
+      "sha256": "791d87bfa007486f9dfa6d48661ee875ddc8ad28c174cead8ac925cefa56fa60",
       "before": {
         "words": 306,
         "markdown_cells": 10,
@@ -2615,14 +2624,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.67,
+          "seconds": 8.0,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.15,
+          "seconds": 6.58,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2630,7 +2639,7 @@
       }
     },
     "Facsímil 16/14-autosupervisado.ipynb": {
-      "sha256": "aace121bd8f89fd50f0bdd9388f7c3f7781eebb219b01c409d19fe15f7dba8a1",
+      "sha256": "0a25822dac35215ca9d030113ef0cba8b9a13b57c77d4a8be0dafc35ae8e0add",
       "before": {
         "words": 302,
         "markdown_cells": 10,
@@ -2644,14 +2653,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 19.07,
+          "seconds": 9.27,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 25.0,
+          "seconds": 8.27,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2659,7 +2668,7 @@
       }
     },
     "Facsímil 16/15-clasificacion-grafos.ipynb": {
-      "sha256": "aed71b753079a105694cdc9d241784326416b70be3fb444e7d993a81ff2b393e",
+      "sha256": "84df128efcc605339579ee960c023d987bd5110ba0c615fd1cd02904defe71b5",
       "before": {
         "words": 313,
         "markdown_cells": 10,
@@ -2673,14 +2682,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.83,
+          "seconds": 8.33,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.16,
+          "seconds": 7.76,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2688,7 +2697,7 @@
       }
     },
     "Facsímil 16/16-geometria-equivarianza.ipynb": {
-      "sha256": "a9b45c848765cd65908c6c1f5aad74c3289e317f011fe4633d7dea893c53b497",
+      "sha256": "07335a6b3a2b6382bd9b08107a7a2d5ba86590141f6f978620adead61ddbd852",
       "before": {
         "words": 343,
         "markdown_cells": 10,
@@ -2702,14 +2711,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.54,
+          "seconds": 1.62,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.48,
+          "seconds": 1.38,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2717,7 +2726,7 @@
       }
     },
     "Facsímil 16/17-expresividad-limites.ipynb": {
-      "sha256": "5ee09d6937741c0c4029eef53ac8630432c553d195e0baee6fc390eaf2c5eef8",
+      "sha256": "54ef217ae9cc30982747acf79d05f6f18d68fd5b8ab40f4ddabb68ec19c3beeb",
       "before": {
         "words": 355,
         "markdown_cells": 10,
@@ -2731,14 +2740,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.73,
+          "seconds": 1.98,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.17,
+          "seconds": 2.49,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2746,7 +2755,7 @@
       }
     },
     "Facsímil 16/18-generacion-grafos.ipynb": {
-      "sha256": "ef950e73eacb0d2f1d736a513bc409f4701ad269f746c123ca3a7895c07bae79",
+      "sha256": "1faf11e852141fc930e9460d10676741aff592d30e33adfdaaec3a145c196fc9",
       "before": {
         "words": 347,
         "markdown_cells": 10,
@@ -2760,14 +2769,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.75,
+          "seconds": 2.11,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.88,
+          "seconds": 2.71,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2775,7 +2784,7 @@
       }
     },
     "Facsímil 16/19-evaluacion-grafos.ipynb": {
-      "sha256": "10a5b7502586920027e12a9ebea449c24ecaf0632608aa9f85d78178e6593171",
+      "sha256": "bb07b511066f722b04351881bffb0d1bd9bceec31808895cd4adc842e3643e4d",
       "before": {
         "words": 339,
         "markdown_cells": 10,
@@ -2789,14 +2798,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.42,
+          "seconds": 1.7,
           "cells": 9,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.08,
+          "seconds": 1.47,
           "cells": 9,
           "figures": 2,
           "warnings": {}
@@ -2804,7 +2813,7 @@
       }
     },
     "Facsímil 16/20-laboratorio-integrador.ipynb": {
-      "sha256": "f32513952eddf48d3bdc40a291ce45363a63fb008aff150d09a2195907b9d54d",
+      "sha256": "f701a7a807e0a8cab2f6df3aee9ea9da15de576c6b5db827131c06584f49cb7f",
       "before": {
         "words": 358,
         "markdown_cells": 11,
@@ -2818,14 +2827,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 23.84,
+          "seconds": 13.53,
           "cells": 11,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 18.02,
+          "seconds": 10.33,
           "cells": 11,
           "figures": 2,
           "warnings": {}
@@ -2833,7 +2842,7 @@
       }
     },
     "Facsímil 17/01-prediccion-decision.ipynb": {
-      "sha256": "aa409dd9c45aa45712b2ee5dde9a3cf55484d54d1125c89f3129cc8f48cc2892",
+      "sha256": "e2c911f79db672e47f0370c80c1f1fa98822bb2beaae5a22804a95fbfacf69cd",
       "before": {
         "words": 170,
         "markdown_cells": 10,
@@ -2847,14 +2856,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.78,
+          "seconds": 1.08,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.92,
+          "seconds": 2.1,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2862,7 +2871,7 @@
       }
     },
     "Facsímil 17/02-convexidad.ipynb": {
-      "sha256": "26aff54bce16ead34f42f40d7739d68eb6b834129beef2d26a032b46fa03a3a9",
+      "sha256": "f168968d34220236e0fbf38b4cb04c31b3656fd4fa142342d83feb5d5f481fdb",
       "before": {
         "words": 199,
         "markdown_cells": 10,
@@ -2876,14 +2885,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.22,
+          "seconds": 1.11,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.47,
+          "seconds": 2.67,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2891,7 +2900,7 @@
       }
     },
     "Facsímil 17/03-gradientes.ipynb": {
-      "sha256": "345c4034fd0dc3e0c8daa217a2d1430b0476a8803d099cac6ad0316eac10f781",
+      "sha256": "4ec60dda784edeac641733ba0e27c9483f671b8b7afdde07b01f8b633e55b28f",
       "before": {
         "words": 188,
         "markdown_cells": 10,
@@ -2905,14 +2914,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.81,
+          "seconds": 1.02,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.48,
+          "seconds": 3.11,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2920,7 +2929,7 @@
       }
     },
     "Facsímil 17/04-kkt.ipynb": {
-      "sha256": "409e729952412d53d42b2c0114c5508af6c15c9a64bbbe186fa9a4493f1cbf7f",
+      "sha256": "3c2cbe9f0002b76f766a70943028cb267312bcac76ae04215bdf1ea365ab7d84",
       "before": {
         "words": 188,
         "markdown_cells": 10,
@@ -2934,14 +2943,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.05,
+          "seconds": 2.33,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 16.22,
+          "seconds": 7.1,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2949,7 +2958,7 @@
       }
     },
     "Facsímil 17/05-programacion-lineal.ipynb": {
-      "sha256": "f250e1e2fc34d0f17b1549fd8b0b9904042e73f4f100db4147d9c9e800902817",
+      "sha256": "db754b3008abd4cf62b934d3ff4e8b4c5171fe3190d7c98b72333c687ac41265",
       "before": {
         "words": 187,
         "markdown_cells": 10,
@@ -2963,14 +2972,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.33,
+          "seconds": 2.61,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 13.35,
+          "seconds": 6.98,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -2978,7 +2987,7 @@
       }
     },
     "Facsímil 17/06-dualidad.ipynb": {
-      "sha256": "2d204d38f5a0f1efa3adc9b95b881ac828e1e6a7f55c50c042521ac18f31cd4a",
+      "sha256": "357e42157eb9afc7675cb7d8c2d104e82ed715a93a5f4f90c07f3f25991556b1",
       "before": {
         "words": 187,
         "markdown_cells": 10,
@@ -2992,14 +3001,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.29,
+          "seconds": 3.15,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.91,
+          "seconds": 6.77,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3007,7 +3016,7 @@
       }
     },
     "Facsímil 17/07-entera-mixta.ipynb": {
-      "sha256": "303af6aba2e85be7648c928ffc2e2b6d7c7968025e8970f582088826031c9a74",
+      "sha256": "8c290f7e32a657a5713404aaa70b7dc0d64b6e69edf1524350b0afbb1b29eeda",
       "before": {
         "words": 189,
         "markdown_cells": 10,
@@ -3021,14 +3030,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.91,
+          "seconds": 3.24,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 13.11,
+          "seconds": 6.68,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3036,7 +3045,7 @@
       }
     },
     "Facsímil 17/08-cp-sat.ipynb": {
-      "sha256": "cf85dc3e3777df795bd6cf0ad135b1762a2d9d834dbdb4ca36c5a06110e1889f",
+      "sha256": "59e35f47358724e9fa472197a70bbd917a0034d2fd85e2f8d696e762aae4ba5f",
       "before": {
         "words": 186,
         "markdown_cells": 10,
@@ -3050,14 +3059,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.44,
+          "seconds": 3.26,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 35.72,
+          "seconds": 6.88,
           "cells": 10,
           "figures": 1,
           "warnings": {
@@ -3067,7 +3076,7 @@
       }
     },
     "Facsímil 17/09-flujos.ipynb": {
-      "sha256": "043aed047d664618ee9b16eef0ff748b62d2a03e3cd3a1c8c2a85d4bd587e316",
+      "sha256": "4a872daf83d6da2d35f10cb62efba3ed11eb3e510f1b86873e1c61c91db44f4b",
       "before": {
         "words": 189,
         "markdown_cells": 10,
@@ -3081,14 +3090,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.1,
+          "seconds": 2.62,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.05,
+          "seconds": 4.97,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3096,7 +3105,7 @@
       }
     },
     "Facsímil 17/10-mochila.ipynb": {
-      "sha256": "95a15cf41672c1490876e0cfc5ad1b771dd8797a66c4cd4c49dc640f5439fa41",
+      "sha256": "3e94c2a37aa31f5e9924495cdd4da7f72b6316fe71e7260c8fe98602f51eca57",
       "before": {
         "words": 191,
         "markdown_cells": 10,
@@ -3110,14 +3119,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.69,
+          "seconds": 1.44,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.44,
+          "seconds": 2.39,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3125,7 +3134,7 @@
       }
     },
     "Facsímil 17/11-scheduling.ipynb": {
-      "sha256": "979dcd00a2d47388c2e8e33e2e6dce8182cf9d8900b24dddc8d711975f1ed346",
+      "sha256": "061c9e6667ad45b65b78389a612de3c3cf810d2d571e24ef475973d81bd502b6",
       "before": {
         "words": 194,
         "markdown_cells": 10,
@@ -3139,14 +3148,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.74,
+          "seconds": 1.37,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.14,
+          "seconds": 2.41,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3154,7 +3163,7 @@
       }
     },
     "Facsímil 17/12-rutas.ipynb": {
-      "sha256": "af5f0d6257ac42790fd2c0d442e7cd204008cdaf85d63004ed8a64fd48bf092e",
+      "sha256": "28eab7eb7ee7416fa171e5ca0b1c6c822212eb51fa01859ed7a05c6a51a620a0",
       "before": {
         "words": 186,
         "markdown_cells": 10,
@@ -3168,14 +3177,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.81,
+          "seconds": 1.34,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.99,
+          "seconds": 2.56,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3183,7 +3192,7 @@
       }
     },
     "Facsímil 17/13-heuristicas.ipynb": {
-      "sha256": "89397939170de7a94ef3c149a8bf4877e6b7cba016a4baf7d8d37454b9a4c8c1",
+      "sha256": "ac95e3d36bc9f286f9051a8253da77e9ba1eb754ddc336be6c25149f7f143c46",
       "before": {
         "words": 190,
         "markdown_cells": 10,
@@ -3197,14 +3206,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.24,
+          "seconds": 3.1,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 10.63,
+          "seconds": 5.0,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3212,7 +3221,7 @@
       }
     },
     "Facsímil 17/14-pareto.ipynb": {
-      "sha256": "da7dcc24d63c304e16c6c7d04a6d501e71dbb7c5441e68259b1ea9533aa664cb",
+      "sha256": "17e885a9a0b565c061cdb8d400436d2a9c469f4939e05cd801b3468d631ec0f8",
       "before": {
         "words": 186,
         "markdown_cells": 10,
@@ -3226,14 +3235,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.68,
+          "seconds": 1.37,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.19,
+          "seconds": 3.14,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3241,7 +3250,7 @@
       }
     },
     "Facsímil 17/15-estocastica.ipynb": {
-      "sha256": "08131c60b4fd7373a3ef62504dbf0fc26a32751c5b4a8478b158ef308963f49e",
+      "sha256": "91bd9180a6ae23401cfabc013d40d189e27b613cef56798247046554e0e6a37b",
       "before": {
         "words": 188,
         "markdown_cells": 10,
@@ -3255,14 +3264,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.57,
+          "seconds": 1.4,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.06,
+          "seconds": 2.75,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3270,7 +3279,7 @@
       }
     },
     "Facsímil 17/16-robustez.ipynb": {
-      "sha256": "f8aa40e961bd2e1f50c700d396f1c6b1004ee43a7eb09a1525dc9f90603693fd",
+      "sha256": "e37e901531c2feefb25f7d73f10f1eba12bb8fc77fd73d45119bcf918c80ef6e",
       "before": {
         "words": 194,
         "markdown_cells": 10,
@@ -3284,14 +3293,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.64,
+          "seconds": 1.28,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.08,
+          "seconds": 2.73,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3299,7 +3308,7 @@
       }
     },
     "Facsímil 17/17-aprendizaje-decisiones.ipynb": {
-      "sha256": "eb6c14542750f845d4a1e6e9333c7b617a43d21cfd4ca2199bc62a5a8e5f0d36",
+      "sha256": "c83bf019e02e5eee99353597272ce96a35a66f429bb5055928784c513c626d0e",
       "before": {
         "words": 198,
         "markdown_cells": 10,
@@ -3313,14 +3322,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.53,
+          "seconds": 1.23,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.04,
+          "seconds": 2.93,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3328,7 +3337,7 @@
       }
     },
     "Facsímil 17/18-laboratorio-integrador.ipynb": {
-      "sha256": "1fafc5d7c5579ef939f81a16a40a26e8d3bca9d0ea41f13109fd0fc3c442ece9",
+      "sha256": "bccaaf6faa28ee18f1b1a1865591ab32c12cfecdf3afda213e6137a60ed216fc",
       "before": {
         "words": 243,
         "markdown_cells": 12,
@@ -3342,14 +3351,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.59,
+          "seconds": 1.57,
           "cells": 11,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.74,
+          "seconds": 3.54,
           "cells": 11,
           "figures": 1,
           "warnings": {}
@@ -3357,7 +3366,7 @@
       }
     },
     "Facsímil 18/01-seleccion.ipynb": {
-      "sha256": "2eb264aac530c3fb11aa3f971b120fbc94b66987f768e5a913209a9ad2997c7d",
+      "sha256": "7145230d2a945cab8413666abcd51d68b9a811e6e35e7fd98f20dc065d23e7f0",
       "before": {
         "words": 286,
         "markdown_cells": 10,
@@ -3371,14 +3380,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.85,
+          "seconds": 1.78,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.17,
+          "seconds": 2.37,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3386,7 +3395,7 @@
       }
     },
     "Facsímil 18/02-riesgo-concentracion.ipynb": {
-      "sha256": "03753316106ab8ba47339063b3991fd620618d7cddafb3da99606a65d4620d23",
+      "sha256": "cab3c708d77f93f7510fed6a77c1ac03f1e00849550d0fd2b719f665618285bb",
       "before": {
         "words": 240,
         "markdown_cells": 10,
@@ -3400,14 +3409,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.61,
+          "seconds": 1.62,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.28,
+          "seconds": 2.18,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3415,7 +3424,7 @@
       }
     },
     "Facsímil 18/03-capacidad-vc.ipynb": {
-      "sha256": "e579aad39232b8823842384f28353c97fa2532ae08740f7167d59ac14c6f9c29",
+      "sha256": "840565f514864e5ea50aae5263839e6f97a5b08c71ee43ff7f53c9c8c5fe9fab",
       "before": {
         "words": 232,
         "markdown_cells": 10,
@@ -3429,14 +3438,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.71,
+          "seconds": 1.74,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.32,
+          "seconds": 1.79,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3444,7 +3453,7 @@
       }
     },
     "Facsímil 18/04-sesgo-varianza.ipynb": {
-      "sha256": "aa5b284e0e8907d118be9609590bea2b15d3ddf9494f3814b0f6962a44be7690",
+      "sha256": "c027005bcca2c0d0a4117fb2d620b4c4ec7f4da5e764b65d76a4fbaeb240eeb1",
       "before": {
         "words": 228,
         "markdown_cells": 10,
@@ -3458,14 +3467,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.03,
+          "seconds": 1.92,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.22,
+          "seconds": 2.12,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3473,7 +3482,7 @@
       }
     },
     "Facsímil 18/05-regresion-lineal.ipynb": {
-      "sha256": "80873f6f04e92a9adc2dd06ee41dae0a7303f1f1ec639e3a093c61f3ca39779e",
+      "sha256": "28d6df9237c5d5e85410c2d40cc06112bc3c1c1b2164f63f7a82d872c1f79f05",
       "before": {
         "words": 242,
         "markdown_cells": 10,
@@ -3487,14 +3496,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.64,
+          "seconds": 1.81,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.64,
+          "seconds": 1.78,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3502,7 +3511,7 @@
       }
     },
     "Facsímil 18/06-regularizacion.ipynb": {
-      "sha256": "5b4e0b88f857fb135999e7348d9651a4f0c458d45ee7eba99aef0a346bdbed03",
+      "sha256": "757adbc05542abb0e113a89aeaa85fe7968c60b9ad40fa60dc12f3f93cbd52c1",
       "before": {
         "words": 236,
         "markdown_cells": 10,
@@ -3516,14 +3525,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.23,
+          "seconds": 5.75,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 17.0,
+          "seconds": 5.0,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3531,7 +3540,7 @@
       }
     },
     "Facsímil 18/07-logistica.ipynb": {
-      "sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd",
+      "sha256": "34a81a044ba762f19d3d65832e72d63f8c22818f2fc937bcd77a47475b11e586",
       "before": {
         "words": 224,
         "markdown_cells": 10,
@@ -3545,14 +3554,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.9,
+          "seconds": 7.2,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 23.39,
+          "seconds": 6.47,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3560,7 +3569,7 @@
       }
     },
     "Facsímil 18/08-vecinos.ipynb": {
-      "sha256": "dd09ad24efffd7d4a28ef0376ff4741827b8c4a344f1e7cf675d45d822696f5d",
+      "sha256": "6b0f7e1f5c6129b42c487a11eb571dbab7e3ac4c3eb9f0f1086328ef722a568e",
       "before": {
         "words": 231,
         "markdown_cells": 10,
@@ -3574,14 +3583,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.33,
+          "seconds": 4.9,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 17.53,
+          "seconds": 4.88,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3589,7 +3598,7 @@
       }
     },
     "Facsímil 18/09-arboles.ipynb": {
-      "sha256": "c3adfb52de549d57547f234d9216d30b84de8945e07d70e7edfc37af3352d266",
+      "sha256": "8ccc73f0e636c2528714a514248f2cd64a53afa914e4d0e88ccded465cde6448",
       "before": {
         "words": 228,
         "markdown_cells": 10,
@@ -3603,14 +3612,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.87,
+          "seconds": 6.06,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 27.52,
+          "seconds": 6.81,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3618,7 +3627,7 @@
       }
     },
     "Facsímil 18/10-bagging.ipynb": {
-      "sha256": "c7b03e76c73503eeac20d9919dd09ea4cb3096233dd9d2f5a2b372a753866231",
+      "sha256": "7e8c7bbe46d6a5137a5a32ab9f81740bc2994ca3119b57228d7adfb9b3703e77",
       "before": {
         "words": 228,
         "markdown_cells": 10,
@@ -3632,14 +3641,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 10.27,
+          "seconds": 7.16,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 31.65,
+          "seconds": 8.25,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3647,7 +3656,7 @@
       }
     },
     "Facsímil 18/11-boosting.ipynb": {
-      "sha256": "7afc7d0efa225e56b2b614e4e4181f597d33d079a2a332799c342f80191df990",
+      "sha256": "c8a7f7d4749a9359f9585b608e3034c810ad44b692e73d8ac2cd011f5941f49a",
       "before": {
         "words": 228,
         "markdown_cells": 10,
@@ -3661,14 +3670,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 9.05,
+          "seconds": 6.97,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 29.51,
+          "seconds": 7.67,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3676,7 +3685,7 @@
       }
     },
     "Facsímil 18/12-kernels-svm.ipynb": {
-      "sha256": "a3e9764d9e8af680f684969b99a12712533941d399bca7e61f069ba6f22323e7",
+      "sha256": "d40b1dfd63e713c03ca4c5001cb996c343c64efc272654f91341cd57def66b23",
       "before": {
         "words": 229,
         "markdown_cells": 10,
@@ -3690,14 +3699,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.72,
+          "seconds": 5.13,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 8.35,
+          "seconds": 5.74,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3705,7 +3714,7 @@
       }
     },
     "Facsímil 18/13-clustering.ipynb": {
-      "sha256": "96d79233a240c1bb19aa33d4d727841bc828e94e1b4d3d776f552e54a51f8fd7",
+      "sha256": "77b1630ac1c7955f5b5a64ea03257678848658b9069772f00a8d90df854eafad",
       "before": {
         "words": 224,
         "markdown_cells": 10,
@@ -3719,14 +3728,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.95,
+          "seconds": 7.65,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.8,
+          "seconds": 6.66,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3734,7 +3743,7 @@
       }
     },
     "Facsímil 18/14-pca.ipynb": {
-      "sha256": "9b9f0653d29270abda7b469ad74a4fc0f765dd1f8453fd507dfa6554dad8d314",
+      "sha256": "dc24693bf40a64935bfcec10dc67656f0f878677c32e9895bb7078e7debf4918",
       "before": {
         "words": 239,
         "markdown_cells": 10,
@@ -3748,7 +3757,7 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.48,
+          "seconds": 5.9,
           "cells": 10,
           "figures": 1,
           "warnings": {
@@ -3757,7 +3766,7 @@
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.3,
+          "seconds": 5.15,
           "cells": 10,
           "figures": 1,
           "warnings": {
@@ -3767,7 +3776,7 @@
       }
     },
     "Facsímil 18/15-seleccion-modelos.ipynb": {
-      "sha256": "c8850d7fec5b00ddfa0c2a4db51bb016d13977c60dd9fe591311653870cc0a7c",
+      "sha256": "1546bb82603d821f5f33cf4bda199a0b1c1e4841ee0242a751b74449aeb3adda",
       "before": {
         "words": 235,
         "markdown_cells": 10,
@@ -3781,14 +3790,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.41,
+          "seconds": 3.2,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.22,
+          "seconds": 3.14,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3796,7 +3805,7 @@
       }
     },
     "Facsímil 18/16-shift.ipynb": {
-      "sha256": "876c92346ecbe10c4b159d56c4dfb89a6e3bfe3c08764a3ac7c7d984f0580986",
+      "sha256": "0e86a8411125cd588eba4593fac788c60e546701834c6a86a4b134cc11ffd606",
       "before": {
         "words": 244,
         "markdown_cells": 10,
@@ -3810,14 +3819,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.79,
+          "seconds": 4.52,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 8.23,
+          "seconds": 4.65,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3825,7 +3834,7 @@
       }
     },
     "Facsímil 18/17-incertidumbre.ipynb": {
-      "sha256": "7cacb9148e487c32668a3201a663a3608b6a37bcb34cc03f09ef5752874fe14c",
+      "sha256": "fba5455f342b1c4e8a57dbae7b279af535ca09e3c688fea769470b5fd58d570a",
       "before": {
         "words": 221,
         "markdown_cells": 10,
@@ -3839,14 +3848,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.95,
+          "seconds": 1.55,
           "cells": 10,
           "figures": 1,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.54,
+          "seconds": 2.06,
           "cells": 10,
           "figures": 1,
           "warnings": {}
@@ -3854,7 +3863,7 @@
       }
     },
     "Facsímil 18/18-laboratorio-integrador.ipynb": {
-      "sha256": "621765ee4fbee7fc72171d4a8a42d2c983e76b03c59785da9227ec1a9bbccd36",
+      "sha256": "148221c98d6399a920827024cc40a2247235e04aef8a58debac6fec66f64298f",
       "before": {
         "words": 293,
         "markdown_cells": 12,
@@ -3868,7 +3877,7 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 10.47,
+          "seconds": 8.86,
           "cells": 11,
           "figures": 2,
           "warnings": {
@@ -3877,7 +3886,7 @@
         },
         "3.13": {
           "status": "ok",
-          "seconds": 18.01,
+          "seconds": 10.79,
           "cells": 11,
           "figures": 2,
           "warnings": {
@@ -3887,7 +3896,7 @@
       }
     },
     "Facsímil 19/01-generativos-discriminativos.ipynb": {
-      "sha256": "8552e40a4fdbe61e5dea73461e7ab61c4d02179a99a547166547b7d3f79f1c52",
+      "sha256": "0e93ac5de429a2a4321490ddb383c0101ab0a219b470f69e84143cf849ac8cf3",
       "before": {
         "words": 279,
         "markdown_cells": 10,
@@ -3901,14 +3910,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.75,
+          "seconds": 4.18,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 14.54,
+          "seconds": 5.86,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -3916,7 +3925,7 @@
       }
     },
     "Facsímil 19/02-conjuntas-condicionales.ipynb": {
-      "sha256": "7c0e689d2710dfcfbf8bebc77a3f07e04ab5cd15ec4c895fb2de9d73d835c536",
+      "sha256": "0e670032b023e6ee232e74f19ffa7356b1b626d4388d528ca5cfc5df9cef70f6",
       "before": {
         "words": 259,
         "markdown_cells": 10,
@@ -3930,14 +3939,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.81,
+          "seconds": 2.98,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 8.39,
+          "seconds": 3.86,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -3945,7 +3954,7 @@
       }
     },
     "Facsímil 19/03-verosimilitud-fisher.ipynb": {
-      "sha256": "2d7078268b3e966ce4af49e1fc41c658aeb797bcda9dc52ad6ee53b64c7aac4c",
+      "sha256": "4b265c88fac25ca5a717448abcebf17c68228972688ee07ee091e8106b90387d",
       "before": {
         "words": 229,
         "markdown_cells": 10,
@@ -3959,14 +3968,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.69,
+          "seconds": 3.21,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.66,
+          "seconds": 3.99,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -3974,7 +3983,7 @@
       }
     },
     "Facsímil 19/04-exponenciales-suficiencia.ipynb": {
-      "sha256": "78566115e3af50fae3736ad7d09b8e4c9811bb30ab2c1318824b1999e8592ee9",
+      "sha256": "9f0d9e03d53b20992c786e0ab2c522aef262d03cdc375b51487a4500bdb7a777",
       "before": {
         "words": 242,
         "markdown_cells": 10,
@@ -3988,14 +3997,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.66,
+          "seconds": 3.24,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.28,
+          "seconds": 3.97,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4003,7 +4012,7 @@
       }
     },
     "Facsímil 19/05-prior-map.ipynb": {
-      "sha256": "1e7377ab57699f372dcbe5fb91fc4514840216feac60660300a8fbd169e4d213",
+      "sha256": "c78a42b959298ff865de5b57e4cee30444c61e4cc5598d192d3253dafe1e78fd",
       "before": {
         "words": 230,
         "markdown_cells": 10,
@@ -4017,14 +4026,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.01,
+          "seconds": 5.38,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 15.3,
+          "seconds": 8.64,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4032,7 +4041,7 @@
       }
     },
     "Facsímil 19/06-conjugacion-predictiva.ipynb": {
-      "sha256": "380a99d020132e711162a4e6a32fbc8802b4c4372058c417ee6f866b33dd6db4",
+      "sha256": "899554b37995cacc2b8dcd969a65f0b3f276088a01e6e2707b6afd6f306a2411",
       "before": {
         "words": 227,
         "markdown_cells": 10,
@@ -4046,14 +4055,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.45,
+          "seconds": 5.09,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.85,
+          "seconds": 8.9,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -4061,7 +4070,7 @@
       }
     },
     "Facsímil 19/07-regresion-bayesiana.ipynb": {
-      "sha256": "3e671d67cdf166b071657757bc743dbb3550f8f9787d8249ce30cf90f4ce9861",
+      "sha256": "92c98d94ffeae220283807139c7e7491d0d26eef2a465c669d4d5ef8089433d5",
       "before": {
         "words": 222,
         "markdown_cells": 10,
@@ -4075,14 +4084,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 9.17,
+          "seconds": 4.71,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 11.56,
+          "seconds": 8.82,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4090,7 +4099,7 @@
       }
     },
     "Facsímil 19/08-jerarquicos.ipynb": {
-      "sha256": "9c85fad6ee59a5907f0d6bbc8e9bd923523354458ff9897ac61a0062c3918ab4",
+      "sha256": "f628246d28978802feec713daba7915fff3ca13abb3988298f729d369bc8a1ae",
       "before": {
         "words": 210,
         "markdown_cells": 10,
@@ -4104,14 +4113,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.81,
+          "seconds": 2.62,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.87,
+          "seconds": 4.28,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4119,7 +4128,7 @@
       }
     },
     "Facsímil 19/09-procesos-gaussianos.ipynb": {
-      "sha256": "2088a879b80d50f887c0cbae65b0ace3e116573d1edd099ee835b46127e833ee",
+      "sha256": "5304cfbfb9b5450ce0de145e3a66af2656517ad61735944ae36976c49ec7f523",
       "before": {
         "words": 226,
         "markdown_cells": 10,
@@ -4133,14 +4142,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.35,
+          "seconds": 2.73,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.69,
+          "seconds": 4.02,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4148,7 +4157,7 @@
       }
     },
     "Facsímil 19/10-latentes-gmm.ipynb": {
-      "sha256": "00d44c04b153271bc7bf16fb8bd8133b98aead84978dc0c83cfd7e950a988b2d",
+      "sha256": "c87f72d72391156a85ec999eea33a34433cb18291930dc4d708f978fb4f6e364",
       "before": {
         "words": 209,
         "markdown_cells": 10,
@@ -4162,14 +4171,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.8,
+          "seconds": 4.72,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 11.48,
+          "seconds": 8.19,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4177,7 +4186,7 @@
       }
     },
     "Facsímil 19/11-em.ipynb": {
-      "sha256": "33107e3c17643c6d8fc07dc2867ba77ba2040da7615888534461da2cb537043b",
+      "sha256": "1c2274990d3aa42e2bfc191b0a81052d708031f34e979aeb532e92476b3200e1",
       "before": {
         "words": 213,
         "markdown_cells": 10,
@@ -4191,14 +4200,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 6.23,
+          "seconds": 4.77,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 11.24,
+          "seconds": 8.48,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4206,7 +4215,7 @@
       }
     },
     "Facsímil 19/12-redes-factores.ipynb": {
-      "sha256": "4fdf55a56492af2526db9b1a0631ee9a9c4985f2b1ce8b29fa7279ffb44aaf65",
+      "sha256": "02efa9ceb165fd883ad98d77b4d22546eb4cacab7ff25db35a3fa5eb195f515a",
       "before": {
         "words": 221,
         "markdown_cells": 10,
@@ -4220,14 +4229,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.97,
+          "seconds": 2.63,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.02,
+          "seconds": 4.09,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4235,7 +4244,7 @@
       }
     },
     "Facsímil 19/13-eliminacion-exacta.ipynb": {
-      "sha256": "511198c98d2890cbdefe05939dd7850aa3dd6f1e182045b88cb238119b520c83",
+      "sha256": "af077ada420b1c595e38cc761b2eb194d1f582fd0ce6e0f84483518017dc3cfa",
       "before": {
         "words": 235,
         "markdown_cells": 10,
@@ -4249,14 +4258,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.81,
+          "seconds": 2.62,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.08,
+          "seconds": 4.15,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4264,7 +4273,7 @@
       }
     },
     "Facsímil 19/14-belief-propagation.ipynb": {
-      "sha256": "e5a726754bf89b6283b3331aef01cb638e7e922259011dae61ce9a7de60d416a",
+      "sha256": "70f3ebb754537542fc2028a1b6c735bbfe48a7b5c1803e2157e36474144dfab7",
       "before": {
         "words": 217,
         "markdown_cells": 10,
@@ -4278,14 +4287,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.78,
+          "seconds": 2.95,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.64,
+          "seconds": 4.18,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4293,7 +4302,7 @@
       }
     },
     "Facsímil 19/15-hmm.ipynb": {
-      "sha256": "f35790b43836c29193b1cc7a6d3169cf9f9cd86bee37b60d11b12f8d5dedfb13",
+      "sha256": "cea167a899341c5d4fa39d8eb29313c0aa6151cf16ed13928e64300a19de6e0c",
       "before": {
         "words": 213,
         "markdown_cells": 10,
@@ -4307,14 +4316,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.95,
+          "seconds": 2.73,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.71,
+          "seconds": 4.26,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4322,7 +4331,7 @@
       }
     },
     "Facsímil 19/16-kalman-particulas.ipynb": {
-      "sha256": "f47e4160616966e29c5d4a92922403972d03b58e3e0ea9d8195ca81ee1c15a83",
+      "sha256": "36c198e3c8a616c08b9b617e073cbfa91ad282267e7106f96b33dcf738e866ad",
       "before": {
         "words": 230,
         "markdown_cells": 10,
@@ -4336,14 +4345,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.95,
+          "seconds": 2.88,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.49,
+          "seconds": 3.97,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4351,7 +4360,7 @@
       }
     },
     "Facsímil 19/17-monte-carlo.ipynb": {
-      "sha256": "85b76407b1e4135fcd30087e71342ea2bbcb56128c77d069d5ed8e0f2cb8f1ff",
+      "sha256": "4c745e863a67f4176ea35c6e11d1489ba7b4bfdeb068a89b229aecbf7197bb8f",
       "before": {
         "words": 225,
         "markdown_cells": 10,
@@ -4365,14 +4374,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.53,
+          "seconds": 5.44,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 10.42,
+          "seconds": 7.12,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4380,7 +4389,7 @@
       }
     },
     "Facsímil 19/18-mcmc.ipynb": {
-      "sha256": "6537c6c4ad51c35b086049ab193d3acb4f04ff8e34cff7914fab4ff80a5eff5d",
+      "sha256": "81ac9fc713ee019a5e0cce03a55ca60087b4adddd5a928ae3f4fabe4b57af4b9",
       "before": {
         "words": 221,
         "markdown_cells": 10,
@@ -4394,14 +4403,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.72,
+          "seconds": 3.68,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.6,
+          "seconds": 3.94,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4409,7 +4418,7 @@
       }
     },
     "Facsímil 19/19-hmc-nuts.ipynb": {
-      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101",
+      "sha256": "f582c607bbbe91f7a56626b0f2f57f11960cfe9d26d766328c9c209ec47525e4",
       "before": {
         "words": 229,
         "markdown_cells": 10,
@@ -4423,14 +4432,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 16.61,
+          "seconds": 15.14,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 35.44,
+          "seconds": 22.02,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -4438,7 +4447,7 @@
       }
     },
     "Facsímil 19/20-variacional.ipynb": {
-      "sha256": "83e0b97d951dfa01cb7b7477a4980b7ed6a9ba66f971f0ee581455c2b0f21918",
+      "sha256": "16d7398525fb7a936b0303cc447daaaeda3f1dcaeaf39eae81af91968e3edbc1",
       "before": {
         "words": 227,
         "markdown_cells": 10,
@@ -4452,14 +4461,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.68,
+          "seconds": 2.6,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.1,
+          "seconds": 3.44,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -4467,7 +4476,7 @@
       }
     },
     "Facsímil 19/21-ppl-sbc.ipynb": {
-      "sha256": "2711e852b167ecaf17bfafe8c5cef7aa51a067615607464ca2d67e2cedd9f5b3",
+      "sha256": "2f51f2c7185368b4a7418edde82f2a180ec545ab03f769a1f1e74ec79e875d2f",
       "before": {
         "words": 222,
         "markdown_cells": 10,
@@ -4481,14 +4490,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 17.17,
+          "seconds": 15.13,
           "cells": 10,
           "figures": 3,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 33.2,
+          "seconds": 23.63,
           "cells": 10,
           "figures": 3,
           "warnings": {}
@@ -4496,7 +4505,7 @@
       }
     },
     "Facsímil 19/22-laboratorio-integrador.ipynb": {
-      "sha256": "077f88be80a1c6bf705ee7c8b008ffeb97a0ac3224cb7be832275386df0bcf5f",
+      "sha256": "d9d9103ce5ab383874f22ca82b1c87c587b73e8166a710206c85bb3fd68e271a",
       "before": {
         "words": 320,
         "markdown_cells": 12,
@@ -4510,14 +4519,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 12.34,
+          "seconds": 10.84,
           "cells": 11,
           "figures": 5,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 18.37,
+          "seconds": 17.78,
           "cells": 11,
           "figures": 5,
           "warnings": {}
@@ -4525,7 +4534,7 @@
       }
     },
     "Facsímil 20/01-predecir-intervenir.ipynb": {
-      "sha256": "a45996fd3f734e6155816c6dc334dabf7de595e3ea1eab4fc5d4d9cc7b0aa822",
+      "sha256": "63ff53dc5b98eef4cc86c8d5069e6dde2b2f07f6fb7ec06354dde0db6d564ef5",
       "before": {
         "words": 224,
         "markdown_cells": 10,
@@ -4539,14 +4548,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.44,
+          "seconds": 1.87,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.45,
+          "seconds": 1.74,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4554,7 +4563,7 @@
       }
     },
     "Facsímil 20/02-resultados-potenciales.ipynb": {
-      "sha256": "3ea166ddd27dd2ac3110b000185c9f9faea4216c3f6e6ea6808f44df9b25ffda",
+      "sha256": "95811e1204336e07cc2594b326190f43370660cf0f2394d213e65752377d8692",
       "before": {
         "words": 217,
         "markdown_cells": 10,
@@ -4568,14 +4577,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.89,
+          "seconds": 2.12,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.92,
+          "seconds": 1.95,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4583,7 +4592,7 @@
       }
     },
     "Facsímil 20/03-dag-scm-do.ipynb": {
-      "sha256": "ef820623a209fe2835a139d02201f94b618f24ab0cad922d6fcb844d8ff6380a",
+      "sha256": "2025e4a5603b621c1c240e9db391f299fe6c70b2774a039bbbd0e865d269fbbc",
       "before": {
         "words": 204,
         "markdown_cells": 10,
@@ -4597,14 +4606,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.8,
+          "seconds": 2.12,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.17,
+          "seconds": 2.01,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4612,7 +4621,7 @@
       }
     },
     "Facsímil 20/04-dseparacion-ajuste.ipynb": {
-      "sha256": "b62fb82dd0c066f4f8c7a1df31f7ad5aa5bb58684e14b8e5246f1e2651bbb4f0",
+      "sha256": "54ba199b525de27f7a5a522e4ecb0ba6e4610c08a53137d7f5ac03f6fd547720",
       "before": {
         "words": 197,
         "markdown_cells": 10,
@@ -4626,14 +4635,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.84,
+          "seconds": 2.18,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.26,
+          "seconds": 2.06,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4641,7 +4650,7 @@
       }
     },
     "Facsímil 20/05-identificacion.ipynb": {
-      "sha256": "3197cdac2b48cc52ba1517e473687228d86712de5897812cca0708f67d13c3d9",
+      "sha256": "46c8dcd3e3357cafb214fb6444dfd16cfc13a36934f8996ddd26613165b0cc59",
       "before": {
         "words": 212,
         "markdown_cells": 10,
@@ -4655,14 +4664,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 2.82,
+          "seconds": 2.18,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.94,
+          "seconds": 1.99,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4670,7 +4679,7 @@
       }
     },
     "Facsímil 20/06-aleatorizacion.ipynb": {
-      "sha256": "4e1813c66b8c737a74661f5824bc267bb9292984a3f1be3c755b57dbb4ceaa10",
+      "sha256": "876de6c2cb2d325874c21a2e23f80bbc5c11e6319a2461d31d36554a290c4da5",
       "before": {
         "words": 203,
         "markdown_cells": 10,
@@ -4684,14 +4693,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.82,
+          "seconds": 4.39,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 6.57,
+          "seconds": 3.9,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4699,7 +4708,7 @@
       }
     },
     "Facsímil 20/07-potencia.ipynb": {
-      "sha256": "6654a319591bcd6f1f3ea2c08c15f7a9584e1155a46873ccc4cbe3f93881ec29",
+      "sha256": "e95c541d860452c14191032cdc060ea86eaf06e2eda7d8c2d25ec83274a9b66f",
       "before": {
         "words": 204,
         "markdown_cells": 10,
@@ -4713,14 +4722,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 7.38,
+          "seconds": 4.25,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 5.65,
+          "seconds": 3.5,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4728,7 +4737,7 @@
       }
     },
     "Facsímil 20/08-ab-testing.ipynb": {
-      "sha256": "e7f349ef0a743f82014d0197ed2ccc050857393de5ea0a2c0204b2b91ff9da77",
+      "sha256": "2ce13157c5a27ad2f75b6a56fbb6bd002117533ed57f6613805ebb926000532f",
       "before": {
         "words": 219,
         "markdown_cells": 10,
@@ -4742,14 +4751,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 8.2,
+          "seconds": 4.37,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 4.54,
+          "seconds": 3.65,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4757,7 +4766,7 @@
       }
     },
     "Facsímil 20/09-factoriales-cluster.ipynb": {
-      "sha256": "2c3f358b90c60c3b961c576f387385779363318b0dc1781d55884101d2e0dde5",
+      "sha256": "3ada10cf9aae3260f2e2242e12f806a8f72730eb0f030d6ee23c4bcb3c8d78c9",
       "before": {
         "words": 201,
         "markdown_cells": 10,
@@ -4771,14 +4780,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.71,
+          "seconds": 2.31,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.19,
+          "seconds": 2.09,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4786,7 +4795,7 @@
       }
     },
     "Facsímil 20/10-gformula.ipynb": {
-      "sha256": "d01a94020d2a782cedc35b814996d4b5aad7583e58ec3d84b1c332ccfc8b6455",
+      "sha256": "5c0aa0edc53b53090396e25f0895553b5c9a73b39fed3e49696af0baf444ab65",
       "before": {
         "words": 207,
         "markdown_cells": 10,
@@ -4800,14 +4809,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.27,
+          "seconds": 2.18,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.11,
+          "seconds": 2.24,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4815,7 +4824,7 @@
       }
     },
     "Facsímil 20/11-propensity.ipynb": {
-      "sha256": "fb686b63631855c5e2d6ceaa2317da18db49de7eac85ae4b4f16009f917b492b",
+      "sha256": "652bf58dd8d6b3bfe0f68874fd802f0ab12c6629864bb2942bea517e8ce1c71d",
       "before": {
         "words": 202,
         "markdown_cells": 10,
@@ -4829,14 +4838,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 4.79,
+          "seconds": 2.56,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.98,
+          "seconds": 2.69,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4844,7 +4853,7 @@
       }
     },
     "Facsímil 20/12-matching-weighting.ipynb": {
-      "sha256": "db343ec4c0b44cdd71416a20bb867facfa48ec619feb7d4f1e5d1df523142ad6",
+      "sha256": "39f363175d632875935c0768e0c10a34c21a0e2905c9c125aa414941df6443b6",
       "before": {
         "words": 208,
         "markdown_cells": 10,
@@ -4858,14 +4867,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.8,
+          "seconds": 2.2,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.46,
+          "seconds": 2.56,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4873,7 +4882,7 @@
       }
     },
     "Facsímil 20/13-aipw-dml.ipynb": {
-      "sha256": "92c12b74b918b3d3ddb8025359c1e09eb8bc8e34cd0f4013528325ae9d975975",
+      "sha256": "eb915f123ee41081c799d9be00d8cab18cff2efeb883eca6e642cb3532c4def0",
       "before": {
         "words": 214,
         "markdown_cells": 10,
@@ -4887,14 +4896,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 35.61,
+          "seconds": 12.6,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 12.63,
+          "seconds": 13.66,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4902,7 +4911,7 @@
       }
     },
     "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
-      "sha256": "1e1be15b79dc35b46fd0a1a23e2a013d558c52a1da653f7724e907544d77de1a",
+      "sha256": "2adb364fa2d1e65664e4fc8bbbaef474f9e800fabb1e2636680f09687997a783",
       "before": {
         "words": 202,
         "markdown_cells": 10,
@@ -4916,14 +4925,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 15.92,
+          "seconds": 6.36,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 8.62,
+          "seconds": 7.04,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4931,7 +4940,7 @@
       }
     },
     "Facsímil 20/15-instrumentales.ipynb": {
-      "sha256": "fda94308afc03463333d38cbbaf49a229d84992e2bbe7a994ae91215ee496791",
+      "sha256": "9f0599be225bb4bddd2f33837a490dd0e31102b311af028b9ebb9974be57c634",
       "before": {
         "words": 202,
         "markdown_cells": 10,
@@ -4945,36 +4954,7 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.75,
-          "cells": 10,
-          "figures": 2,
-          "warnings": {}
-        },
-        "3.13": {
-          "status": "ok",
-          "seconds": 2.2,
-          "cells": 10,
-          "figures": 2,
-          "warnings": {}
-        }
-      }
-    },
-    "Facsímil 20/16-discontinuidad.ipynb": {
-      "sha256": "438ffd79216dba36fde98e5deb3f3ea4807afdf05f29221069078ca4583b087a",
-      "before": {
-        "words": 196,
-        "markdown_cells": 10,
-        "code_cells": 9
-      },
-      "after": {
-        "words": 1821,
-        "markdown_cells": 26,
-        "code_cells": 10
-      },
-      "run_all": {
-        "3.12": {
-          "status": "ok",
-          "seconds": 4.11,
+          "seconds": 2.0,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -4988,8 +4968,37 @@
         }
       }
     },
+    "Facsímil 20/16-discontinuidad.ipynb": {
+      "sha256": "6bf83b5f1ba25297b7d037e04f6e3b6482ae92d56f0cc665ae2fe7e92c117397",
+      "before": {
+        "words": 196,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1821,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.17,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.33,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
     "Facsímil 20/17-diferencias-diferencias.ipynb": {
-      "sha256": "12878c62f003c3f12076ad1b930991ffb91d223803e85840bd8b8a0714ed2d15",
+      "sha256": "d8affd653f11e08f556034587b1518d416ff92400964cba76bb4cc04859a8a63",
       "before": {
         "words": 211,
         "markdown_cells": 10,
@@ -5003,14 +5012,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.66,
+          "seconds": 2.2,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.16,
+          "seconds": 2.37,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5018,7 +5027,7 @@
       }
     },
     "Facsímil 20/18-control-sintetico.ipynb": {
-      "sha256": "b781905a8ead164ec47d5ead7113109acbdb24b660f160ebc60d98c23131a4c1",
+      "sha256": "31ae5fd07b7dc9a882988fdbf4e7c342253c44b39d7372ea95d95d5f7edb21f1",
       "before": {
         "words": 206,
         "markdown_cells": 10,
@@ -5032,14 +5041,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 5.0,
+          "seconds": 2.73,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.89,
+          "seconds": 2.96,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5047,7 +5056,7 @@
       }
     },
     "Facsímil 20/19-mediacion-frontdoor.ipynb": {
-      "sha256": "af504e2c0f34befc37b45b7ae629ca22f74d2152d593cb236bb3c07dd527a31e",
+      "sha256": "ba128f7e823e4ea387bd5997ac90c009ca6f3257bd53e8ceddff1ab325183777",
       "before": {
         "words": 211,
         "markdown_cells": 10,
@@ -5061,14 +5070,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.06,
+          "seconds": 2.03,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.08,
+          "seconds": 2.59,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5076,7 +5085,7 @@
       }
     },
     "Facsímil 20/20-longitudinal.ipynb": {
-      "sha256": "4f93cb6d16fad910385a28b974d6770dddeb7b052e4181ba7e7a3459b486c03a",
+      "sha256": "8173c3425d51bb15af060148e96c5bd099951a500a130ab0e872e47bf54bbc68",
       "before": {
         "words": 199,
         "markdown_cells": 10,
@@ -5090,14 +5099,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.23,
+          "seconds": 2.09,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.08,
+          "seconds": 2.46,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5105,7 +5114,7 @@
       }
     },
     "Facsímil 20/21-sensibilidad.ipynb": {
-      "sha256": "7ad37f3de7279996062a8d7ec55d7f271073e93675b2fa53dfa2ecfad713bb41",
+      "sha256": "319f028b5a3b9d1f6d57b9e148f68eeae4af09c21dac519fa36574afd011696a",
       "before": {
         "words": 202,
         "markdown_cells": 10,
@@ -5119,14 +5128,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.27,
+          "seconds": 2.11,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.07,
+          "seconds": 2.06,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5134,7 +5143,7 @@
       }
     },
     "Facsímil 20/22-transportabilidad.ipynb": {
-      "sha256": "eb88727461bdeab4a06876962ea4f819b56a9a3017952500bd6e3214c7e37519",
+      "sha256": "4d8006e35a6b6fb554d4cdbe572d0011c1c9bce233b6bd871a185097db37126c",
       "before": {
         "words": 206,
         "markdown_cells": 10,
@@ -5148,14 +5157,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.27,
+          "seconds": 2.31,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.04,
+          "seconds": 1.97,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5163,7 +5172,7 @@
       }
     },
     "Facsímil 20/23-off-policy.ipynb": {
-      "sha256": "17113e24f0be073604b4b8f84b5f3fb5172fbd8e9b030211ba40c42ff67e7613",
+      "sha256": "0bf64a2ceece64f7ee42ce6cec01d91fa77691d2bb52b00a32907a3d65f83e6f",
       "before": {
         "words": 204,
         "markdown_cells": 10,
@@ -5177,14 +5186,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 3.13,
+          "seconds": 2.22,
           "cells": 10,
           "figures": 2,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 2.04,
+          "seconds": 1.96,
           "cells": 10,
           "figures": 2,
           "warnings": {}
@@ -5192,7 +5201,7 @@
       }
     },
     "Facsímil 20/24-laboratorio-integrador.ipynb": {
-      "sha256": "e06e4ced8930f998625ff59caa2bc1cd05feb03c0d994c4363fca08e1bb20642",
+      "sha256": "ec489196a4f5efd7bc01b2dbd7d5ce53b4fec14229d934afbaa93c6e5ff9b9db",
       "before": {
         "words": 301,
         "markdown_cells": 12,
@@ -5206,14 +5215,14 @@
       "run_all": {
         "3.12": {
           "status": "ok",
-          "seconds": 1.92,
+          "seconds": 2.02,
           "cells": 11,
           "figures": 4,
           "warnings": {}
         },
         "3.13": {
           "status": "ok",
-          "seconds": 3.26,
+          "seconds": 1.98,
           "cells": 11,
           "figures": 4,
           "warnings": {}

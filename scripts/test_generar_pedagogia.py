@@ -33,6 +33,20 @@ class PedagogyTest(unittest.TestCase):
         with self.assertRaises(SyntaxError):
             inspect(nb,True)
 
+    def test_ensurepip_bootstrap_rejected(self):
+        nb=copy.deepcopy(self.nb)
+        c=next(c for c in nb['cells'] if c['cell_type']=='code' and 'venv.EnvBuilder' in ''.join(c['source']))
+        c['source']=[line.replace('with_pip=False','with_pip=True') for line in c['source']]
+        with self.assertRaisesRegex(AssertionError,'ensurepip'):
+            inspect(nb,True)
+
+    def test_catalogue_path_identity_rejected(self):
+        nb=copy.deepcopy(self.nb)
+        c=next(c for c in nb['cells'] if c['cell_type']=='code')
+        c['source']=[line.replace("/'c01-predecir-intervenir'", "/'otro-capitulo'") for line in c['source']]
+        with self.assertRaisesRegex(AssertionError,'carpeta interna'):
+            inspect(nb,True)
+
     def test_stored_output_rejected(self):
         nb=copy.deepcopy(self.nb)
         c=next(c for c in nb['cells'] if c['cell_type']=='code')

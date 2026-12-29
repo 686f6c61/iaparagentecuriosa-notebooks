@@ -24,7 +24,11 @@ Este es el repositorio público de cuadernos del libro, no la implementación de
 **En Google Colab.** Usa «abrir en Colab» en el índice. Necesitas una cuenta de Google y un entorno de
 ejecución CPU. No se presupone que Colab tenga todas las versiones: los kits autónomos verifican
 y preparan sus dependencias declaradas. Si las versiones no coinciden, usan un entorno CPU
-independiente sin reinstalar bibliotecas del kernel ni pedir reinicio. El primer arranque puede necesitar Internet para instalar paquetes.
+independiente sin reinstalar bibliotecas del kernel ni pedir reinicio. El entorno se crea
+sin ensurepip: el pip del intérprete anfitrión instala paquetes en el intérprete aislado
+mediante la [opción --python](https://pip.pypa.io/en/latest/topics/python-option/) (pip 22.3 o posterior). Así funciona también en imágenes Ubuntu
+de Colab que no incluyen el bootstrap ensurepip. El primer arranque puede necesitar Internet
+para instalar paquetes.
 
 **En tu ordenador.** Usa Python 3.12 (referencia) o 3.13 en un entorno virtual limpio. Clona el repositorio:
 
@@ -69,7 +73,7 @@ Los archivos se distribuyen sin salidas: los números y las figuras aparecen al 
 Cada cuaderno tiene explicación, predicción previa, experimento, lectura de las cifras y una
 actividad editable. En F13–F20 el bootstrap contiene el ZIP original plegado: la teoría del
 laboratorio está integrada en celdas Markdown, y el contraste posterior usa los parámetros que
-puedes cambiar directamente. El caso de referencia conserva sus huellas; tu práctica no lo sustituye.
+puedes cambiar directamente. El caso de referencia conserva sus huellas; tu práctica no lo sustituye. La carpeta interna del ZIP conserva la identidad del capítulo; las figuras recién calculadas de F17–F20 verifican pie e identificadores únicos. Si extraes manualmente un ZIP, conserva el nombre de carpeta del kit (cNN-slug).
 
 El código de los kits usa CPU y no llama a API ni requiere cuenta o clave de proveedor.
 Si el entorno anfitrión no coincide con las versiones declaradas, se crea un entorno CPU
@@ -518,7 +522,8 @@ Cada PR y cada push a main dispara GitHub Actions. Un job valida y ejecuta la ed
 cada serie autónoma tiene un job con sus versiones fijadas y ejecución real de todas sus celdas
 mediante nbclient/ipykernel. No se simula el kernel con una concatenación de código en Python.
 Un segundo conjunto de trabajos prueba el bootstrap desde un kernel sin bibliotecas científicas,
-en familias representativas de dependencias.
+en familias representativas de dependencias, prohibiendo expresamente ensurepip y comprobando
+que las distribuciones instaladas en el kernel anfitrión no cambian.
 Para comprobar la documentación y plantilla basta Python 3.12; instala `requirements-dev.txt`
 para validar notebooks y ejecutar las comprobaciones. Usa un entorno independiente por serie
 y las dependencias que declara su job en [.github/workflows/cuadernos.yml](.github/workflows/cuadernos.yml).

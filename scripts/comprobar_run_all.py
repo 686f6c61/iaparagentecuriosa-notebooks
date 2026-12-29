@@ -27,10 +27,27 @@ from jupyter_client.kernelspec import KernelSpecManager
 ROOT=Path(__file__).resolve().parents[1]
 
 def run(args):
-    path,python,timeout,allow_install,repeat_practice=args
+    path,python,timeout,allow_install,repeat_practice,forbid_ensurepip=args
     t=time.monotonic()
     raw=path.read_bytes();notebook_sha=hashlib.sha256(raw).hexdigest()
     nb=nbformat.reads(raw.decode("utf-8"),as_version=4)
+    if forbid_ensurepip:
+        # Simula el fallo del backend Colab que no puede inicializar pip
+        # mediante ensurepip. Verifica además que el instalador no modifica
+        # un solo paquete del kernel anfitrión.
+        before = """import venv
+import importlib.metadata as _metadata
+_host_before = {d.metadata['Name']: d.version for d in _metadata.distributions()}
+def _forbidden_setup_pip(self, context):
+    raise AssertionError('ensurepip no disponible en este runtime')
+venv.EnvBuilder._setup_pip = _forbidden_setup_pip
+"""
+        after = """assert python_lab != sys.executable, 'no se probó la rama de instalación'
+assert {d.metadata['Name']: d.version for d in _metadata.distributions()} == _host_before, 'el kernel anfitrión fue modificado'
+print('entorno aislado preparado sin ensurepip y kernel anfitrión intacto')
+"""
+        nb.cells.insert(0,nbformat.v4.new_code_cell(before,id='fixture-no-ensurepip'))
+        nb.cells.append(nbformat.v4.new_code_cell(after,id='fixture-host-intact'))
     if repeat_practice:
         # Prueba separada: vuelve a ejecutar las celdas que el alumno tocará
         # en el MISMO kernel, al terminar Run All. No modifica el .ipynb.
@@ -85,6 +102,8 @@ def run(args):
             for o in c.get('outputs',[]):
                 outputs+=1
                 if o.output_type=='error':problems.append(f'celda {i}: {o.ename}: {o.evalue}')
+                if o.output_type=='execute_result' and str(o.get('data',{}).get('text/plain','')).startswith('CompletedProcess('):
+                    problems.append(f'celda {i}: salida subprocess duplicada')
                 if o.output_type in ('display_data','execute_result'):
                     figures+=sum(k in ('image/png','image/svg+xml','image/jpeg') for k in o.get('data',{}))
                 if o.output_type=='stream' and o.name=='stderr':
@@ -112,9 +131,11 @@ def main():
     p.add_argument('--timeout',type=int,default=600,help='máximo por celda')
     p.add_argument('--solo',nargs='*',help='nombres de archivo exactos (diagnóstico local)')
     p.add_argument('--report',type=Path)
+    p.add_argument('--forbid-ensurepip',action='store_true',help='simula el backend Colab sin ensurepip y verifica integridad del kernel anfitrión')
     p.add_argument('--repeat-practice',action='store_true',help='prueba separada de reejecución de las prácticas en el mismo kernel')
     p.add_argument('--allow-install',action='store_true',help='prueba de bootstrap con entorno sin bibliotecas; permite pip')
     args=p.parse_args()
+    if args.forbid_ensurepip and not args.allow_install:p.error('--forbid-ensurepip exige --allow-install')
     python=str(Path(args.python).absolute())
     if args.facsimil==0:
         paths=[ROOT/'00-antes-de-empezar.ipynb']+sorted(p for f in range(1,13) for p in (ROOT/f'Facsímil {f:02d}').glob('*.ipynb'))
@@ -126,7 +147,7 @@ def main():
     if not paths:raise SystemExit('No hay cuadernos')
     results=[]
     with ProcessPoolExecutor(max_workers=args.parallel) as pool:
-        for fut in as_completed([pool.submit(run,(p,python,args.timeout,args.allow_install,args.repeat_practice)) for p in paths]):
+        for fut in as_completed([pool.submit(run,(p,python,args.timeout,args.allow_install,args.repeat_practice,args.forbid_ensurepip)) for p in paths]):
             r=fut.result();results.append(r)
             print(r['status'].upper(),r['path'],r['seconds'],f"{r['executed_cells']}/{r['code_cells']}",f"{r['figures']} figuras",flush=True)
             if r['errors']:print('\n'.join(r['errors']),flush=True)

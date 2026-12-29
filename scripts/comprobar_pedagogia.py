@@ -36,7 +36,17 @@ def inspect(nb,autonomous):
             assert len(ast.literal_eval(call.args[0]).splitlines())>=3
         first=next(c for c in cells if c['cell_type']=='code')
         assert first.get('metadata',{}).get('cellView')=='form','ZIP abierto en pantalla'
+        chapter=re.search(r'capítulo (\d+)',md[0],re.I)
+        assert chapter,'falta identidad del capítulo'
+        canonical=f"c{int(chapter.group(1)):02d}-"
+        root_assignment=next(n for n in ast.parse(''.join(first['source'])).body if isinstance(n,ast.Assign) and isinstance(n.targets[0],ast.Name) and n.targets[0].id=='kit')
+        assert isinstance(root_assignment.value,ast.BinOp) and isinstance(root_assignment.value.op,ast.Div) and isinstance(root_assignment.value.right,ast.Constant) and str(root_assignment.value.right.value).startswith(canonical),'el ZIP debe extraerse en carpeta interna canónica de capítulo'
+
         assert any('def run_visible' in s for s in code),'salida de subprocess no capturada'
+        installers=[s for s in code if 'venv.EnvBuilder' in s]
+        assert len(installers)==1 and 'with_pip=False' in installers[0], 'bootstrap no compatible con Colab sin ensurepip'
+        assert "'--python',python_lab" in installers[0] and 'with_pip=True' not in installers[0], 'pip anfitrión debe apuntar al entorno aislado'
+
     else:
         for heading in ('### Qué vas a aprender','### Prerrequisitos','Pruébalo tú','Errores comunes','Qué te llevas'):
             if heading=='Pruébalo tú':
