@@ -87,7 +87,10 @@ class CatalogoCompleto(unittest.TestCase):
             self.assertEqual(docs[0]["paquetes"], ["numpy==2.5.5"])
             self.assertTrue(docs[0]["fases"])
             self.assertEqual(libro["Facsímil 20"]["capitulos"], ["Aprender con un control"])
-            with patch.object(g, "inventario", return_value=inventario):
+            fixture = {"Facsímil 20/01-prueba.ipynb": {"caption": "Control", "image": "docs/img/autonomos/f20/01-prueba.webp",
+                       "thumbnail": "docs/img/autonomos/f20/min/01-prueba.webp"}}
+            (r / "scripts/previsualizaciones-manifest.json").write_text(__import__("json").dumps(fixture))
+            with patch.object(g, "inventario", return_value=inventario), patch.object(g, "RAIZ", r):
                 self.assertIn("Facs%C3%ADmil%2020/01-prueba.ipynb", "\n".join(g.indice()))
                 self.assertIn("Facsímil 20", generar_tabla.tabla())
                 self.assertIn("Comparar el control.", generar_guia_laboratorios.guia())
