@@ -10,8 +10,8 @@
     "cells": 18
   },
   "03-centralidad-comunidades.ipynb": {
-    "notebook_sha256": "6b6ada522f97e7061380b568ca61eeccb9705d0d25b6bc692fcccff5f0438350",
-    "kit_sha256": "876743fd0430ef4caa1f078315e6cbc45627b8e8923cddb19b46e1129e920cc2",
+    "notebook_sha256": "7625e78206fdf214e9ef57e86b56c33a2e7a5e4f86bc2602a7aa72eed00f2896",
+    "kit_sha256": "7e5a3ed1f7f3bf9d6999416b778b5d077a3295d057ed11630c001e23694a3250",
     "cells": 18
   },
   "04-embeddings-nodos.ipynb": {
