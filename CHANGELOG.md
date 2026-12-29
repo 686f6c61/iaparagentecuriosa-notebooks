@@ -2,6 +2,10 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Extensión F19 · 29 de diciembre de 2026
+
+Veintidós cuadernos autónomos con ZIP exacto: distribuciones, inferencia conjugada, jerarquías, modelos gráficos, MCMC, HMC/NUTS, VI y comprobaciones predictivas/SBC. El integrador compara aproximaciones con posterior exacta, selecciona en validación, congela recibo y solo evalúa el método elegido más la referencia fija en test. Datos sintéticos; no acreditan un SLA real.
+
 ## Extensión F18 · 29 de diciembre de 2026
 
 Dieciocho cuadernos autónomos con el ZIP exacto: riesgo, capacidad, regresión, regularización, árboles, ensembles, kernels, clustering, PCA, selección, cambio de distribución e incertidumbre. Integrador de clasificación de incidencias sintéticas con recibo previo a prueba y solo candidato congelado más referencia fija. Los resultados no acreditan un sistema de producción.
