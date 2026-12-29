@@ -6,7 +6,7 @@ presentación) y, debajo, las figuras que dibuja al ejecutarse de arriba abajo, 
 reducida en docs/img/min: es la vista previa que lleva el índice del README, enlazada a la imagen entera.
 
 Uso:
-  python scripts/generar_imagenes.py                    todos los cuadernos
+  python scripts/generar_imagenes.py                    todos los cuadernos de la edición 1.1
   python scripts/generar_imagenes.py --solo <cuaderno>…  solo esos (ruta con o sin .ipynb, o nombre de archivo)
   opciones:  --paralelismo N   --timeout SEGUNDOS
 

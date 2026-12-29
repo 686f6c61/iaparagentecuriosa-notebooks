@@ -2,7 +2,10 @@
 
 Los cuadernos de este repositorio están pensados para que cada persona los recorra sola, ejecutando. También
 sirven para enseñar con ellos, en un aula, en un taller o en un grupo de estudio. Esta guía es para quien los usa
-con otras personas. Por cada cuaderno dice qué debería salir de cada experimento, qué respuesta tiene cada
+con otras personas. Esta guía se centra en los 34 cuadernos de la edición 1.1 (F01–F12) y el cuaderno cero.
+Las series autónomas desde F13 tienen la [guía de laboratorios](GUIA-LABORATORIOS.md), generada desde
+la evidencia y preguntas de sus cuadernos; sus README internos aportan retos y criterios de entrega.
+Por cada cuaderno de la edición 1.1 dice qué debería salir de cada experimento, qué respuesta tiene cada
 ejercicio, dónde tropieza quien lo recorre y cómo enseñarlo en directo.
 
 Las cifras de «Qué debería salir» no se han escrito de memoria: salen de ejecutar cada cuaderno de arriba abajo,
@@ -20,17 +23,19 @@ cuaderno cambia y la guía no, la comprobación avisa.
 - **Para verlo sin abrirlo**, cada sección empieza con una imagen del cuaderno: su primera pantalla y
   todas sus figuras, en el orden en que salen.
 
-## Qué conviene saber de todos los cuadernos
+## Qué conviene saber de los cuadernos de la edición 1.1
 
 - **Tienen memoria y cuentan el orden de ejecución.** Lo que una celda calcula se queda en el cuaderno para las
   siguientes. Ejecutarlas en desorden da resultados que no cuadran con el texto. Ante cualquier cosa rara:
   reiniciar el cuaderno y ejecutarlo entero de arriba abajo. El cuaderno cero enseña a hacerlo.
-- **Sin cambiar nada, sale lo mismo en cualquier ordenador.** Los datos y las semillas están fijos, así que las
-  cifras de esta guía son las que verá el alumnado. Dos excepciones: el mini-GPT, que entrena de verdad y varía un
+- **Los datos y las semillas están fijos.** Las cifras de esta guía son referencias verificadas;
+  las versiones de bibliotecas y plataformas pueden introducir variaciones de coma flotante. En particular: el mini-GPT, que entrena de verdad y varía un
   poco entre corridas (sus cifras orientativas van entre comillas invertidas), y los tiempos de ejecución, que
   dependen de la máquina.
 - **Llegan sin salidas a propósito.** Los números y las figuras aparecen al ejecutar. En Google Colab viene todo
-  preinstalado; en un ordenador propio, `pip install -r requirements.txt`.
+  suele haber paquetes disponibles, pero no se garantiza que estén todos o en las versiones correctas.
+  En un ordenador propio, `python -m pip install -r requirements.txt`. Para los kits autónomos,
+  sigue las instrucciones de cada cuaderno.
 - **Cuánto duran.** Lo que estima la portada de cada uno suma unas diez horas para los 35. La mayoría van de 15 a
   20 minutos; los seis del facsímil 12 son los más largos, y el mini-GPT es el único cuya ejecución tarda más de
   un minuto (entrena).

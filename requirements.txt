@@ -1,4 +1,6 @@
-# Dependencias de los cuadernos. En Google Colab vienen todas preinstaladas.
+# Dependencias comunes únicamente de la edición 1.1 (F01–F12 y cuaderno cero).
+# Colab puede traerlas, pero no se garantiza su disponibilidad o versión.
+# F13 y siguientes declaran las versiones exactas en el ZIP de cada kit; no se instalan aquí.
 # Cada cuaderno declara en su primera celda de código cuáles necesita: si solo vas a ejecutar alguno,
 # instala solo las suyas.
 numpy

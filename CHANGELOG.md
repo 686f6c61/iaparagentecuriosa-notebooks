@@ -2,6 +2,13 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Documentación del catálogo completo · 29 de diciembre de 2026
+
+Índice y tabla de capítulos completos autogenerados desde los cuadernos, sus portadas y kits exactos.
+Nueva guía de prácticas autónomas, con preguntas, evidencia y versiones del entorno; se conserva la guía
+docente de la edición 1.1. El catálogo descubre futuras series con manifiesto y job de CI, y comprueba
+enlaces, capítulos y dependencias sin ejecutar código ni modificar cuadernos.
+
 ## Extensión F19 · 29 de diciembre de 2026
 
 Veintidós cuadernos autónomos con ZIP exacto: distribuciones, inferencia conjugada, jerarquías, modelos gráficos, MCMC, HMC/NUTS, VI y comprobaciones predictivas/SBC. El integrador compara aproximaciones con posterior exacta, selecciona en validación, congela recibo y solo evalúa el método elegido más la referencia fija en test. Datos sintéticos; no acreditan un SLA real.
@@ -25,6 +32,13 @@ Diecinueve cuadernos autocontenidos con el ZIP exacto del libro: generación vis
 ## Extensión F14 · 28 de diciembre de 2026
 
 Doce cuadernos autocontenidos con el ZIP exacto del libro: datos horarios EIA-930, referencias estadísticas, modelos ML y neuronales, Chronos-Bolt mini, predicción jerárquica, anomalías y evaluación temporal. Se conserva la edición 1.1 y los ocho cuadernos F13. Los resultados con Chronos se pueden volver a puntuar sin pesos; para reproducir la inferencia real se ofrece una ruta explícita con revisión fijada.
+
+## Extensión F13 · 28 de diciembre de 2026
+
+Ocho cuadernos con kit exacto de entrenamiento y adaptación: contrato del corpus, tokenizador y lotes,
+micro-Transformer, checkpoints, ajuste supervisado y LoRA, precisión/memoria, sobreajuste y regresiones,
+e integrador con evaluación independiente. CPU, huellas verificables y controles.
+La edición 1.1 conserva su propia plantilla.
 
 ## 1.1 · 12 de diciembre de 2026
 
