@@ -19,14 +19,14 @@ jobs:
       matrix:
         python-version: ["3.12", "3.13"]
     timeout-minutes: 30
-    env:
-      TIKTOKEN_CACHE_DIR: ${{ runner.temp }}/tiktoken
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
+      - name: Preparar caché aislada de tiktoken
+        run: echo "TIKTOKEN_CACHE_DIR=$RUNNER_TEMP/tiktoken" >> "$GITHUB_ENV"
       - name: Instalar dependencias (PyTorch en su versión para CPU, que es ligera)
         run: |
           pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
