@@ -23,8 +23,8 @@ def guia():
            "soluciones ni un tiempo estimado de ejecución para los capítulos nuevos.", "",
            "## Cómo preparar una sesión", "",
            "1. Lee el capítulo enlazado y la pregunta; pide una hipótesis antes de abrir la evidencia.",
-           "2. Ejecuta el cuaderno en un entorno limpio de Python 3.12 y CPU. La instalación se "
-           "ajusta a las versiones del kit; conserva el output de referencia y el nuevo por separado.",
+           "2. Ejecuta el cuaderno en un entorno limpio de Python 3.12 o 3.13 y CPU. La instalación se "
+           "ajusta a las versiones del kit mediante un entorno aislado si difieren, sin reiniciar el kernel; conserva el output de referencia y el nuevo por separado.",
            "3. Comprueba los invariantes y controles negativos. Cambia en una copia un único supuesto "
            "del contrato, y escribe qué predices que ocurrirá y qué observaste.",
            "4. Pide una entrega con hipótesis, código/contrato, evidencia, comparación, denominadores, "

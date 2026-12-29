@@ -1,42 +1,42 @@
 {
   "01-contrato-experimento.ipynb": {
-    "notebook_sha256": "ed435ef8ce3cd7fdde3a72ac6b9f591c4059b13dac9ad87ad67906b76709a2ee",
+    "notebook_sha256": "907b65a60924de46650c324b9fb81a9c77009608cef30f4791cc018083c379e9",
     "kit_sha256": "d70a61a3b8ab0aa3f456b3cc80ad0c5e6ae36c5c8806b4d4829c0b7baa2729be",
-    "cells": 14
+    "cells": 27
   },
   "02-tokenizador-lotes.ipynb": {
-    "notebook_sha256": "1733df4c64e7d1837e84ffc052aa1c7e35293b8c5d26c97c545b7c9f6f1a3f01",
+    "notebook_sha256": "5fa652a4f3b87587b0028100721dcd9dbaa8d25376088dc37041f56532b0c4a6",
     "kit_sha256": "f0cf3f29e95f2a6e0c8ab000d4a4352679840e3d0c5c4140d4f22898f0ae8568",
-    "cells": 12
+    "cells": 27
   },
   "03-micro-transformer.ipynb": {
-    "notebook_sha256": "60b4562fefc351d06aef5ceb769807b7aa3cb26ead0ae0e999a6954e9bead503",
+    "notebook_sha256": "8131c62e10467c2e604b0571f21a906e2d45515cda66db077380bfe69a6dbffb",
     "kit_sha256": "0edcaa71b0bd12f80e91bfec503adce37843afd2f3da317f21752729e7205a6a",
-    "cells": 16
+    "cells": 25
   },
   "04-checkpoints-reanudacion.ipynb": {
-    "notebook_sha256": "a2816e2ae17c527c17576c1e22541a1db4b113405a66a772a514d9533872ce16",
+    "notebook_sha256": "cd0009357612f1e24964b287518ef79b4f568f885cf4fdc7676861b05fedea73",
     "kit_sha256": "be7bfae8ae09532621eaec058eaa9330667e013c29ff7e5658dac1eeaa19f7c9",
-    "cells": 14
+    "cells": 25
   },
   "05-sft-lora.ipynb": {
-    "notebook_sha256": "eef167f5b90cf62fdcce323b85c34cebc5f8b659b1cfe61478a8d40ac68c43d5",
+    "notebook_sha256": "9bc06904d693bbe0afa22d3496d0dfb2499b6a4d2df55517955e4e67c1e08ed5",
     "kit_sha256": "c9b58ac5b4c2268c5e8aaf2b3c5248c5bc87f28a94a8726169f1b71ea17a3120",
-    "cells": 16
+    "cells": 27
   },
   "06-memoria-precision-distribuido.ipynb": {
-    "notebook_sha256": "891134e4d0dcb29d5aa0c23fd394f6b53347d571d24f4d39ebb562fd8686bacb",
+    "notebook_sha256": "91cf12161c1a93ba9910e35fa508e79ab48fc2939d1b1e51d3accef44b0797fd",
     "kit_sha256": "343d53831f83c0f207ff51f1299a930ba095f93523b3d0c1e5259b3d752abade",
-    "cells": 16
+    "cells": 29
   },
   "07-sobreajuste-olvido-regresiones.ipynb": {
-    "notebook_sha256": "c4dfa660f55a42a8945d3011f6309311a1535b77d26bc0ac1dcc622467d2df00",
+    "notebook_sha256": "d0e4c6e880c529d1c66e6c2f5fcb5daf12d3a085f3331deb3b6420533723e56c",
     "kit_sha256": "c025b66daa3bd23827d06e525db739cf49603d0702b0bc48d52ba3140722ac17",
-    "cells": 16
+    "cells": 26
   },
   "08-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "e0e98460e2d800eba8f123a7415d2c7b1df4156e0747cb75a70feb1cd8d280b9",
+    "notebook_sha256": "1aab43f6e2396db6269c1fce7572343c2d019b31f37fac96c1da9881606ea300",
     "kit_sha256": "b6a6d2324b1192657e577620c03acd2856db73186c6aa37e2840ed8326b9453f",
-    "cells": 16
+    "cells": 30
   }
 }

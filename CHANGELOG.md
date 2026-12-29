@@ -2,6 +2,30 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+
+## Corrección de arranque en Google Colab · 29/12/2026
+
+El canary real F20.24 detectó que el runtime Ubuntu de Colab no permite que venv
+ejecute ensurepip. Los 141 autónomos crean el entorno sin pip y el pip del kernel,
+con la opción --python, instala únicamente en el intérprete aislado. No se
+reinicia el kernel ni se cambian bibliotecas anfitrionas. El CI bloquea ensurepip
+explícitamente en sus seis pruebas de bootstrap y verifica que el entorno host
+permanece intacto. Se extrae el ZIP dentro de una carpeta canónica de capítulo:
+los SVG recién generados en F17–F20 comprueban pie correcto e IDs únicos.
+Se evita además la representación redundante de CompletedProcess.
+Los ZIP, datos, ejercicios y fuentes gráficas conservan su identidad.
+
+## Revisión pedagógica y Run All · 29/12/2026
+
+- Auditoría individual del cuaderno cero y los 175 cuadernos de los 20 fascículos.
+- Desarrollo del texto del kit integrado en Markdown y una práctica editable específica
+  en cada uno de los 141 autónomos; sus ZIP, datos de referencia y pruebas no cambian.
+- Preparación de dependencias CPU aislada, sin reinstalar módulos ya activos; los
+  legados preparan bibliotecas ausentes y conservan sus resultados y guía.
+- Comprobación de cada notebook mediante un kernel Jupyter nuevo, no una concatenación
+  de código. Control de salida de práctica, cobertura pedagógica y seis pruebas de
+  bootstrap representativas en CI. Consulta `docs/AUDITORIA-CUADERNOS.md`.
+
 ## Extensión F20 · 29 de diciembre de 2026
 
 Veinticuatro cuadernos autónomos con ZIP exacto y vistas previas reales: identificación, ensayos aleatorios y A/B,

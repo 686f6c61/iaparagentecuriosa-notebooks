@@ -14,51 +14,75 @@ permissions:
 jobs:
   cuadernos:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
           cache: pip
+      - name: Preparar caché aislada de tiktoken
+        run: echo "TIKTOKEN_CACHE_DIR=$RUNNER_TEMP/tiktoken" >> "$GITHUB_ENV"
       - name: Instalar dependencias (PyTorch en su versión para CPU, que es ligera)
         run: |
-          pip install --index-url https://download.pytorch.org/whl/cpu torch
+          pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
           pip install -r requirements.txt -r requirements-dev.txt
       - name: Cobertura del catálogo completo y cuadernos autónomos
         run: python -m unittest discover -s scripts -p "test_generar*.py"
+      - name: Contrato pedagógico de los 176 cuadernos
+        run: python scripts/comprobar_pedagogia.py
+      - name: Preparar el vocabulario de referencia cl100k_base (sin API)
+        run: python -c 'import tiktoken; assert tiktoken.get_encoding("cl100k_base").n_vocab == 100277'
       - name: Formato, plantilla, pistas, enlaces, dependencias, README, tabla y guía
         run: python scripts/comprobar.py
       - name: Ejecutar cuadernos de la edición 1.1 y comprobar las cifras de su guía
         run: python scripts/comprobar.py --ejecutar --paralelismo 4
+      - name: Run All de los 35 legados con directorio y HOME aislados
+        run: python scripts/comprobar_run_all.py --facsimil 0 --parallel 2
 
   facsimil-13:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F13 (CPU)
         run: |
           python -m pip install numpy==2.5.5 safetensors==0.8.0 matplotlib==3.11.2 nbformat
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los ocho cuadernos autónomos
         run: python scripts/comprobar_f13.py --ejecutar
 
   facsimil-14:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F14 (CPU)
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
           python -m pip install numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 statsmodels==0.15.0 pandas==3.1.2 matplotlib==3.11.2 safetensors==0.8.0 chronos-forecasting==3.0.0 transformers==5.27.1 huggingface_hub==2.8.0 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los doce cuadernos autónomos
         env:
           HF_HUB_OFFLINE: "1"
@@ -67,17 +91,23 @@ jobs:
 
   facsimil-15:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F15 (CPU)
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
           python -m pip install numpy==2.5.5 safetensors==0.8.0 nbformat ipython
           openssl version
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los diecinueve cuadernos autónomos
         env:
           HF_HUB_OFFLINE: "1"
@@ -86,16 +116,22 @@ jobs:
 
   facsimil-16:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F16 (CPU)
         run: |
           python -m pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0+cpu
           python -m pip install numpy==2.5.5 networkx==3.7 scipy==1.18.1 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los veinte cuadernos autónomos
         env:
           HF_HUB_OFFLINE: "1"
@@ -104,52 +140,111 @@ jobs:
 
   facsimil-17:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de F17 (CPU)
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 ortools==9.15.6755 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los dieciocho cuadernos autónomos
         run: python scripts/comprobar_f17.py --ejecutar
 
   facsimil-18:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de F18 (CPU)
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los dieciocho cuadernos autónomos
         run: python scripts/comprobar_f18.py --ejecutar
 
   facsimil-19:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F19 (CPU)
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 pymc==6.5.1 arviz==1.4.0 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los veintidós cuadernos autónomos
         run: python scripts/comprobar_f19.py --ejecutar
 
   facsimil-20:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Entorno fijado de los kits F20 (CPU)
         run: python -m pip install numpy==2.5.5 scipy==1.18.1 scikit-learn==1.10.0 nbformat ipython
+      - name: Instalar controlador y kernel Jupyter fijados
+        run: python -m pip install -r requirements-dev.txt
       - name: Validar y ejecutar los veinticuatro cuadernos autónomos
         run: python scripts/comprobar_f20.py --ejecutar
+
+
+  bootstrap-colab:
+    # Comprobar la rama de instalación, no solo el entorno ya resuelto.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - fasciculo: 13
+            cuaderno: 03-micro-transformer.ipynb
+          - fasciculo: 14
+            cuaderno: 05-modelos-clasicos.ipynb
+          - fasciculo: 16
+            cuaderno: 03-centralidad-comunidades.ipynb
+          - fasciculo: 17
+            cuaderno: 08-cp-sat.ipynb
+          - fasciculo: 18
+            cuaderno: 07-logistica.ipynb
+          - fasciculo: 19
+            cuaderno: 19-hmc-nuts.ipynb
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - name: Instalar solo controlador y kernel, sin dependencias científicas
+        run: python -m pip install -r requirements-dev.txt
+      - name: Bootstrap CPU y Run All desde entorno vacío
+        run: >-
+          python scripts/comprobar_run_all.py
+          --facsimil ${{ matrix.fasciculo }}
+          --solo ${{ matrix.cuaderno }}
+          --allow-install --forbid-ensurepip --timeout 1200 --parallel 1

@@ -13,7 +13,6 @@ import json
 from pathlib import Path
 import subprocess
 import sys
-import tempfile
 import zipfile
 from urllib.parse import quote
 
@@ -68,17 +67,12 @@ def main():
     assert len(MANIFEST) == 20 and {p.name for p in FOLDER.glob("*.ipynb")} == set(MANIFEST)
     assert sorted(int(n[:2]) for n in MANIFEST) == list(range(1, 21))
     for name, expected in sorted(MANIFEST.items()):
-        code = verify(FOLDER / name, expected)
-        if args.ejecutar:
-            with tempfile.TemporaryDirectory(prefix="f16-ci-") as temp:
-                script = Path(temp) / "run.py"
-                # Mantener celdas separadas, tal y como haría el kernel.
-                script.write_text("\n".join(f"exec(compile({c.source!r}, {name+':'+str(i)!r}, 'exec'), globals())"
-                                            for i, c in enumerate(code)), encoding="utf-8")
-                env = dict(__import__("os").environ, MPLBACKEND="Agg", TMPDIR=temp,
-                           PYTHONDONTWRITEBYTECODE="1", OMP_NUM_THREADS="2", OPENBLAS_NUM_THREADS="2")
-                subprocess.run([sys.executable, str(script)], cwd=temp, env=env, check=True, timeout=600)
-        print(f"OK {name}: formato, ZIP, enlaces" + (", ejecución y pruebas" if args.ejecutar else ""), flush=True)
+        verify(FOLDER / name, expected)
+        print(f"OK {name}: formato, ZIP, enlaces", flush=True)
+    if args.ejecutar:
+        subprocess.run([sys.executable, str(ROOT / "scripts/comprobar_run_all.py"),
+                        "--facsimil", "16", "--parallel", "2"], check=True)
+
 
 
 if __name__ == "__main__":

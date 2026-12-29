@@ -96,6 +96,15 @@ class Previsualizaciones(unittest.TestCase):
                 (root/p).write_bytes((vistas.ROOT/p).read_bytes())
             with patch.object(catalogo,"inventario",return_value=([d],{})), patch.object(vistas,"read_kit",return_value=(raw,kit)):
                 self.assertEqual(set(vistas.process(root)),{rel})
+                # Solo una nueva huella de notebook es aceptable al conservar
+                # todas las fuentes/imagenes; un cambio de fuente debe fallar.
+                changed=json.loads((root/vistas.MANIFEST).read_text())
+                changed[rel]["notebook_sha256"]="0"*64
+                (root/vistas.MANIFEST).write_text(json.dumps(changed))
+                with self.assertRaisesRegex(ValueError,"desactualizada"):
+                    vistas.process(root)
+                vistas.process(root,refresh_notebooks=True)
+                self.assertEqual(json.loads((root/vistas.MANIFEST).read_text())[rel],old[rel])
                 original=(root/mini).read_bytes()
                 (root/mini).write_bytes((root/full).read_bytes())
                 with self.assertRaisesRegex(ValueError,"WebP inválido"):
@@ -106,6 +115,8 @@ class Previsualizaciones(unittest.TestCase):
                 (root/vistas.MANIFEST).write_text(json.dumps(m))
                 with self.assertRaisesRegex(ValueError,"desactualizada"):
                     vistas.process(root)
+                with self.assertRaisesRegex(ValueError,"desactualizada"):
+                    vistas.process(root,refresh_notebooks=True)
                 (root/vistas.MANIFEST).write_text(json.dumps({rel:old[rel]}))
                 (root/full.parent/"orphan.webp").write_bytes(original)
                 with self.assertRaisesRegex(ValueError,"huérfanas"):
