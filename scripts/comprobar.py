@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Comprueba que los cuadernos están bien: formato, plantilla, tildes, pistas, enlaces, README, tabla de
+"""Comprueba formato y plantilla de la edición 1.1; valida también la documentación del catálogo completo: README, tabla de
 capítulos y guía. Con --ejecutar, que corren y que la guía sigue diciendo lo que sale.
 
 Uso:
   python scripts/comprobar.py                     comprobaciones rápidas (segundos)
-  python scripts/comprobar.py --ejecutar          además ejecuta todos los cuadernos de arriba abajo
+  python scripts/comprobar.py --ejecutar          además ejecuta los cuadernos de la edición 1.1 de arriba abajo
   python scripts/comprobar.py --solo <cuaderno>…  solo esos (ruta con o sin .ipynb, o nombre de archivo);
                                                   no mira el README, la tabla ni la guía
   opciones:  --paralelismo N   --timeout SEGUNDOS
@@ -31,9 +31,10 @@ RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "scripts"))
 import generar_readme  # noqa: E402
 import generar_tabla  # noqa: E402
+import generar_guia_laboratorios  # noqa: E402
 import guia  # noqa: E402
 
-VERSION, FECHA = "1.1", "2026-12-12"   # edición actual: tiene que coincidir con la cita y la ficha de cada cuaderno
+VERSION, FECHA = "1.1", "2026-12-12"   # edición 1.1: coincide con la cita y la ficha de sus cuadernos
 WEB = "https://iaparagentecuriosa.com/"
 AVISOS_PERMITIDOS = []                 # avisos (Warnings) que se toleran en pantalla, por nombre de clase
 # Texto sin tilde a propósito, por cuaderno (archivo sin .ipynb): el corpus del mini-GPT se lee letra a letra.
@@ -497,7 +498,7 @@ def _resolver(nombre):
 
 def main():
     analizador = argparse.ArgumentParser(description="Comprueba los cuadernos del repositorio.")
-    analizador.add_argument("--ejecutar", action="store_true", help="ejecuta también todos los cuadernos")
+    analizador.add_argument("--ejecutar", action="store_true", help="ejecuta también los cuadernos de la edición 1.1")
     analizador.add_argument("--solo", nargs="+", metavar="CUADERNO",
                             help="comprueba solo estos cuadernos (ruta con o sin .ipynb, o nombre de archivo)")
     analizador.add_argument("--paralelismo", type=int, default=min(4, os.cpu_count() or 1))
@@ -511,6 +512,7 @@ def main():
     if not args.solo:
         problemas += ["README: " + m for m in generar_readme.problemas()]
         problemas += ["tabla: " + m for m in generar_tabla.problemas()]
+        problemas += ["guía autónoma: " + m for m in generar_guia_laboratorios.problemas()]
         texto_guia = guia.leer_guia()
         if texto_guia is None:
             problemas.append("guía: falta docs/GUIA-DOCENTE.md")

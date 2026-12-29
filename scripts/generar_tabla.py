@@ -5,11 +5,11 @@ Uso:
   python scripts/generar_tabla.py           reescribe la tabla
   python scripts/generar_tabla.py --check   sale con error si la tabla no coincide con los cuadernos
 
-Los capítulos de cada facsímil están en scripts/libro.json, copiado del índice de la web. Qué capítulos cita
-cada cuaderno se lee en su portada, igual que hace el índice del README. Solo necesita la biblioteca estándar.
+La edición 1.1 obtiene los capítulos de scripts/libro.json; las series autónomas se descubren por sus
+portadas y manifiestos, con ajustes editoriales explícitos cuando difiere el título web. Usa el mismo
+inventario que el README. Solo necesita la biblioteca estándar.
 """
 import sys
-import json
 from pathlib import Path
 from urllib.parse import quote
 
@@ -23,60 +23,46 @@ WEB = "https://iaparagentecuriosa.com"
 
 
 def correspondencia():
-    """({(facsímil, capítulo): [cuadernos]}, número de capítulos del libro)."""
+    """Inventario completo, con la relación real capítulo-cuaderno."""
+    cuadernos, biblioteca = generar_readme.inventario()
     por_capitulo = {}
-    for d in sorted((generar_readme.leer(p) for p in generar_readme.rutas()),
-                    key=lambda d: (d["facsimil"] or "", d["ruta"])):
+    for d in cuadernos:
         if d["facsimil"]:
             for n in generar_readme.capitulos_citados(d["capitulos"]):
                 por_capitulo.setdefault((d["facsimil"], n), []).append(d)
-    return por_capitulo, sum(len(v["capitulos"]) for v in generar_readme.LIBRO.values())
+    return por_capitulo, cuadernos, biblioteca
 
 
 def _cuadernos(ds):
-    return "<br>".join(f"[{d['titulo']}](../{quote(d['ruta'], safe='/')})" for d in ds) or "—"
+    return "<br>".join(f"[{d['titulo'].replace('|', '&#124;')}](../{quote(d['ruta'], safe='/')})"
+                       for d in ds) or "—"
 
 
 def tabla():
-    por_capitulo, total = correspondencia()
-    cubiertos = len(por_capitulo)
+    por_capitulo, cuadernos, biblioteca = correspondencia()
+    vinculados, autonomos, total, cubiertos = generar_readme.resumen(cuadernos, biblioteca)
     out = [INI, "",
            "# Capítulos del libro y cuadernos", "",
-           f"La edición 1.1 abarca doce facsímiles y {total} capítulos. Cada cuaderno de este repositorio se apoya en "
-           "uno o varios, que su portada cita. Aquí está la vista inversa: para cada capítulo, qué cuaderno lo "
-           f"practica. Sirve para elegir cuaderno por capítulo y para ver cuáles no tienen ninguno todavía "
-           f"({total - cubiertos} de {total}). El cuaderno cero, [Antes de empezar]"
-           f"(../00-antes-de-empezar.ipynb), no va con ningún capítulo: enseña a usar el resto.", "",
-           "| Facsímil | Capítulos | Con cuaderno | Cuadernos |", "|---|---|---|---|"]
-    para_facsimil = {}
-    for (f, _), ds in por_capitulo.items():
-        for d in ds:
-            para_facsimil.setdefault(f, []).append(d["ruta"])
-    for f, v in generar_readme.LIBRO.items():
+           f"El libro contiene {len(biblioteca)} fascículos y {total} capítulos; este repositorio los acompaña "
+           f"con {vinculados} cuadernos vinculados ({autonomos} kits autónomos) y el "
+           "[cuaderno cero](../00-antes-de-empezar.ipynb), que no corresponde a ningún capítulo.", "",
+           f"Hay {cubiertos} capítulos con al menos un cuaderno y {total-cubiertos} sin uno específico. "
+           "La ausencia de un cuaderno no implica ausencia de actividad o ZIP en el libro. Un cuaderno "
+           "de la edición 1.1 puede practicar varios capítulos; en las series autónomas hay uno por capítulo. "
+           "Los nombres del libro y del cuaderno pueden diferir: se conservan ambos sin cambiar el archivo.", "",
+           "| Fascículo | Capítulos | Con cuaderno | Cuadernos |", "|---|---:|---:|---:|"]
+    for f, v in biblioteca.items():
         numero = f[-2:]
         web = f"{WEB}/fasciculo-{numero}/"
-        con = sum(1 for n in range(1, len(v["capitulos"]) + 1) if (f, n) in por_capitulo)
-        out.append(f"| [{f} · {v['nombre']}]({web}) | {len(v['capitulos'])} | {con} | "
-                   f"{len(set(para_facsimil.get(f, [])))} |")
-    for f, v in generar_readme.LIBRO.items():
+        con = sum((f, n) in por_capitulo for n in range(1, len(v["capitulos"])+1))
+        cuenta = sum(d["facsimil"] == f for d in cuadernos)
+        out.append(f"| [{f} · {v['nombre']}]({web}) | {len(v['capitulos'])} | {con} | {cuenta} |")
+    for f, v in biblioteca.items():
         numero = f[-2:]
-        out += ["", f"## {f} · {v['nombre']}", "", "| Capítulo | Título | Cuadernos |", "|---|---|---|"]
+        out += ["", f"## {f} · {v['nombre']}", "", "| Capítulo | Título del capítulo | Cuadernos |", "|---:|---|---|"]
         for n, titulo in enumerate(v["capitulos"], start=1):
             web = f"{WEB}/fasciculo-{numero}/#capitulo-{n:02d}"
-            out.append(f"| {n} | [{titulo}]({web}) | {_cuadernos(por_capitulo.get((f, n), []))} |")
-    for numero, titulo, cantidad in [(13, "Entrenamiento y adaptación", "ocho"), (14, "Series temporales y predicción", "doce"), (15, "IA generativa más allá del texto", "diecinueve"), (16, "Aprendizaje sobre grafos y redes neuronales de grafos (GNN)", "veinte")]:
-        notebooks = sorted((RAIZ / f"Facsímil {numero}").glob("*.ipynb"))
-        if not notebooks:
-            continue
-        out += ["", f"## Facsímil {numero} · {titulo}", "",
-                f"Los {cantidad} capítulos de esta extensión tienen un cuaderno autónomo, cada uno con un kit verificable.", "",
-                "| Capítulo | Título | Cuaderno |", "|---|---|---|"]
-        for p in notebooks:
-            n = int(p.name[:2])
-            fuente = json.loads(p.read_text(encoding="utf-8"))["cells"][0]["source"]
-            titulo_c = "".join(fuente).splitlines()[0].lstrip("# ")
-            out.append(f"| {n} | [{titulo_c}]({WEB}/fasciculo-{numero}/#capitulo-{n:02d}) | "
-                       f"[Cuaderno](../{quote(p.relative_to(RAIZ).as_posix(), safe='/')}) |")
+            out.append(f"| {n} | [{titulo.replace('|', '&#124;')}]({web}) | {_cuadernos(por_capitulo.get((f, n), []))} |")
     return "\n".join(out) + "\n"
 
 

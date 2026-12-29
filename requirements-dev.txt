@@ -1,4 +1,5 @@
-# Lo que necesita scripts/comprobar.py --ejecutar además de requirements.txt
+# Validación de formato y ejecución de la edición 1.1, además de requirements.txt.
+# Las series autónomas tienen dependencias y comprobadores propios en CI.
 # (las comprobaciones rápidas solo requieren Python 3.12 o superior).
 nbformat
 nbclient

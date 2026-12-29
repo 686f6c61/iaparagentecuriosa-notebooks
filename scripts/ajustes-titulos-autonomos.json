@@ -1,0 +1,60 @@
+{
+  "Facsímil 13": {
+    "portada": "Entrenamiento y adaptación",
+    "libro": "Entrenamiento y adaptación de modelos"
+  },
+  "Facsímil 15": {
+    "portada": "IA generativa más allá del texto",
+    "libro": "IA generativa más allá del texto: imagen, vídeo y audio",
+    "capitulos": {
+      "1": {
+        "cuaderno": "Distribuciones conjuntas, marginales y colapso",
+        "libro": "Qué significa generar: distribuciones, muestreo y familias de modelos"
+      },
+      "2": {
+        "cuaderno": "Auditar el contrato train y validación de F15",
+        "libro": "Datos y contrato experimental de un generador"
+      },
+      "3": {
+        "cuaderno": "Reconstrucción, regularización variacional y cuantización",
+        "libro": "Espacios latentes: autoencoders, VAE y tokens visuales"
+      },
+      "4": {
+        "cuaderno": "Probabilidad causal de tokens y adversario bidimensional",
+        "libro": "GAN, modelos autorregresivos y generación mediante tokens"
+      },
+      "5": {
+        "cuaderno": "Difusión hacia delante comprobada mediante momentos gaussianos",
+        "libro": "Difusión hacia delante: ruido, varianza y SNR"
+      },
+      "6": {
+        "cuaderno": "Entrenar un microdenoiser incondicional y medirlo sin selección visual",
+        "libro": "Aprender a eliminar ruido: entrenar un microdenoiser"
+      },
+      "7": {
+        "cuaderno": "Comparar DDPM y DDIM sobre el mismo checkpoint y ruido inicial",
+        "libro": "Del ruido a la imagen: DDPM, DDIM y schedulers"
+      },
+      "11": {
+        "cuaderno": "Entrenar un campo condicional y recorrerlo con Euler",
+        "libro": "Flow matching y rectified flow: de ruido a dato"
+      },
+      "12": {
+        "cuaderno": "Comparar solvers y destilar un alumno de un paso",
+        "libro": "Generación en pocos pasos: destilación, consistencia y coste"
+      },
+      "13": {
+        "cuaderno": "Editar un agujero sin alterar la región conocida",
+        "libro": "Editar en lugar de generar: máscaras, inpainting y controles"
+      },
+      "19": {
+        "cuaderno": "Kit F15 C19: comparación y prueba independiente de un generador",
+        "libro": "Laboratorio integrador: construir, comparar y evaluar un generador"
+      }
+    }
+  },
+  "Facsímil 16": {
+    "portada": "Aprendizaje sobre grafos y redes neuronales de grafos",
+    "libro": "Aprendizaje sobre grafos y redes neuronales de grafos (GNN)"
+  }
+}

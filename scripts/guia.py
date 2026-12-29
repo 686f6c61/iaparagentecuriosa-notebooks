@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """La guía para quien enseña (docs/GUIA-DOCENTE.md): la lee y comprueba que está al día.
 
-Cada cuaderno tiene una sección en la guía, así:
+Cada cuaderno de la edición 1.1 tiene una sección en la guía, así:
 
     ### El título del cuaderno, tal como está en su portada
     `Facsímil NN/nombre-del-cuaderno.ipynb`
@@ -24,7 +24,7 @@ Cada cuaderno tiene una sección en la guía, así:
 La imagen de cada sección está en docs/img y la escribe scripts/generar_imagenes.py: cómo se ve el cuaderno al
 abrirlo y las figuras que dibuja al ejecutarse.
 
-comprobar.py comprueba que todo cuaderno tiene su sección, en el orden del índice del README, con su imagen, las
+comprobar.py comprueba que todo cuaderno de la edición 1.1 tiene su sección, en el orden del índice del README, con su imagen, las
 cuatro partes y una respuesta por ejercicio. Y con --ejecutar, que las cifras de «Qué debería salir» salen de
 verdad al ejecutar el cuaderno: si un experimento cambia, la guía no puede quedarse atrás sin que se note.
 

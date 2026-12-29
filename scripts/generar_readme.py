@@ -5,12 +5,17 @@ Uso:
   python scripts/generar_readme.py           reescribe el índice del README (lo que hay entre las marcas)
   python scripts/generar_readme.py --check   sale con error si el README no coincide con los cuadernos
 
-Debajo de la lista de cada facsímil van las imágenes de sus cuadernos, reducidas y enlazadas a las enteras. Las
-escribe scripts/generar_imagenes.py en docs/img y docs/img/min; si falta alguna, este script lo dice.
+Los cuadernos de la edición 1.1 conservan sus imágenes. Las series autónomas se descubren de sus
+manifiestos y jobs de CI: los requisitos se leen del ZIP incorporado, no de una lista manual.
 
 Solo necesita la biblioteca estándar. El resto del README se escribe a mano.
 """
+import ast
+import base64
+import hashlib
 import html
+import io
+import zipfile
 import json
 import re
 import sys
@@ -57,6 +62,11 @@ def facsimiles_autonomos(raiz, rutas, libro):
         nombre = relativa.parts[0]
         if re.fullmatch(r"Facsímil \d{2}", nombre) and nombre not in libro:
             por_carpeta.setdefault(nombre, set()).add(Path(*relativa.parts[1:]).as_posix())
+    # Un manifiesto registrado sin sus cuadernos tampoco debe desaparecer del inventario.
+    registrados = {f"Facsímil {int(m.group(1)):02d}" for p in (raiz / "scripts").glob("f*-manifest.json")
+                   if (m := re.fullmatch(r"f(\d+)-manifest\.json", p.name))}
+    if registrados - set(por_carpeta):
+        raise ValueError(f"manifiestos sin cuadernos autónomos: {sorted(registrados-set(por_carpeta))}")
     if not por_carpeta:
         return set()
     workflow = raiz / ".github" / "workflows" / "cuadernos.yml"
@@ -82,14 +92,19 @@ def facsimiles_autonomos(raiz, rutas, libro):
     return autonomos
 
 
+def rutas_todas(raiz=RAIZ):
+    """Archivos de cuaderno visibles: conserva el inventario completo."""
+    return sorted(p for p in raiz.rglob("*.ipynb")
+                  if not any(carpeta.startswith(".") or carpeta == "venv" for carpeta in p.relative_to(raiz).parts[:-1]))
+
+
 def rutas():
     """Cuadernos de edición 1.1; los autónomos tienen contrato y job propio.
 
     Las carpetas ocultas no cuentan: Jupyter guarda en .ipynb_checkpoints sus
     copias de seguridad, y un entorno virtual puede traer ejemplos.
     """
-    candidatas = sorted(p for p in RAIZ.rglob("*.ipynb")
-                        if not any(carpeta.startswith(".") for carpeta in p.relative_to(RAIZ).parts[:-1]))
+    candidatas = rutas_todas()
     autonomos = facsimiles_autonomos(RAIZ, candidatas, LIBRO)
     return [p for p in candidatas if p.relative_to(RAIZ).parts[0] not in autonomos]
 
@@ -174,30 +189,154 @@ def tira(grupo):
     return ["", " ".join(vista_previa(d) for d in grupo)] if grupo else []
 
 
+def leer_autonomo(ruta, raiz=RAIZ):
+    """Metadatos y requisitos del ZIP real, sin instalar, extraer ni ejecutar código."""
+    rel = ruta.relative_to(raiz).as_posix()
+    nombre = ruta.parent.name
+    n = int(nombre.split()[-1])
+    raw = ruta.read_bytes()
+    nb = json.loads(raw)
+    portada = fuente(nb["cells"][0])
+    m = re.search(r"\*\*Facsímil (\d+) · (.+?) — capítulo (\d+)\*\*", portada)
+    if not m or int(m.group(1)) != n or int(m.group(3)) != int(ruta.name[:2]):
+        raise ValueError(f"{rel}: portada, fascículo y capítulo no coinciden")
+    capitulo = int(m.group(3))
+    web = f"https://iaparagentecuriosa.com/fasciculo-{n:02d}/#capitulo-{capitulo:02d}"
+    if web not in portada:
+        raise ValueError(f"{rel}: enlace al capítulo ausente o incorrecto")
+    manifest = json.loads((raiz / "scripts" / f"f{n}-manifest.json").read_text())
+    datos = manifest[ruta.name]
+    if hashlib.sha256(raw).hexdigest() != datos["notebook_sha256"] or len(nb["cells"]) != datos["cells"]:
+        raise ValueError(f"{rel}: cuaderno o celdas no coinciden con el manifiesto")
+    codigos = [fuente(c) for c in nb["cells"] if c["cell_type"] == "code"]
+    arboles = [ast.parse(c) for c in codigos]
+    valores = [n.value for n in arboles[0].body if isinstance(n, ast.Assign)
+               and isinstance(n.targets[0], ast.Name) and n.targets[0].id == "encoded"]
+    if len(valores) != 1:
+        raise ValueError(f"{rel}: no hay un único ZIP literal")
+    kit = base64.b64decode(ast.literal_eval(valores[0]), validate=True)
+    if hashlib.sha256(kit).hexdigest() != datos["kit_sha256"]:
+        raise ValueError(f"{rel}: ZIP no coincide con la huella declarada")
+    with zipfile.ZipFile(io.BytesIO(kit)) as z:
+        if z.namelist().count("requirements.txt") != 1:
+            raise ValueError(f"{rel}: requisitos ausentes o ambiguos")
+        requisitos = [l.strip() for l in z.read("requirements.txt").decode().splitlines()
+                      if l.strip() and not l.lstrip().startswith("#")]
+    if any(not re.fullmatch(r"[A-Za-z0-9_.-]+==[^\s]+", r) for r in requisitos):
+        raise ValueError(f"{rel}: requisito del kit sin versión exacta")
+    parrafos = portada.split("\n\n")
+    pregunta = parrafos[2].strip() if len(parrafos) > 2 else ""
+    evidencia = [fuente(c).split("\n", 1)[1].strip() for c in nb["cells"]
+                 if c["cell_type"] == "markdown" and re.match(
+                     r"^## (?:\d+\. )?(?:Leer(?: e interpretar)?|Interpretar) la evidencia", fuente(c), re.I)]
+    if not pregunta or len(evidencia) != 1 or not evidencia[0]:
+        raise ValueError(f"{rel}: falta pregunta o sección de evidencia")
+    llamadas = {tuple(e.value for e in l.elts[:2])
+                for a in arboles for l in ast.walk(a)
+                if isinstance(l, ast.List) and len(l.elts) >= 2
+                and all(isinstance(e, ast.Constant) and isinstance(e.value, str) for e in l.elts[:2])}
+    return {"ruta": rel, "titulo": portada.splitlines()[0].lstrip("# ").strip(),
+            "facsimil": nombre, "nombre_facsimil": m.group(2), "capitulos": [str(capitulo)],
+            "capitulo": capitulo, "celdas": len(nb["cells"]), "tiempo": "",
+            "paquetes": requisitos, "autonomo": True, "pregunta": pregunta,
+            "evidencia": evidencia[0], "fases": ("make", "validate") in llamadas
+            and ("make", "score") in llamadas}
+
+
+def inventario(raiz=RAIZ, libro=LIBRO, ajustes=None):
+    """Un único catálogo: plantilla 1.1 intacta + cualquier serie autónoma cubierta por CI.
+
+    Solo los nombres que difieren del índice web necesitan una excepción editorial.
+    F20 y siguientes se descubrirán automáticamente al añadir el conjunto y su CI.
+    """
+    if ajustes is None:
+        p = raiz / "scripts" / "ajustes-titulos-autonomos.json"
+        ajustes = json.loads(p.read_text()) if p.is_file() else {}
+    candidatas = rutas_todas(raiz)
+    autonomos = facsimiles_autonomos(raiz, candidatas, libro)
+    desconocidos = set(ajustes) - autonomos
+    if desconocidos:
+        raise ValueError(f"ajustes de título sin fascículo: {sorted(desconocidos)}")
+    cuadernos = []
+    for ruta in candidatas:
+        familia = ruta.relative_to(raiz).parts[0]
+        if familia in autonomos:
+            cuadernos.append(leer_autonomo(ruta, raiz))
+        else:
+            d = leer(ruta)
+            d["autonomo"] = False
+            cuadernos.append(d)
+    bibli = dict(libro)
+    for f in sorted(autonomos):
+        ds = sorted((d for d in cuadernos if d["facsimil"] == f), key=lambda d: d["capitulo"])
+        if [d["capitulo"] for d in ds] != list(range(1, len(ds)+1)):
+            raise ValueError(f"{f}: la serie autónoma debe cubrir capítulos consecutivos desde 1")
+        nombres = {d["nombre_facsimil"] for d in ds}
+        if len(nombres) != 1:
+            raise ValueError(f"{f}: títulos de portada inconsistentes")
+        ajuste = ajustes.get(f, {})
+        nombre = next(iter(nombres))
+        if ajuste.get("portada", nombre) != nombre:
+            raise ValueError(f"{f}: la portada cambió; revisar ajuste editorial")
+        cambios = ajuste.get("capitulos", {})
+        if set(cambios) - {str(d["capitulo"]) for d in ds}:
+            raise ValueError(f"{f}: ajuste de capítulo inexistente")
+        titulos = []
+        for d in ds:
+            c = cambios.get(str(d["capitulo"]), {})
+            if c.get("cuaderno", d["titulo"]) != d["titulo"]:
+                raise ValueError(f"{d['ruta']}: título de cuaderno cambió; revisar ajuste editorial")
+            titulos.append(c.get("libro", d["titulo"]))
+        bibli[f] = {"nombre": ajuste.get("libro", nombre), "capitulos": titulos}
+    return sorted(cuadernos, key=lambda d: (d["facsimil"] or "", d["ruta"])), dict(sorted(bibli.items()))
+
+
+def resumen(cuadernos, biblioteca):
+    vinculados = sum(d["facsimil"] is not None for d in cuadernos)
+    autonomos = sum(d["autonomo"] for d in cuadernos)
+    total = sum(len(v["capitulos"]) for v in biblioteca.values())
+    cubiertos = {(d["facsimil"], n) for d in cuadernos if d["facsimil"]
+                 for n in capitulos_citados(d["capitulos"])}
+    return vinculados, autonomos, total, len(cubiertos)
+
+
 def indice():
-    cuadernos = sorted((leer(p) for p in rutas()), key=lambda d: (d["facsimil"] or "", d["ruta"]))
-    out, actual, grupo = [], object(), []
-    for d in cuadernos:
-        if d["facsimil"] != actual:
-            out += tira(grupo)
-            actual, grupo = d["facsimil"], []
-            if actual is None:
-                out += ["", "### Antes de empezar", ""]
-            else:
-                if actual not in FACSIMILES:
-                    raise ValueError(f"«{actual}» no está en la tabla FACSIMILES de este script")
-                if d["nombre_facsimil"] != FACSIMILES[actual]:
-                    raise ValueError(f"la portada dice «{actual} · {d['nombre_facsimil']}» y el índice del libro "
-                                     f"«{actual} · {FACSIMILES[actual]}»")
-                out += ["", f"### {actual} · {FACSIMILES[actual]}", ""]
-        out.append(entrada(d))
-        grupo.append(d)
-    out += tira(grupo)
-    return [INI, "",
-            "Duración aproximada, número de celdas (de texto y de código) y paquetes de cada cuaderno. En Colab "
-            "viene todo preinstalado; en tu ordenador, `pip install -r requirements.txt`. Debajo de cada lista van "
-            "esos mismos cuadernos y las figuras que dibujan, en el mismo orden: pulsa una imagen para verla entera."
-            ] + out + ["", FIN]
+    cuadernos, biblioteca = inventario()
+    vinculados, autonomos, total, cubiertos = resumen(cuadernos, biblioteca)
+    out = [INI, "",
+           f"**{vinculados} cuadernos vinculados a los {len(biblioteca)} fascículos "
+           f"más el cuaderno cero: {len(cuadernos)} archivos en total.**",
+           f"De {total} capítulos, {cubiertos} tienen al menos un cuaderno y {total-cubiertos} no tienen uno específico; "
+           f"{autonomos} cuadernos son kits autónomos. Consulta la "
+           "[correspondencia completa de capítulos](docs/CAPITULOS-Y-CUADERNOS.md).", "",
+           "El índice incluye celdas, capítulos y dependencias reales; en los kits autónomos las versiones "
+           "se leen del ZIP incorporado, no de una lista manual. Las duraciones y vistas previas históricas "
+           "corresponden solo a la edición 1.1. Los kits nuevos generan su evidencia al ejecutarse.", "",
+           "| Fascículo | Capítulos | Con cuaderno | Cuadernos en este índice |",
+           "|---|---:|---:|---:|"]
+    for f, v in biblioteca.items():
+        ds = [d for d in cuadernos if d["facsimil"] == f]
+        con = len({n for d in ds for n in capitulos_citados(d["capitulos"])})
+        out.append(f"| [{f} · {v['nombre']}](https://iaparagentecuriosa.com/fasciculo-{f[-2:]}/) | "
+                   f"{len(v['capitulos'])} | {con} | [{len(ds)}](#fasciculo-{f[-2:]}) |")
+    for f in [None, *biblioteca]:
+        ds = [d for d in cuadernos if d["facsimil"] == f]
+        if f:
+            out += ["", f'<a name="fasciculo-{f[-2:]}"></a>']
+        out += ["", "### Antes de empezar" if f is None else f"### {f} · {biblioteca[f]['nombre']}", ""]
+        if not ds:
+            out.append("Sin cuadernos propios todavía. Consulta los laboratorios del libro.")
+            continue
+        if not ds[0]["autonomo"] and f and any(d["nombre_facsimil"] != biblioteca[f]["nombre"] for d in ds):
+            raise ValueError(f"{f}: el título de la portada no concuerda con el índice")
+        out.extend(entrada(d) for d in ds)
+        if not ds[0]["autonomo"]:
+            out += tira(ds)
+        else:
+            out += ["", f"Kit exacto y verificación SHA-256 en cada cuaderno. "
+                    f"[Guía de prácticas](docs/GUIA-LABORATORIOS.md#facsimil-{f[-2:]}). "
+                    f"Valida y ejecuta la serie con `python scripts/comprobar_f{int(f[-2:])}.py --ejecutar`."]
+    return out + ["", FIN]
 
 
 def problemas():
@@ -208,9 +347,16 @@ def problemas():
             return [f"faltan las marcas «{INI}» y «{FIN}»"]
         if texto[:texto.index(INI)] + "\n".join(indice()) + texto[texto.index(FIN) + len(FIN):] != texto:
             return ["el índice no coincide con los cuadernos (ejecuta  python scripts/generar_readme.py)"]
+        # Cada enlace aparece una sola vez; una antigua lista manual fuera de las marcas fallaría.
+        cuadernos, _ = inventario()
+        for d in cuadernos:
+            rel = quote(d["ruta"], safe="/")
+            for url in (enlace_colab(d["ruta"]), f"https://raw.githubusercontent.com/{REPO}/main/{rel}"):
+                if texto.count(url + ")") != 1:
+                    return [f"{d['ruta']}: enlace ausente o duplicado"]
         faltan = [f"falta {m.relative_to(RAIZ)}, la vista previa de «{rel}» en el índice: se escribe con  "
                   f"python scripts/generar_imagenes.py --solo {rel}" for rel, m in sin_miniatura()]
-    except (ValueError, OSError) as e:
+    except (ValueError, OSError, KeyError, IndexError, TypeError, SyntaxError, zipfile.BadZipFile) as e:
         return [f"no se ha podido generar el índice: {e}"]
     return faltan
 
