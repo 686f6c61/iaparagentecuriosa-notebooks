@@ -1,62 +1,62 @@
 {
   "01-anatomia-serie.ipynb": {
-    "notebook_sha256": "785a52f0d9104604612bba340991c620eeb1c3a160b084ddbc89d9111202b926",
-    "kit_sha256": "ab662dea13e9b15c62c2ec190c75f9d18c84f8e177d1dbc20039aa478c1c00b0",
+    "notebook_sha256": "d1d5e4890dbfe5188420577799d7c8ec4571663c0c6c95a00b073112bda2e92f",
+    "kit_sha256": "7b1d99b04d82ecc73342363327b897a351f7d41d2ba0e5fb0a8a0e390a537342",
     "cells": 40
   },
   "02-calidad-tiempo.ipynb": {
-    "notebook_sha256": "0bbef576cce1129d34fc3b1122885afbe74d8141b5fde5d2177b447b600cb8d4",
-    "kit_sha256": "704d0ef61d37f3e450397e7b86f88f17606e314539b3ea52fec31b52b6653489",
+    "notebook_sha256": "47173218bc04e9f6842efa5c045970b23c40bb380fc93ef3c8bf4425545d5ee4",
+    "kit_sha256": "9296be4b7a7cdbd61c0992be7f20eb3962b1c9f14e33e9c289ce563bc5e86e08",
     "cells": 43
   },
   "03-tendencia-estacionalidad.ipynb": {
-    "notebook_sha256": "83046a646ec442f7226e27f758c5f97152629f59f20ab2aaf55a33e42a68876d",
-    "kit_sha256": "7f9a77419d9838139f72e0d91b878eca211a65d2bda41d3bbdb5c9ebe30fe10e",
+    "notebook_sha256": "d496df0dbe389d209b775dcc0a5769f599d2f874134476ebb7a2583555bcaf04",
+    "kit_sha256": "bb12dbcaa461a291bfa5aa4d2d9a1781c9674f2d90ed520e5716d09f42468a6a",
     "cells": 46
   },
   "04-ventanas-fuga.ipynb": {
-    "notebook_sha256": "4306670e810bd530161a9931aa5de3c3f02a10cc1ac53d79c32b09f983271a94",
-    "kit_sha256": "12b138a21b414ac4ae0e60f14358d00fcb8f6af91a6974448fe58b409b641b31",
+    "notebook_sha256": "263ccd128f6078c97c8f19d48eb21f3a85ed31d438602254907201b12a5440f0",
+    "kit_sha256": "d620f2acc1615a1f6c0e9b874b36fc7780a0ac12ea9df8f1d5ee933ddba1d917",
     "cells": 48
   },
   "05-modelos-clasicos.ipynb": {
-    "notebook_sha256": "9c78070543c82d9740d2ddd5f74ad926f86876996a4e234dd4e8dc60ca05fa8a",
-    "kit_sha256": "5772b71db7009c0da86c87352d39f20ec4654d462cd8b4dd12baf7ba226d12aa",
+    "notebook_sha256": "31a819fec6c09fc1f81a1fb268bf540207e4767b584bbcbb64eb95d07e82e756",
+    "kit_sha256": "f805ebded6a6d954d13792a290e0bfe620e9e022606db71133331655fb33a7e9",
     "cells": 52
   },
   "06-machine-learning.ipynb": {
-    "notebook_sha256": "35acfc2d1380785da96dba8faf067baba724e57e37d5c255a01459249add195d",
-    "kit_sha256": "5dbeed8f5d093aa55a833b9046e057518877e1649a79d44bc180e1bcf6ba4906",
+    "notebook_sha256": "78a134d78f0874957ca6a28a937edc2902cb7211e9335ae64428cb1d955a8e77",
+    "kit_sha256": "b9427c6ec979aa71fc68af48988e1a73aadd952fc1c70f7f381563a8a8bee284",
     "cells": 51
   },
   "07-redes-neuronales.ipynb": {
-    "notebook_sha256": "20397d953834c80d0a522073bd604902b378fe04e46c540ccbba446b47e45ce7",
-    "kit_sha256": "bdd9291f5ac974b286c41b586ab4c8ce964b76cb49fe1d1b71e516c7a6d0dcf7",
+    "notebook_sha256": "97cb1f6c7b5b865a84bc1f86ac17f94aba8b533cf1242f04b3e4ed6de3d40bba",
+    "kit_sha256": "2d8610ef2dd6aea94563a72ba2cfb3902b59ed7b945fc63bfac5cf263ee3fcc0",
     "cells": 44
   },
   "08-modelos-fundacionales.ipynb": {
-    "notebook_sha256": "748feb83bb7c794581b8fb3be011150e8075130245c8776c65f4cec322505158",
-    "kit_sha256": "fe8594657fbc511542dd96cda8ad394b517a87f5b872e909265fe6635a61d7b6",
+    "notebook_sha256": "8eb17e2533cb0622fa9546eeb42c6152a9b766dca41209508547b95e460c152e",
+    "kit_sha256": "2cf09cd489e5edee3124d1b6c23c8a707171130af3f4310a4cd8e0a66cd5cf05",
     "cells": 47
   },
   "09-multivariante-jerarquica.ipynb": {
-    "notebook_sha256": "2af3026d3d7302a09dc0c0ebbb0929c919352a5d9efb6be6364f42cad35ddf39",
-    "kit_sha256": "c136e1b458b4ded21e4edad19cd2ff84a7704f0d8bf7a6fbe05ac7017cd219bc",
+    "notebook_sha256": "f57ffc199e0a22d8ec3da7746f9b703a69dd87c3339c3e610164694227d70190",
+    "kit_sha256": "51053f711157a7a28d7986251cc75e293587c7f0c1ea743bee617594bec9f71f",
     "cells": 36
   },
   "10-anomalias-regimen.ipynb": {
-    "notebook_sha256": "8975fbcbd3f1f7e39fc126b6f311cebe4aba53eeb77ec6f4d433ef3ff9c322e3",
-    "kit_sha256": "6fc4b6cb9dd4e4424e443bf14f1d7967b281dde38dd981a09c8f89ff8a3104a1",
+    "notebook_sha256": "47d20904bdb13944d88c7b4c126604834f866f560c4210435c5d96d7a185b5da",
+    "kit_sha256": "755f3200064b3e6b3c0ce989a9a93fcde1a752682a3f32986f9244fe120312f1",
     "cells": 36
   },
   "11-evaluacion-monitorizacion.ipynb": {
-    "notebook_sha256": "ac1c2edd307ac43365f6eb27e8fa1ccb355ff2e2769ef1f659e8067236e92b22",
-    "kit_sha256": "f45650adcc2245131d9776b16372201aa4f1148bbe928a277d7234941cda90d9",
+    "notebook_sha256": "58176591393b6b4cce2c160675f42d2b7b21d683bcb1844eb12836d57ccc1899",
+    "kit_sha256": "6452bc6040c674e52f48698e765f46e852508d6ee55d8c1b91df3bf26bcc85a0",
     "cells": 31
   },
   "12-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "cb9359f3b676ba1cb2a05ecc7305bb05834bfdf2edc9650a9f1dcb4a95678755",
-    "kit_sha256": "a80a560eb2ee5cc8b501f7fbc27f860ff6f3d2e9dcb4395d3553cc05e1703943",
+    "notebook_sha256": "7c20fa1f17911ca9219d5711ffaad1b38e1d3919cffa425aad3f160b30bcd769",
+    "kit_sha256": "680656f10d15fe321c179e202d8993b1738cd1fd0fa0c2bddae3a30609e51179",
     "cells": 31
   }
 }

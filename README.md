@@ -16,8 +16,9 @@ Este es el repositorio público de cuadernos del libro, no la implementación de
 - **Ediciones:** F01–F12 conservan la edición revisada 1.1 (12/12/2026); las series autónomas desde F13
   tienen su propio contrato experimental y fecha. Consulta el [historial de cambios](CHANGELOG.md).
 - **Licencias:** MIT para código y scripts ([LICENSE](LICENSE)); texto y figuras originales, CC BY 4.0
-  ([licencia del libro](https://iaparagentecuriosa.com/licencia/)). Los datos de terceros conservan la
-  atribución y las condiciones declaradas por cada kit.
+  ([licencia del libro](https://iaparagentecuriosa.com/licencia/)). Consulta [LICENSING.md](LICENSING.md)
+  para el alcance común y los términos oficiales. Los datos de terceros conservan la atribución y las
+  condiciones declaradas por cada kit; los permisos anteriores no se revocan.
 
 ## Cómo abrir un cuaderno
 
