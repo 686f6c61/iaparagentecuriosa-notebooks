@@ -41,13 +41,57 @@ def enlace_colab(rel):
     return f"https://colab.research.google.com/github/{REPO}/blob/main/{quote(rel, safe='/')}"
 
 
+def facsimiles_autonomos(raiz, rutas, libro):
+    """Descubre los fascículos con contrato y job propios; nunca omite uno sin pruebas.
+
+    La primera edición usa el índice estático libro.json. Una edición posterior
+    pertenece al recorrido autónomo únicamente si su manifiesto cubre todos los
+    cuadernos y el flujo de CI ejecuta su comprobador. Si falta uno, fallamos
+    explícitamente en vez de intentar interpretar su portada como edición 1.1.
+    """
+    por_carpeta = {}
+    for ruta in rutas:
+        relativa = ruta.relative_to(raiz)
+        if len(relativa.parts) <= 1:
+            continue
+        nombre = relativa.parts[0]
+        if re.fullmatch(r"Facsímil \d{2}", nombre) and nombre not in libro:
+            por_carpeta.setdefault(nombre, set()).add(Path(*relativa.parts[1:]).as_posix())
+    if not por_carpeta:
+        return set()
+    workflow = raiz / ".github" / "workflows" / "cuadernos.yml"
+    texto = workflow.read_text(encoding="utf-8") if workflow.is_file() else ""
+    autonomos = set()
+    for nombre, esperados in sorted(por_carpeta.items()):
+        numero = int(nombre.split()[-1])
+        script = raiz / "scripts" / f"comprobar_f{numero}.py"
+        manifest = raiz / "scripts" / f"f{numero}-manifest.json"
+        if not script.is_file() or not manifest.is_file():
+            raise ValueError(f"{nombre}: falta el comprobador o manifiesto autónomo")
+        declarado = json.loads(manifest.read_text(encoding="utf-8"))
+        if set(declarado) != esperados:
+            raise ValueError(f"{nombre}: el manifiesto no cubre exactamente sus cuadernos")
+        bloque = re.search(
+            rf"(?m)^  facsimil-{numero}:\s*$([\s\S]*?)(?=^  [\w-]+:\s*$|\Z)", texto
+        )
+        if bloque is None or not re.search(
+            rf"\brun:\s*python\s+scripts/comprobar_f{numero}\.py\s+--ejecutar\b", bloque.group(1)
+        ):
+            raise ValueError(f"{nombre}: falta el job de ejecución autónoma de CI")
+        autonomos.add(nombre)
+    return autonomos
+
+
 def rutas():
-    """La ruta de cada cuaderno de la edición 1.1, ordenada. F13, F14, F15 y F16 tienen sus propios contratos
-    y comprobaciones. Las carpetas ocultas no cuentan: Jupyter guarda en
-    .ipynb_checkpoints sus copias de seguridad, y un entorno virtual puede traer cuadernos de ejemplo."""
-    return sorted(p for p in RAIZ.rglob("*.ipynb")
-                  if not any(carpeta.startswith(".") for carpeta in p.relative_to(RAIZ).parts[:-1])
-                  and p.relative_to(RAIZ).parts[0] not in {"Facsímil 13", "Facsímil 14", "Facsímil 15", "Facsímil 16"})
+    """Cuadernos de edición 1.1; los autónomos tienen contrato y job propio.
+
+    Las carpetas ocultas no cuentan: Jupyter guarda en .ipynb_checkpoints sus
+    copias de seguridad, y un entorno virtual puede traer ejemplos.
+    """
+    candidatas = sorted(p for p in RAIZ.rglob("*.ipynb")
+                        if not any(carpeta.startswith(".") for carpeta in p.relative_to(RAIZ).parts[:-1]))
+    autonomos = facsimiles_autonomos(RAIZ, candidatas, LIBRO)
+    return [p for p in candidatas if p.relative_to(RAIZ).parts[0] not in autonomos]
 
 
 def leer(ruta):
