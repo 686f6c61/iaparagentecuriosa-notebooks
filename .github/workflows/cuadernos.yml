@@ -25,6 +25,8 @@ jobs:
         run: |
           pip install --index-url https://download.pytorch.org/whl/cpu torch
           pip install -r requirements.txt -r requirements-dev.txt
+      - name: Cobertura de cuadernos autónomos y legados
+        run: python -m unittest discover -s scripts -p "test_generar_readme_rutas.py"
       - name: Formato, plantilla, pistas, enlaces, dependencias, README, tabla y guía
         run: python scripts/comprobar.py
       - name: Ejecutar todos los cuadernos de arriba abajo y comprobar las cifras de la guía
