@@ -2,6 +2,14 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+## Extensión F17 · 29 de diciembre de 2026
+
+Dieciocho cuadernos autocontenidos con el ZIP exacto del libro: optimización continua y discreta, solvers, recursos de IA, decisiones bajo incertidumbre, objetivos múltiples y aprendizaje orientado a decisiones. El integrador separa ajuste/validación y prueba por fases, congela un recibo verificable en disco y evalúa únicamente la política seleccionada y una referencia fija. Los datos son sintéticos; no representan costes ni SLA reales.
+
+## Extensión F16 · 29 de diciembre de 2026
+
+Veinte cuadernos autocontenidos con el ZIP exacto del libro: grafos, representación, redes neuronales de grafos, evaluación y un integrador que fija la decisión antes de evaluar el último corte de HF//RADAR. Se conserva el rechazo experimental cuando no se supera la puerta de validación.
+
 ## Extensión F15 · 28 de diciembre de 2026
 
 Diecinueve cuadernos autocontenidos con el ZIP exacto del libro: generación visual, difusión, CFG, latentes, DiT, flow matching, pocos pasos, edición, vídeo, efectos de sonido y 3D sintéticos, evaluación y procedencia. Integrador con pesos originales, selección congelada, prueba independiente y entrega rechazada sin cambiar criterios.
