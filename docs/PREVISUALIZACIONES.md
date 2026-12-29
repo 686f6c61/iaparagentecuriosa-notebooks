@@ -96,3 +96,15 @@ lista de cuadernos a mano.
 Licencia: se aplican los mismos términos del repositorio (MIT para código,
 CC BY 4.0 para el contenido didáctico original; se mantienen las atribuciones
 y condiciones de los materiales de terceros, cuando correspondan).
+
+
+En la revisión de pedagogía los cuadernos cambian de huella, pero el ZIP original y
+las fuentes de sus imágenes no cambian. Se reconcilian las huellas de notebook y
+manifiesto; no se vuelven a renderizar imágenes que siguen representando exactamente
+la misma evidencia. Las figuras nuevas de Run All se calculan y aparecen dentro del
+cuaderno, no se confunden con una captura de Colab.
+Si solo cambia la explicación/código de interacción del notebook y no el ZIP,
+actualiza su manifiesto de serie y ejecuta
+`python scripts/generar_previsualizaciones.py --actualizar-huellas-cuaderno`.
+Este modo rechaza cualquier cambio en fuente, receta, imagen, huella de ZIP o
+inventario, en vez de actualizar silenciosamente la evidencia.

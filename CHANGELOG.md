@@ -2,6 +2,18 @@
 
 Lo que cambia en cada edición de los cuadernos, para quien ya usaba la anterior. Van primero las más nuevas.
 
+
+## Revisión pedagógica y Run All · 29/12/2026
+
+- Auditoría individual del cuaderno cero y los 175 cuadernos de los 20 fascículos.
+- Desarrollo del texto del kit integrado en Markdown y una práctica editable específica
+  en cada uno de los 141 autónomos; sus ZIP, datos de referencia y pruebas no cambian.
+- Preparación de dependencias CPU aislada, sin reinstalar módulos ya activos; los
+  legados preparan bibliotecas ausentes y conservan sus resultados y guía.
+- Comprobación de cada notebook mediante un kernel Jupyter nuevo, no una concatenación
+  de código. Control de salida de práctica, cobertura pedagógica y seis pruebas de
+  bootstrap representativas en CI. Consulta `docs/AUDITORIA-CUADERNOS.md`.
+
 ## Extensión F20 · 29 de diciembre de 2026
 
 Veinticuatro cuadernos autónomos con ZIP exacto y vistas previas reales: identificación, ensayos aleatorios y A/B,

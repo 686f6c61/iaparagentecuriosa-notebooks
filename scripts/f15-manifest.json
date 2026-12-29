@@ -1,97 +1,97 @@
 {
   "01-generar-distribuciones.ipynb": {
-    "notebook_sha256": "c831d2aea0b86592962253a001eea1b984889fe445e4f2b67b9cab43826d616b",
+    "notebook_sha256": "3cb704dd2360e6f0eb1df7e2549a80b8d03567a92d3646af4973b8b743075e49",
     "kit_sha256": "736131031bc88fc883469148723bc44826da1b8e3ebf23738c5f8d4d9f317868",
-    "cells": 18
+    "cells": 29
   },
   "02-datos-contrato.ipynb": {
-    "notebook_sha256": "c42d5997ebc113636bff258a235a6fb1a7e56f396759f5fb8476da5691e9f84f",
+    "notebook_sha256": "d0958cf6621a6cd5e0e47d9b8c86239ea76f955d4811a212c45ba8ea8ae39390",
     "kit_sha256": "e4e4b58fb15e9819abc5f00acf9284193cc2c169354d0607ddd3b560b12ce5d5",
-    "cells": 18
+    "cells": 29
   },
   "03-espacios-latentes.ipynb": {
-    "notebook_sha256": "a4f41d76dddb099883c4ffbe35ef2c820419e63c8ab97d68d08df1e2c993a6c9",
+    "notebook_sha256": "91ca722b96bf628987b5699f96c2ae1b8e74cdc5beaa3d80f644d7327521d680",
     "kit_sha256": "3e1a3e7d7d9de2b92e505a44d9a33377e8a9f5514334896b8310d466cd948cab",
-    "cells": 18
+    "cells": 29
   },
   "04-gan-autoregresivos.ipynb": {
-    "notebook_sha256": "7618713a23a6d0bab58d4036fa654fd1fd63c191bd12a2fbe71459bfefa0d708",
+    "notebook_sha256": "e79b6685e591e6d14dac9012ab570a107edc81a23e2dff5b586c46006493d1d9",
     "kit_sha256": "6896aed9e15105d6a28dc98fa25d4f17b07e86dafab164358f4755252b2c8ddb",
-    "cells": 18
+    "cells": 29
   },
   "05-difusion-forward.ipynb": {
-    "notebook_sha256": "70ee05373a2d4734468ff2f77c0072bfc626de2642887742c0bf0e78f214b89c",
+    "notebook_sha256": "056006e9eca0724518a790c66e861e75a6d90945593f48961c6c5f6118f8022d",
     "kit_sha256": "3136e4af213202d3d510fb81acb438697228c779b28579991a3f25c52b5f83aa",
-    "cells": 18
+    "cells": 30
   },
   "06-denoiser-unet.ipynb": {
-    "notebook_sha256": "7b392664ea5b1a2c17e3c98fd4170b731b2e990c9801e131abbafcb801a92265",
+    "notebook_sha256": "13a486ec3ecbf15ccfc4982247b0faff78abc4957d2d8cd94691c549ca871a2f",
     "kit_sha256": "69d866c10deb6ced9da937fcff0d7745c62406f3f2100604283e7a94ec39bcd3",
-    "cells": 18
+    "cells": 30
   },
   "07-sampling.ipynb": {
-    "notebook_sha256": "e54819953f149de964bd959f52b7b281073aa39b95d5644f507e4236f6711c82",
+    "notebook_sha256": "5782365fcbb05e7947415b21b64e45ce98da36fe8b35d925a666f0d3a3f63ab3",
     "kit_sha256": "1249225b2c711f9f96b7ca00eda6f8b26343f793e74cdeba50a5016738ac2136",
-    "cells": 18
+    "cells": 30
   },
   "08-condicionamiento.ipynb": {
-    "notebook_sha256": "79474130cd348671c492c0688973cb4d1adb457cfedce7358a13175c7161f7b6",
+    "notebook_sha256": "71e8a000a6981b9bb8d465145c4f10effe0839f17cfe922eb02a019d55ff520b",
     "kit_sha256": "aec205a42c3b852efe880f51511cd421ec93f178216a39ba40d31ea7f266ab3b",
-    "cells": 18
+    "cells": 33
   },
   "09-difusion-latente.ipynb": {
-    "notebook_sha256": "2ab084416acd2ea03d790dd527c57d409a19995ff33d46e85cf90de501843c11",
+    "notebook_sha256": "90b709cbd2d2fcdaf2a6f08146ffe6a5eeb1d5eece0ed34911859842be364602",
     "kit_sha256": "bd2fe8672639cccb8ce094d5ed74eedbd374f492e0ae2416f3287b5900d48d64",
-    "cells": 18
+    "cells": 33
   },
   "10-dit.ipynb": {
-    "notebook_sha256": "ebc0d7f25eb5645349c72f2482dc16ba4bd46c8b4d45f3bcc74f4d7a5b23d9af",
+    "notebook_sha256": "ac7c22790cc0906586685abaec2224a2aa0f6021fa13f2d179191dc20c88a184",
     "kit_sha256": "9b0e9f1668556b92ff86145f0b56854a6ddd91631d7fee91741e387ae632f36d",
-    "cells": 18
+    "cells": 33
   },
   "11-flow-matching.ipynb": {
-    "notebook_sha256": "6eaf131d2e1d6a6437f716e2fdba1c86f404b85ced904df8cc6987a2eb78e1ff",
+    "notebook_sha256": "4da40ff096f8e7824b8aadd91956b14b0f9fcbc7542960bd2ece5b924e7dfb2f",
     "kit_sha256": "7db29753492db34ee9b7d515b864026d1a0b9424d6c2a9129bdf566ea7d9eb6f",
-    "cells": 18
+    "cells": 31
   },
   "12-pocos-pasos.ipynb": {
-    "notebook_sha256": "fcf5f0844cbcf7f1ccc2c028d01ccae71946af8f986839bd1f93817f37633fc4",
+    "notebook_sha256": "7906390fbf0e01c68dcca9ed426f699903b7a824917312a9ced2df1436470859",
     "kit_sha256": "1a2feb7f53472a66573da7643234da59a942010db74518bc7797aa2704a17dbe",
-    "cells": 18
+    "cells": 31
   },
   "13-edicion.ipynb": {
-    "notebook_sha256": "a44684d7bd3c14a5760a19938856da20736bdcf467cc2d34e137015981206a58",
+    "notebook_sha256": "a62a04c00d12e8e1889c4e42a1e4a5044c4da5f37984c19c1f3e0085ed569c86",
     "kit_sha256": "83a50c44028d44db7dfb4608a6072349d77e9f28d06a78524c9e4be268c0a961",
-    "cells": 18
+    "cells": 31
   },
   "14-video.ipynb": {
-    "notebook_sha256": "70d87de2121f55cdb9f89c7ec17ff4f77045da9f683601f9ec0376aa43bee432",
+    "notebook_sha256": "e7045a61dbb466669de54c3d01da3aa0f1f8103adbe410dcc5e0438a4aed06be",
     "kit_sha256": "0a19d3d55d8c03122a28abe052f3686b21bcb8258bba6abde5c441a19962be75",
-    "cells": 18
+    "cells": 31
   },
   "15-audio.ipynb": {
-    "notebook_sha256": "c45eacbd2e6ac2be0b990343334d705b890c0c093e5c814c50f213e943d884c4",
+    "notebook_sha256": "349dedd5a176b74f1e2f756d10293f0b50fe47df830a0ad73fbcf5022b2c2b49",
     "kit_sha256": "43ea10f8021aa2d8c64275082ac4e4f226cf1381e7bf2adbeb966ed0718b9ebe",
-    "cells": 18
+    "cells": 31
   },
   "16-generacion-3d.ipynb": {
-    "notebook_sha256": "2ba8938599613c35fd762c0489d51e9ec561f2384fff4921e7c7921b7671dcf5",
+    "notebook_sha256": "c4280b55f94f14d41642c62168e0cb7203267794af6bc92451c85e4b4ae8b4d0",
     "kit_sha256": "e68c5a8cff21750a546fe3883a0784ae85255830f971237998f7bfdb5d7e18f8",
-    "cells": 18
+    "cells": 31
   },
   "17-evaluacion-produccion.ipynb": {
-    "notebook_sha256": "a8354eca98b4ffec58f9f35f5fe2027472dd1dfbb90263d0511e879412849d13",
+    "notebook_sha256": "900211816cdda7fcf67a3da234fc9d7d99903e4bb68d23b377090a00fb0d7102",
     "kit_sha256": "3b8a4364901e2bcfdd0085a1938d522cc771c0495a3654b59f2ff39e369d1363",
-    "cells": 18
+    "cells": 33
   },
   "18-procedencia.ipynb": {
-    "notebook_sha256": "9a8a2a022ad219c584e2497e646b2e100ab47d98f3cfce0c9dae4198adb08df3",
+    "notebook_sha256": "d6bf96b66edf298b48a6257e89e6ea02fa3bc5aae5b4ce59beac8e73abcd3f2c",
     "kit_sha256": "341f1cbce195187759afff46db04ccd9d22ef4da9b38c87527c8d9d7dd30382d",
-    "cells": 18
+    "cells": 31
   },
   "19-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "703c59d00ef5970757a8522b1556cecfe78ecde1c52ea40fc9bbcfc6f36a22f0",
+    "notebook_sha256": "7c4d3001f0efcdd715964237b3b73adbef0b6ce128263cf0c54d9a4dd8c27a0d",
     "kit_sha256": "eeb728ed398950a29c18d5259631ad6f503b819ea148c1a529c4371d0cd00c26",
-    "cells": 18
+    "cells": 32
   }
 }

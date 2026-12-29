@@ -1,7 +1,7 @@
 {
   "Facsímil 13/01-contrato-experimento.ipynb": {
     "version": 1,
-    "notebook_sha256": "ed435ef8ce3cd7fdde3a72ac6b9f591c4059b13dac9ad87ad67906b76709a2ee",
+    "notebook_sha256": "b10f7b177faad5ed4a05c0dcd6bddf3ad1f4671ac0b133819eb723609f6d0f62",
     "kit_sha256": "d70a61a3b8ab0aa3f456b3cc80ad0c5e6ae36c5c8806b4d4829c0b7baa2729be",
     "recipe": {
       "mode": "bars",
@@ -38,7 +38,7 @@
   },
   "Facsímil 13/02-tokenizador-lotes.ipynb": {
     "version": 1,
-    "notebook_sha256": "1733df4c64e7d1837e84ffc052aa1c7e35293b8c5d26c97c545b7c9f6f1a3f01",
+    "notebook_sha256": "e6ad97b4e8845b42c05c48c530dbd77c09d951cd32ab97a7aebe1781f0b34f37",
     "kit_sha256": "f0cf3f29e95f2a6e0c8ab000d4a4352679840e3d0c5c4140d4f22898f0ae8568",
     "recipe": {
       "mode": "bars",
@@ -71,7 +71,7 @@
   },
   "Facsímil 13/03-micro-transformer.ipynb": {
     "version": 1,
-    "notebook_sha256": "60b4562fefc351d06aef5ceb769807b7aa3cb26ead0ae0e999a6954e9bead503",
+    "notebook_sha256": "a248d11523e8037d606bd375e36eb119be6b735e9fbc81abe3db657c8fc4bec8",
     "kit_sha256": "0edcaa71b0bd12f80e91bfec503adce37843afd2f3da317f21752729e7205a6a",
     "recipe": {
       "mode": "lines",
@@ -106,7 +106,7 @@
   },
   "Facsímil 13/04-checkpoints-reanudacion.ipynb": {
     "version": 1,
-    "notebook_sha256": "a2816e2ae17c527c17576c1e22541a1db4b113405a66a772a514d9533872ce16",
+    "notebook_sha256": "96f587e54c4dc8035b33ffb37af6cb62815f69de2df9a57fb01cf95f70b3b62c",
     "kit_sha256": "be7bfae8ae09532621eaec058eaa9330667e013c29ff7e5658dac1eeaa19f7c9",
     "recipe": {
       "mode": "bars",
@@ -139,7 +139,7 @@
   },
   "Facsímil 13/05-sft-lora.ipynb": {
     "version": 1,
-    "notebook_sha256": "eef167f5b90cf62fdcce323b85c34cebc5f8b659b1cfe61478a8d40ac68c43d5",
+    "notebook_sha256": "2ece052d09cdeb82f3bf51269d244de9592a8f8bcccb3bb3f60eb8de9e217fb7",
     "kit_sha256": "c9b58ac5b4c2268c5e8aaf2b3c5248c5bc87f28a94a8726169f1b71ea17a3120",
     "recipe": {
       "mode": "bars",
@@ -176,7 +176,7 @@
   },
   "Facsímil 13/06-memoria-precision-distribuido.ipynb": {
     "version": 1,
-    "notebook_sha256": "891134e4d0dcb29d5aa0c23fd394f6b53347d571d24f4d39ebb562fd8686bacb",
+    "notebook_sha256": "614124e655ac2562ef1dcaabd148418302f4b9128031f9aa4b23f646109671c1",
     "kit_sha256": "343d53831f83c0f207ff51f1299a930ba095f93523b3d0c1e5259b3d752abade",
     "recipe": {
       "mode": "bars",
@@ -209,7 +209,7 @@
   },
   "Facsímil 13/07-sobreajuste-olvido-regresiones.ipynb": {
     "version": 1,
-    "notebook_sha256": "c4dfa660f55a42a8945d3011f6309311a1535b77d26bc0ac1dcc622467d2df00",
+    "notebook_sha256": "ad67d5fd4ed2f2779fa964e0b52e508861b8550700f648fc56737ef295b7d570",
     "kit_sha256": "c025b66daa3bd23827d06e525db739cf49603d0702b0bc48d52ba3140722ac17",
     "recipe": {
       "mode": "svg",
@@ -230,7 +230,7 @@
   },
   "Facsímil 13/08-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "e0e98460e2d800eba8f123a7415d2c7b1df4156e0747cb75a70feb1cd8d280b9",
+    "notebook_sha256": "9edeae1125b6678eca515256d0ddcf2fa2a2189ff818eadb16266a1b78899a30",
     "kit_sha256": "b6a6d2324b1192657e577620c03acd2856db73186c6aa37e2840ed8326b9453f",
     "recipe": {
       "mode": "bars",
@@ -263,7 +263,7 @@
   },
   "Facsímil 14/01-anatomia-serie.ipynb": {
     "version": 1,
-    "notebook_sha256": "aaefb0c9459991580d62be134652d5da50de23691c2f9cb315ad90534ebf87cd",
+    "notebook_sha256": "00534ced62765a20c7d826e9e2f9b576a5c010641ed4f5b03ac1bbf8b70720bb",
     "kit_sha256": "ab662dea13e9b15c62c2ec190c75f9d18c84f8e177d1dbc20039aa478c1c00b0",
     "recipe": {
       "mode": "svg",
@@ -284,7 +284,7 @@
   },
   "Facsímil 14/02-calidad-tiempo.ipynb": {
     "version": 1,
-    "notebook_sha256": "7ccfe75cc77c5cc50284c85e46787c7d5273bd29dbd0bb0e8adf26aaf4903753",
+    "notebook_sha256": "323dfeef863ecc1153ae55456c94e3656d9abf794ed5cd297ece83062b7c9c79",
     "kit_sha256": "704d0ef61d37f3e450397e7b86f88f17606e314539b3ea52fec31b52b6653489",
     "recipe": {
       "mode": "svg",
@@ -305,7 +305,7 @@
   },
   "Facsímil 14/03-tendencia-estacionalidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "790fc48fc20f6ac05d369f003861e1e4d6dd595efb959c1a010288336029d282",
+    "notebook_sha256": "e5bcfb1f016af0630a35caea033ab3bd6b381c303a2d5f96f72df5b7390db675",
     "kit_sha256": "7f9a77419d9838139f72e0d91b878eca211a65d2bda41d3bbdb5c9ebe30fe10e",
     "recipe": {
       "mode": "svg",
@@ -326,7 +326,7 @@
   },
   "Facsímil 14/04-ventanas-fuga.ipynb": {
     "version": 1,
-    "notebook_sha256": "db8eb376e06492c0a144d58cf29db2b6d69ee8fcaefd3d8261b6cbb8535aee01",
+    "notebook_sha256": "d6ac7cccedc03b50cfd10ec0d3dfda653e3096e1c318d8f53d3ebbe6dc29bc95",
     "kit_sha256": "12b138a21b414ac4ae0e60f14358d00fcb8f6af91a6974448fe58b409b641b31",
     "recipe": {
       "mode": "bars",
@@ -367,7 +367,7 @@
   },
   "Facsímil 14/05-modelos-clasicos.ipynb": {
     "version": 1,
-    "notebook_sha256": "d5f656dd024fe2013feebd8f0b9c17f68bcd00ad61bcd7e7e4d0b085a94aa810",
+    "notebook_sha256": "d9cfcd0a75479b78a2294ee07d93192e517cf4bcdb1979666820953fe99c83a4",
     "kit_sha256": "5772b71db7009c0da86c87352d39f20ec4654d462cd8b4dd12baf7ba226d12aa",
     "recipe": {
       "mode": "bars",
@@ -412,7 +412,7 @@
   },
   "Facsímil 14/06-machine-learning.ipynb": {
     "version": 1,
-    "notebook_sha256": "f615dfa036b4b3efb0337ca43cbeaa7cd3115d98d2b51918619e1935d6f278b4",
+    "notebook_sha256": "2ecd9247b2c33e746b1784b744f931d6bd08561c47940a006a148ed16b94347d",
     "kit_sha256": "5dbeed8f5d093aa55a833b9046e057518877e1649a79d44bc180e1bcf6ba4906",
     "recipe": {
       "mode": "bars",
@@ -453,7 +453,7 @@
   },
   "Facsímil 14/07-redes-neuronales.ipynb": {
     "version": 1,
-    "notebook_sha256": "15c6d9b04ea48137e15c4c102b7a14194b8c9fca3c6c703dbca3372a132bc845",
+    "notebook_sha256": "759ffa77baab0adfe7e5461de06ec90d1b38dea660aa4f68089d7e9c12752c53",
     "kit_sha256": "bdd9291f5ac974b286c41b586ab4c8ce964b76cb49fe1d1b71e516c7a6d0dcf7",
     "recipe": {
       "mode": "bars",
@@ -498,7 +498,7 @@
   },
   "Facsímil 14/08-modelos-fundacionales.ipynb": {
     "version": 1,
-    "notebook_sha256": "8e1daf83046369f22ce3c0c55b2f5954cf1d991a54914945d1e033b4f5ce67fd",
+    "notebook_sha256": "d5dd91b6af23282d567afcce4aa217d47d3fe5a9e229e510b8aee700fa58bf7e",
     "kit_sha256": "fe8594657fbc511542dd96cda8ad394b517a87f5b872e909265fe6635a61d7b6",
     "recipe": {
       "mode": "bars",
@@ -535,7 +535,7 @@
   },
   "Facsímil 14/09-multivariante-jerarquica.ipynb": {
     "version": 1,
-    "notebook_sha256": "7fbff8f1cde046901ef44d1821a1472f570db24639c5201a21a6ca06da1e9f34",
+    "notebook_sha256": "659f1052eaf768950d54d6c2c6ccdd7872017953b5dce75889e0f7375065a441",
     "kit_sha256": "c136e1b458b4ded21e4edad19cd2ff84a7704f0d8bf7a6fbe05ac7017cd219bc",
     "recipe": {
       "mode": "svg",
@@ -556,7 +556,7 @@
   },
   "Facsímil 14/10-anomalias-regimen.ipynb": {
     "version": 1,
-    "notebook_sha256": "4e1c55d05a0e8cff183ba32db2b0cb2dd565c9916f357d0bcf69c31f659213a5",
+    "notebook_sha256": "707bf66ed24fae6222d96061aac2b990ff52b623d1ba6be744e769875d106056",
     "kit_sha256": "6fc4b6cb9dd4e4424e443bf14f1d7967b281dde38dd981a09c8f89ff8a3104a1",
     "recipe": {
       "mode": "svg",
@@ -577,7 +577,7 @@
   },
   "Facsímil 14/11-evaluacion-monitorizacion.ipynb": {
     "version": 1,
-    "notebook_sha256": "399ce59eb41a009c55fa27da324aa519520b9f143ab49b51e25e256741b7ada1",
+    "notebook_sha256": "2229458e680b2b03c6bda84d2a48b70d61bf59d2b8206a26e2aa81e725afd8c0",
     "kit_sha256": "f45650adcc2245131d9776b16372201aa4f1148bbe928a277d7234941cda90d9",
     "recipe": {
       "mode": "svg",
@@ -598,7 +598,7 @@
   },
   "Facsímil 14/12-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "bf590e3c132813e0e5c663ca9abea2b9d5c8517b0de343ef7e39467dd5c54171",
+    "notebook_sha256": "fe8c4598a77212d1ac66984451bfef1ae0b264ad559ac6be9028da0711111d59",
     "kit_sha256": "a80a560eb2ee5cc8b501f7fbc27f860ff6f3d2e9dcb4395d3553cc05e1703943",
     "recipe": {
       "mode": "svg",
@@ -619,7 +619,7 @@
   },
   "Facsímil 15/01-generar-distribuciones.ipynb": {
     "version": 1,
-    "notebook_sha256": "c831d2aea0b86592962253a001eea1b984889fe445e4f2b67b9cab43826d616b",
+    "notebook_sha256": "3cb704dd2360e6f0eb1df7e2549a80b8d03567a92d3646af4973b8b743075e49",
     "kit_sha256": "736131031bc88fc883469148723bc44826da1b8e3ebf23738c5f8d4d9f317868",
     "recipe": {
       "mode": "svg",
@@ -640,7 +640,7 @@
   },
   "Facsímil 15/02-datos-contrato.ipynb": {
     "version": 1,
-    "notebook_sha256": "c42d5997ebc113636bff258a235a6fb1a7e56f396759f5fb8476da5691e9f84f",
+    "notebook_sha256": "d0958cf6621a6cd5e0e47d9b8c86239ea76f955d4811a212c45ba8ea8ae39390",
     "kit_sha256": "e4e4b58fb15e9819abc5f00acf9284193cc2c169354d0607ddd3b560b12ce5d5",
     "recipe": {
       "mode": "svg",
@@ -661,7 +661,7 @@
   },
   "Facsímil 15/03-espacios-latentes.ipynb": {
     "version": 1,
-    "notebook_sha256": "a4f41d76dddb099883c4ffbe35ef2c820419e63c8ab97d68d08df1e2c993a6c9",
+    "notebook_sha256": "91ca722b96bf628987b5699f96c2ae1b8e74cdc5beaa3d80f644d7327521d680",
     "kit_sha256": "3e1a3e7d7d9de2b92e505a44d9a33377e8a9f5514334896b8310d466cd948cab",
     "recipe": {
       "mode": "svg",
@@ -682,7 +682,7 @@
   },
   "Facsímil 15/04-gan-autoregresivos.ipynb": {
     "version": 1,
-    "notebook_sha256": "7618713a23a6d0bab58d4036fa654fd1fd63c191bd12a2fbe71459bfefa0d708",
+    "notebook_sha256": "e79b6685e591e6d14dac9012ab570a107edc81a23e2dff5b586c46006493d1d9",
     "kit_sha256": "6896aed9e15105d6a28dc98fa25d4f17b07e86dafab164358f4755252b2c8ddb",
     "recipe": {
       "mode": "svg",
@@ -703,7 +703,7 @@
   },
   "Facsímil 15/05-difusion-forward.ipynb": {
     "version": 1,
-    "notebook_sha256": "70ee05373a2d4734468ff2f77c0072bfc626de2642887742c0bf0e78f214b89c",
+    "notebook_sha256": "056006e9eca0724518a790c66e861e75a6d90945593f48961c6c5f6118f8022d",
     "kit_sha256": "3136e4af213202d3d510fb81acb438697228c779b28579991a3f25c52b5f83aa",
     "recipe": {
       "mode": "svg",
@@ -724,7 +724,7 @@
   },
   "Facsímil 15/06-denoiser-unet.ipynb": {
     "version": 1,
-    "notebook_sha256": "7b392664ea5b1a2c17e3c98fd4170b731b2e990c9801e131abbafcb801a92265",
+    "notebook_sha256": "13a486ec3ecbf15ccfc4982247b0faff78abc4957d2d8cd94691c549ca871a2f",
     "kit_sha256": "69d866c10deb6ced9da937fcff0d7745c62406f3f2100604283e7a94ec39bcd3",
     "recipe": {
       "mode": "svg",
@@ -745,7 +745,7 @@
   },
   "Facsímil 15/07-sampling.ipynb": {
     "version": 1,
-    "notebook_sha256": "e54819953f149de964bd959f52b7b281073aa39b95d5644f507e4236f6711c82",
+    "notebook_sha256": "5782365fcbb05e7947415b21b64e45ce98da36fe8b35d925a666f0d3a3f63ab3",
     "kit_sha256": "1249225b2c711f9f96b7ca00eda6f8b26343f793e74cdeba50a5016738ac2136",
     "recipe": {
       "mode": "svg",
@@ -766,7 +766,7 @@
   },
   "Facsímil 15/08-condicionamiento.ipynb": {
     "version": 1,
-    "notebook_sha256": "79474130cd348671c492c0688973cb4d1adb457cfedce7358a13175c7161f7b6",
+    "notebook_sha256": "71e8a000a6981b9bb8d465145c4f10effe0839f17cfe922eb02a019d55ff520b",
     "kit_sha256": "aec205a42c3b852efe880f51511cd421ec93f178216a39ba40d31ea7f266ab3b",
     "recipe": {
       "mode": "svg",
@@ -787,7 +787,7 @@
   },
   "Facsímil 15/09-difusion-latente.ipynb": {
     "version": 1,
-    "notebook_sha256": "2ab084416acd2ea03d790dd527c57d409a19995ff33d46e85cf90de501843c11",
+    "notebook_sha256": "90b709cbd2d2fcdaf2a6f08146ffe6a5eeb1d5eece0ed34911859842be364602",
     "kit_sha256": "bd2fe8672639cccb8ce094d5ed74eedbd374f492e0ae2416f3287b5900d48d64",
     "recipe": {
       "mode": "svg",
@@ -808,7 +808,7 @@
   },
   "Facsímil 15/10-dit.ipynb": {
     "version": 1,
-    "notebook_sha256": "ebc0d7f25eb5645349c72f2482dc16ba4bd46c8b4d45f3bcc74f4d7a5b23d9af",
+    "notebook_sha256": "ac7c22790cc0906586685abaec2224a2aa0f6021fa13f2d179191dc20c88a184",
     "kit_sha256": "9b0e9f1668556b92ff86145f0b56854a6ddd91631d7fee91741e387ae632f36d",
     "recipe": {
       "mode": "svg",
@@ -829,7 +829,7 @@
   },
   "Facsímil 15/11-flow-matching.ipynb": {
     "version": 1,
-    "notebook_sha256": "6eaf131d2e1d6a6437f716e2fdba1c86f404b85ced904df8cc6987a2eb78e1ff",
+    "notebook_sha256": "4da40ff096f8e7824b8aadd91956b14b0f9fcbc7542960bd2ece5b924e7dfb2f",
     "kit_sha256": "7db29753492db34ee9b7d515b864026d1a0b9424d6c2a9129bdf566ea7d9eb6f",
     "recipe": {
       "mode": "svg",
@@ -850,7 +850,7 @@
   },
   "Facsímil 15/12-pocos-pasos.ipynb": {
     "version": 1,
-    "notebook_sha256": "fcf5f0844cbcf7f1ccc2c028d01ccae71946af8f986839bd1f93817f37633fc4",
+    "notebook_sha256": "7906390fbf0e01c68dcca9ed426f699903b7a824917312a9ced2df1436470859",
     "kit_sha256": "1a2feb7f53472a66573da7643234da59a942010db74518bc7797aa2704a17dbe",
     "recipe": {
       "mode": "svg",
@@ -871,7 +871,7 @@
   },
   "Facsímil 15/13-edicion.ipynb": {
     "version": 1,
-    "notebook_sha256": "a44684d7bd3c14a5760a19938856da20736bdcf467cc2d34e137015981206a58",
+    "notebook_sha256": "a62a04c00d12e8e1889c4e42a1e4a5044c4da5f37984c19c1f3e0085ed569c86",
     "kit_sha256": "83a50c44028d44db7dfb4608a6072349d77e9f28d06a78524c9e4be268c0a961",
     "recipe": {
       "mode": "svg",
@@ -892,7 +892,7 @@
   },
   "Facsímil 15/14-video.ipynb": {
     "version": 1,
-    "notebook_sha256": "70d87de2121f55cdb9f89c7ec17ff4f77045da9f683601f9ec0376aa43bee432",
+    "notebook_sha256": "e7045a61dbb466669de54c3d01da3aa0f1f8103adbe410dcc5e0438a4aed06be",
     "kit_sha256": "0a19d3d55d8c03122a28abe052f3686b21bcb8258bba6abde5c441a19962be75",
     "recipe": {
       "mode": "svg",
@@ -913,7 +913,7 @@
   },
   "Facsímil 15/15-audio.ipynb": {
     "version": 1,
-    "notebook_sha256": "c45eacbd2e6ac2be0b990343334d705b890c0c093e5c814c50f213e943d884c4",
+    "notebook_sha256": "349dedd5a176b74f1e2f756d10293f0b50fe47df830a0ad73fbcf5022b2c2b49",
     "kit_sha256": "43ea10f8021aa2d8c64275082ac4e4f226cf1381e7bf2adbeb966ed0718b9ebe",
     "recipe": {
       "mode": "svg",
@@ -934,7 +934,7 @@
   },
   "Facsímil 15/16-generacion-3d.ipynb": {
     "version": 1,
-    "notebook_sha256": "2ba8938599613c35fd762c0489d51e9ec561f2384fff4921e7c7921b7671dcf5",
+    "notebook_sha256": "c4280b55f94f14d41642c62168e0cb7203267794af6bc92451c85e4b4ae8b4d0",
     "kit_sha256": "e68c5a8cff21750a546fe3883a0784ae85255830f971237998f7bfdb5d7e18f8",
     "recipe": {
       "mode": "svg",
@@ -955,7 +955,7 @@
   },
   "Facsímil 15/17-evaluacion-produccion.ipynb": {
     "version": 1,
-    "notebook_sha256": "a8354eca98b4ffec58f9f35f5fe2027472dd1dfbb90263d0511e879412849d13",
+    "notebook_sha256": "900211816cdda7fcf67a3da234fc9d7d99903e4bb68d23b377090a00fb0d7102",
     "kit_sha256": "3b8a4364901e2bcfdd0085a1938d522cc771c0495a3654b59f2ff39e369d1363",
     "recipe": {
       "mode": "bars",
@@ -992,7 +992,7 @@
   },
   "Facsímil 15/18-procedencia.ipynb": {
     "version": 1,
-    "notebook_sha256": "9a8a2a022ad219c584e2497e646b2e100ab47d98f3cfce0c9dae4198adb08df3",
+    "notebook_sha256": "d6bf96b66edf298b48a6257e89e6ea02fa3bc5aae5b4ce59beac8e73abcd3f2c",
     "kit_sha256": "341f1cbce195187759afff46db04ccd9d22ef4da9b38c87527c8d9d7dd30382d",
     "recipe": {
       "mode": "png",
@@ -1023,7 +1023,7 @@
   },
   "Facsímil 15/19-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "703c59d00ef5970757a8522b1556cecfe78ecde1c52ea40fc9bbcfc6f36a22f0",
+    "notebook_sha256": "7c4d3001f0efcdd715964237b3b73adbef0b6ce128263cf0c54d9a4dd8c27a0d",
     "kit_sha256": "eeb728ed398950a29c18d5259631ad6f503b819ea148c1a529c4371d0cd00c26",
     "recipe": {
       "mode": "svg",
@@ -1044,7 +1044,7 @@
   },
   "Facsímil 16/01-del-dato-al-grafo.ipynb": {
     "version": 1,
-    "notebook_sha256": "41342acd46fa37d2d8fce26ad5b3a0013e387cad4436f96da3c53c54dd3139d6",
+    "notebook_sha256": "3847170652310963f947f1eec914bf8d9325fa783b00c0acab2eadf3a70316ad",
     "kit_sha256": "94268b2b3a857c178f56c1a469624d445717cbfe3f373f41b588ac6fcf4f80e1",
     "recipe": {
       "mode": "svg",
@@ -1065,7 +1065,7 @@
   },
   "Facsímil 16/02-matrices-grafos.ipynb": {
     "version": 1,
-    "notebook_sha256": "5c869dbed56f83cb717632051bcd4a692ba2b77486654cfe76090da740c08ca8",
+    "notebook_sha256": "b2aed7fd90769c66da62203414ed90d71db1a9725ceb6e6dbffc3cdb5571bc6b",
     "kit_sha256": "47fa422f9a5a7fbcbe943df802cfde5045217db48c212f8d538e425c1f7fea6a",
     "recipe": {
       "mode": "svg",
@@ -1086,7 +1086,7 @@
   },
   "Facsímil 16/03-centralidad-comunidades.ipynb": {
     "version": 1,
-    "notebook_sha256": "7625e78206fdf214e9ef57e86b56c33a2e7a5e4f86bc2602a7aa72eed00f2896",
+    "notebook_sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48",
     "kit_sha256": "7e5a3ed1f7f3bf9d6999416b778b5d077a3295d057ed11630c001e23694a3250",
     "recipe": {
       "mode": "svg",
@@ -1107,7 +1107,7 @@
   },
   "Facsímil 16/04-embeddings-nodos.ipynb": {
     "version": 1,
-    "notebook_sha256": "2845d7e184fda0a36cd09d1b8f71b7347cecbff940a56a334e97d47b300345c9",
+    "notebook_sha256": "b9a18dae7f319946da761dac28bf2dc7d436eabbf700b52e6631390cadd4aa15",
     "kit_sha256": "231bd6665d29f0d9432ab388c604f92ae5c2780c438cd7fa3437cd6881ef4201",
     "recipe": {
       "mode": "svg",
@@ -1128,7 +1128,7 @@
   },
   "Facsímil 16/05-message-passing.ipynb": {
     "version": 1,
-    "notebook_sha256": "e8681a596bf96dc62ce86f547e61c564a150647e052c111ca25e3346d98da938",
+    "notebook_sha256": "31a9a58a785305b57552f6c865091d6399603cef2225307141f5d85d5419a185",
     "kit_sha256": "97f3e2af595d03d5089de2c8bd3c0a28ea9b65039f13567499a1212b203565b6",
     "recipe": {
       "mode": "svg",
@@ -1149,7 +1149,7 @@
   },
   "Facsímil 16/06-gcn.ipynb": {
     "version": 1,
-    "notebook_sha256": "f569c576dbbe9aaf5245dfdd4df53e151ea854c6f8ae8b5e020be8862f56576e",
+    "notebook_sha256": "88cf0e1521bb69bf0e17a02337ad950be8a27e7aee3d1d93aca33c631ffd1cb7",
     "kit_sha256": "fe73e30dd40330b7f56f428e78246afa5503f2e648ee13904d3a72d860ec3350",
     "recipe": {
       "mode": "svg",
@@ -1170,7 +1170,7 @@
   },
   "Facsímil 16/07-graphsage.ipynb": {
     "version": 1,
-    "notebook_sha256": "d448fc63bd22b852c7e30849b59e3e56458d8bb1a59c00a9a30a17a2fc520991",
+    "notebook_sha256": "30928a30e82c97d2f832774229e05d0393253969a1b2ea4f067fb139d5bac1f3",
     "kit_sha256": "e955686227d302fd360568d86b805fb8ea60589706e3854e35278f6ebf1f4371",
     "recipe": {
       "mode": "svg",
@@ -1191,7 +1191,7 @@
   },
   "Facsímil 16/08-gat.ipynb": {
     "version": 1,
-    "notebook_sha256": "5249c112460480c90c91a0b8ae0cb84b3a41cf9c520765db29b5c15826144374",
+    "notebook_sha256": "b774bc15caa6f32fe85b0c0aa54b16d742e337ce760d213149f91f7e4fd9d0c7",
     "kit_sha256": "a185dadff82d38ed63c2c1354d7d4eb638bf865e2a2c42b2def0ff941e99a5d5",
     "recipe": {
       "mode": "svg",
@@ -1212,7 +1212,7 @@
   },
   "Facsímil 16/09-tareas-grafos.ipynb": {
     "version": 1,
-    "notebook_sha256": "311566a88e3b451ddc5d58427940fb6d6c6fbc5bfeb3db2d0a20db469045fd09",
+    "notebook_sha256": "edf776cb18173bc590dbf3b7f9f43cbbcb435dad72fb701cfc3d1f43251a298b",
     "kit_sha256": "e639a002785a365affcd009e67a7a411f35cfe0fcd2fc2cfe0f86a95200e8e99",
     "recipe": {
       "mode": "svg",
@@ -1233,7 +1233,7 @@
   },
   "Facsímil 16/10-heterogeneos-temporales.ipynb": {
     "version": 1,
-    "notebook_sha256": "3c1e8163c31591bcefb210e67a459da7e7f5837e6e67a492871dbd35bcb4db44",
+    "notebook_sha256": "87f9a2910c67bebf3ca73250478fa87df174a151cdf331e311bc9d214427a16d",
     "kit_sha256": "54d7300cb3e681a4fbe1dbe4743855ccac2ee67e7e3d9ac5a8e7734c5d4b7b2f",
     "recipe": {
       "mode": "svg",
@@ -1254,7 +1254,7 @@
   },
   "Facsímil 16/11-recomendadores.ipynb": {
     "version": 1,
-    "notebook_sha256": "0e7a15b33fe37a5de3d7e8dd6b2fb92346564156e946096bda4c3c557a5bd4c2",
+    "notebook_sha256": "9df03567280bc8fbb35ce47aa134d945ed55cd0bbe44910e33b6d6980977a78a",
     "kit_sha256": "973df20518b19d3aed0fe6f80523651a6458b9a91da6722e803c2a6e4c506dc2",
     "recipe": {
       "mode": "svg",
@@ -1275,7 +1275,7 @@
   },
   "Facsímil 16/12-graph-transformers.ipynb": {
     "version": 1,
-    "notebook_sha256": "dace77aaf46cc9d7b623d6397c117d3b7dfd550b2d46541c4bc946f7b50f177e",
+    "notebook_sha256": "256a1df60a6e0123170827e3e119ad11327f79a49c06c7c1a759ed6360cc6d76",
     "kit_sha256": "809e379676eb3fedbcc0fe9326f43f8a166726e5e7549aaf71854fdea2821a5a",
     "recipe": {
       "mode": "svg",
@@ -1296,7 +1296,7 @@
   },
   "Facsímil 16/13-grafos-conocimiento.ipynb": {
     "version": 1,
-    "notebook_sha256": "9e4a0f9e5e863e384787f973b85f8a8818ab0eea882478ab4003b3e440c2292a",
+    "notebook_sha256": "1940bcf2db2624f0cdd3452e0addc4b6b868c59af73bf414edc3666d140cf7b8",
     "kit_sha256": "ebffa8b1d7d48be57b8c3565bb9f85401b01018b08b54cd6c3cfb3e1af79c0ce",
     "recipe": {
       "mode": "svg",
@@ -1317,7 +1317,7 @@
   },
   "Facsímil 16/14-autosupervisado.ipynb": {
     "version": 1,
-    "notebook_sha256": "4b3931197bc32c54bd3ce3a67d2b1180682b27e0b3fc8210dc1ab581bcd50f51",
+    "notebook_sha256": "aace121bd8f89fd50f0bdd9388f7c3f7781eebb219b01c409d19fe15f7dba8a1",
     "kit_sha256": "cc3ad5815bf509844dad9accb191515b3751bcb727062585a0ef108f2a7cf32f",
     "recipe": {
       "mode": "svg",
@@ -1338,7 +1338,7 @@
   },
   "Facsímil 16/15-clasificacion-grafos.ipynb": {
     "version": 1,
-    "notebook_sha256": "6ea263e8542438d82f22818d2036ada9484e1dde75923accc4cbcc1be97c96ea",
+    "notebook_sha256": "aed71b753079a105694cdc9d241784326416b70be3fb444e7d993a81ff2b393e",
     "kit_sha256": "8a0bdb358da36bbfc5747c0554e80992e2c0c6b85475a9697fb1fb935354bba8",
     "recipe": {
       "mode": "svg",
@@ -1359,7 +1359,7 @@
   },
   "Facsímil 16/16-geometria-equivarianza.ipynb": {
     "version": 1,
-    "notebook_sha256": "52556f55c3750839fc1c85f98a449dcc4fdfa094eddede6a06f5bac217767b11",
+    "notebook_sha256": "a9b45c848765cd65908c6c1f5aad74c3289e317f011fe4633d7dea893c53b497",
     "kit_sha256": "3e059e1c0f8e10bee180ce8345aac38107daa3fa9a6094683760c1a20b5d8251",
     "recipe": {
       "mode": "svg",
@@ -1380,7 +1380,7 @@
   },
   "Facsímil 16/17-expresividad-limites.ipynb": {
     "version": 1,
-    "notebook_sha256": "27747ef2016290a70bf9e756bb8e9a2584e31bdf2cf0a440f46d8ab5fdb2c460",
+    "notebook_sha256": "5ee09d6937741c0c4029eef53ac8630432c553d195e0baee6fc390eaf2c5eef8",
     "kit_sha256": "1530025d8a65887e6cb6bcd3083f5cf710c3fdaa735f530703a259efeff503c7",
     "recipe": {
       "mode": "svg",
@@ -1401,7 +1401,7 @@
   },
   "Facsímil 16/18-generacion-grafos.ipynb": {
     "version": 1,
-    "notebook_sha256": "05a43c93df36d36867c915257b809c856869eeec83ad10f3edf959336e666682",
+    "notebook_sha256": "ef950e73eacb0d2f1d736a513bc409f4701ad269f746c123ca3a7895c07bae79",
     "kit_sha256": "1fba852f9c7fa102d442d65dce492b4a109b1a502c2a0353fffa7ca8282bb16d",
     "recipe": {
       "mode": "svg",
@@ -1422,7 +1422,7 @@
   },
   "Facsímil 16/19-evaluacion-grafos.ipynb": {
     "version": 1,
-    "notebook_sha256": "b6c3392703467ea062f6316577d3a27370e770a7504ef01438d0a5b3207d91fa",
+    "notebook_sha256": "10a5b7502586920027e12a9ebea449c24ecaf0632608aa9f85d78178e6593171",
     "kit_sha256": "36735953ecd2123b5b6d1c7b4e13ae56940e79c05dec02b790e87b1e7b435414",
     "recipe": {
       "mode": "svg",
@@ -1443,7 +1443,7 @@
   },
   "Facsímil 16/20-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "f7c3a267f44a78a2b8555bed77852f41d1575686d25666ab1e2a1a5edc50e3d6",
+    "notebook_sha256": "f32513952eddf48d3bdc40a291ce45363a63fb008aff150d09a2195907b9d54d",
     "kit_sha256": "6c19e61c13d413d696b862212109326b5f6216fc201a13ef732cb01b703fbf1c",
     "recipe": {
       "mode": "svg",
@@ -1464,7 +1464,7 @@
   },
   "Facsímil 17/01-prediccion-decision.ipynb": {
     "version": 1,
-    "notebook_sha256": "26a0ba52b24a2c33dee711162d3ad38a58765045e4055878e4f493e80368ffac",
+    "notebook_sha256": "aa409dd9c45aa45712b2ee5dde9a3cf55484d54d1125c89f3129cc8f48cc2892",
     "kit_sha256": "78f0de09e2a5183871e0e0d94a326d26862f0cf7b960616e16cf3b48eb3770de",
     "recipe": {
       "mode": "svg",
@@ -1485,7 +1485,7 @@
   },
   "Facsímil 17/02-convexidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "56cfffeddda7d8cba05666ebfdee2f8370696a4caa9f6996efbdc8e9ac94e9a5",
+    "notebook_sha256": "26aff54bce16ead34f42f40d7739d68eb6b834129beef2d26a032b46fa03a3a9",
     "kit_sha256": "d7b7a7d5bd627125edae15cae841b12036318e1c5616699f3e274c282550554c",
     "recipe": {
       "mode": "svg",
@@ -1506,7 +1506,7 @@
   },
   "Facsímil 17/03-gradientes.ipynb": {
     "version": 1,
-    "notebook_sha256": "f0c6b9c3466f699ce503c5e5ea382e6d594cab443814d895314b066f8d88061f",
+    "notebook_sha256": "345c4034fd0dc3e0c8daa217a2d1430b0476a8803d099cac6ad0316eac10f781",
     "kit_sha256": "eb410281270ce5290218ea19f77443d09e24e7129019ab2d6a51d321c045917a",
     "recipe": {
       "mode": "svg",
@@ -1527,7 +1527,7 @@
   },
   "Facsímil 17/04-kkt.ipynb": {
     "version": 1,
-    "notebook_sha256": "3ccd39916264cb762e950bc81ecca8e517ae8f4b72b0b16aa87b1dbd96c46dce",
+    "notebook_sha256": "409e729952412d53d42b2c0114c5508af6c15c9a64bbbe186fa9a4493f1cbf7f",
     "kit_sha256": "1a1be24d3953b0db3cdd5282da652471d7c99211ad793b39fe2f940e14242b09",
     "recipe": {
       "mode": "svg",
@@ -1548,7 +1548,7 @@
   },
   "Facsímil 17/05-programacion-lineal.ipynb": {
     "version": 1,
-    "notebook_sha256": "8783b08ec252cd0922f403cf324c21714f3f505834754a0a5ab0a473cfc0080b",
+    "notebook_sha256": "f250e1e2fc34d0f17b1549fd8b0b9904042e73f4f100db4147d9c9e800902817",
     "kit_sha256": "7d02eccef92e2a427d37a230a0b5387b685575028120b5ff96b8fd5b407da7cd",
     "recipe": {
       "mode": "svg",
@@ -1569,7 +1569,7 @@
   },
   "Facsímil 17/06-dualidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "99656c61389da6371b8ce321ce03bbb54e3b7b16c007c9e80c8550a1f88dc44f",
+    "notebook_sha256": "2d204d38f5a0f1efa3adc9b95b881ac828e1e6a7f55c50c042521ac18f31cd4a",
     "kit_sha256": "3e5c8cabb23e2d6d7b0e7cc08589c40a6adb7fb017aabec9e7e65f8e855b5082",
     "recipe": {
       "mode": "svg",
@@ -1590,7 +1590,7 @@
   },
   "Facsímil 17/07-entera-mixta.ipynb": {
     "version": 1,
-    "notebook_sha256": "8d65b5025893349e60d79193300d55577cfbeb5fef0f7bd9ed793cf419234c60",
+    "notebook_sha256": "303af6aba2e85be7648c928ffc2e2b6d7c7968025e8970f582088826031c9a74",
     "kit_sha256": "d837d1a1243b177ccc897847841219774bd76b2adf3e6e12e2e6158cf48e299c",
     "recipe": {
       "mode": "svg",
@@ -1611,7 +1611,7 @@
   },
   "Facsímil 17/08-cp-sat.ipynb": {
     "version": 1,
-    "notebook_sha256": "1fa36cbbe1def9956bb1a3447dbb7fe61df660ade9f5e17c80fd8140f03c281b",
+    "notebook_sha256": "cf85dc3e3777df795bd6cf0ad135b1762a2d9d834dbdb4ca36c5a06110e1889f",
     "kit_sha256": "cfe9cc1263b3bc39ead4e4f251191159027ac67d7585aa675a496682fab04379",
     "recipe": {
       "mode": "svg",
@@ -1632,7 +1632,7 @@
   },
   "Facsímil 17/09-flujos.ipynb": {
     "version": 1,
-    "notebook_sha256": "bc3fc91c06690092df47dbb5bbae747a2d989950fd4f85dddd72ce908de4b151",
+    "notebook_sha256": "043aed047d664618ee9b16eef0ff748b62d2a03e3cd3a1c8c2a85d4bd587e316",
     "kit_sha256": "e53f1c58c85e09509099678b8ebf5a9b139a6bf835dad91197c4046de6137cd8",
     "recipe": {
       "mode": "svg",
@@ -1653,7 +1653,7 @@
   },
   "Facsímil 17/10-mochila.ipynb": {
     "version": 1,
-    "notebook_sha256": "c8689fa4860fb215bb4ed2b353d3a6af6b70cecd41656758905a9232727ee79c",
+    "notebook_sha256": "95a15cf41672c1490876e0cfc5ad1b771dd8797a66c4cd4c49dc640f5439fa41",
     "kit_sha256": "1f9e0789212a929aa7fe6ea67d31896953fa884770d2b65181692014cba20b20",
     "recipe": {
       "mode": "svg",
@@ -1674,7 +1674,7 @@
   },
   "Facsímil 17/11-scheduling.ipynb": {
     "version": 1,
-    "notebook_sha256": "be0d6f5c343abc5eb7ccb5e18317af5282d7366648b39aac820d3136a30dc05b",
+    "notebook_sha256": "979dcd00a2d47388c2e8e33e2e6dce8182cf9d8900b24dddc8d711975f1ed346",
     "kit_sha256": "3f767d28b10494822035a83cbbd029f5336f2737a080102f677be4f5da856edc",
     "recipe": {
       "mode": "svg",
@@ -1695,7 +1695,7 @@
   },
   "Facsímil 17/12-rutas.ipynb": {
     "version": 1,
-    "notebook_sha256": "f00ffd67f356c04d4ecbbb0cf8d562fb712bf792677db81a27ef26ad2ea04dd2",
+    "notebook_sha256": "af5f0d6257ac42790fd2c0d442e7cd204008cdaf85d63004ed8a64fd48bf092e",
     "kit_sha256": "7a33e9549d8d9d66b1df60845a5df374c0458a4ba7e7266eb4398281d36e02f4",
     "recipe": {
       "mode": "svg",
@@ -1716,7 +1716,7 @@
   },
   "Facsímil 17/13-heuristicas.ipynb": {
     "version": 1,
-    "notebook_sha256": "4d042bd2aa54feb25d5ffb947666142d81831820001b11190dd336128a124689",
+    "notebook_sha256": "89397939170de7a94ef3c149a8bf4877e6b7cba016a4baf7d8d37454b9a4c8c1",
     "kit_sha256": "b90b9a93ec707db3110987bbe62bd71df5ccf41664416cbba54f6ca580ff3c56",
     "recipe": {
       "mode": "svg",
@@ -1737,7 +1737,7 @@
   },
   "Facsímil 17/14-pareto.ipynb": {
     "version": 1,
-    "notebook_sha256": "92a33a32859e09e9b6782848ffbdc6b5c7c85030fe3a98fdd9cce244989a6669",
+    "notebook_sha256": "da7dcc24d63c304e16c6c7d04a6d501e71dbb7c5441e68259b1ea9533aa664cb",
     "kit_sha256": "7d8b37789833be40a19a402eb66c98432adfda422be9293f4fe56e540487650a",
     "recipe": {
       "mode": "svg",
@@ -1758,7 +1758,7 @@
   },
   "Facsímil 17/15-estocastica.ipynb": {
     "version": 1,
-    "notebook_sha256": "0f21dac9d906e55e48e49e179b4f66f224245325502a373d5b7cc882edc83f5c",
+    "notebook_sha256": "08131c60b4fd7373a3ef62504dbf0fc26a32751c5b4a8478b158ef308963f49e",
     "kit_sha256": "fd88bbc7852e879c283b4662b349810502569ad0d4df8c6c63557c1695c006ee",
     "recipe": {
       "mode": "svg",
@@ -1779,7 +1779,7 @@
   },
   "Facsímil 17/16-robustez.ipynb": {
     "version": 1,
-    "notebook_sha256": "fd00c6dc355e052fed9017abe07cfafd7e8c286a7e0504ead79cbf233f21a712",
+    "notebook_sha256": "f8aa40e961bd2e1f50c700d396f1c6b1004ee43a7eb09a1525dc9f90603693fd",
     "kit_sha256": "2264d039070b6b3ef366b5a4f5f1174544de2384457121c3b9ad9aed2faecf9c",
     "recipe": {
       "mode": "svg",
@@ -1800,7 +1800,7 @@
   },
   "Facsímil 17/17-aprendizaje-decisiones.ipynb": {
     "version": 1,
-    "notebook_sha256": "a64fe049a43b0d4972129fae692f14240ea7b5a4677f02df869aa84c6066c039",
+    "notebook_sha256": "eb6c14542750f845d4a1e6e9333c7b617a43d21cfd4ca2199bc62a5a8e5f0d36",
     "kit_sha256": "7e91662dbbb9d7ec9f8d87f3b54907e33e77060bee0e0b163b2df1f04ca3cc0a",
     "recipe": {
       "mode": "svg",
@@ -1821,7 +1821,7 @@
   },
   "Facsímil 17/18-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "0283ba4ef36b82072c915a1d20adcf3d8793a2629656d7f06dc406e276ca2aa5",
+    "notebook_sha256": "1fafc5d7c5579ef939f81a16a40a26e8d3bca9d0ea41f13109fd0fc3c442ece9",
     "kit_sha256": "0b609fef74ddc386a55f00bc93c74f8c3921b294fc64570090885c79ab60a487",
     "recipe": {
       "mode": "svg",
@@ -1842,7 +1842,7 @@
   },
   "Facsímil 18/01-seleccion.ipynb": {
     "version": 1,
-    "notebook_sha256": "a34a287838fac1c82add64a4686e0cb694067460da4ba4f6fa73703765f7548e",
+    "notebook_sha256": "2eb264aac530c3fb11aa3f971b120fbc94b66987f768e5a913209a9ad2997c7d",
     "kit_sha256": "aaf7d1a12e39a486f25807c091d96653449a11fcf76c18bf289b3579eac404e6",
     "recipe": {
       "mode": "svg",
@@ -1863,7 +1863,7 @@
   },
   "Facsímil 18/02-riesgo-concentracion.ipynb": {
     "version": 1,
-    "notebook_sha256": "877c1962750c2563ace6162b8c76007769fddfb1ef50ebc63143e8aa29535972",
+    "notebook_sha256": "03753316106ab8ba47339063b3991fd620618d7cddafb3da99606a65d4620d23",
     "kit_sha256": "949ddf82b619478dee4c5b716259379c132e2b7f2cb9269a5e05ba32f932fca9",
     "recipe": {
       "mode": "svg",
@@ -1884,7 +1884,7 @@
   },
   "Facsímil 18/03-capacidad-vc.ipynb": {
     "version": 1,
-    "notebook_sha256": "17f38e5d958c8591bf9c634734db5d3ecfbbf23049468d2467f89859a72b5d7f",
+    "notebook_sha256": "e579aad39232b8823842384f28353c97fa2532ae08740f7167d59ac14c6f9c29",
     "kit_sha256": "fb59eb82a3b4f26f1a9ff31e87283fe4111fa3b37694b2fa334df357b7f05680",
     "recipe": {
       "mode": "svg",
@@ -1905,7 +1905,7 @@
   },
   "Facsímil 18/04-sesgo-varianza.ipynb": {
     "version": 1,
-    "notebook_sha256": "eb9b0b7127ccea879af100590394ca16284ab7ddace9d55d3f959a87c9bd334e",
+    "notebook_sha256": "aa5b284e0e8907d118be9609590bea2b15d3ddf9494f3814b0f6962a44be7690",
     "kit_sha256": "9aafb070adf11c487b160335ed92b166830dea59a3d338e8324a5daabf1fad3f",
     "recipe": {
       "mode": "svg",
@@ -1926,7 +1926,7 @@
   },
   "Facsímil 18/05-regresion-lineal.ipynb": {
     "version": 1,
-    "notebook_sha256": "eba8f81f4e6873019112f085465d6793b7f5cb70b3ffb660e73f0307a87b1470",
+    "notebook_sha256": "80873f6f04e92a9adc2dd06ee41dae0a7303f1f1ec639e3a093c61f3ca39779e",
     "kit_sha256": "373323f659322e794fc349f1c55fc0f0f55cb395bf321f151dedf79356e6cd70",
     "recipe": {
       "mode": "svg",
@@ -1947,7 +1947,7 @@
   },
   "Facsímil 18/06-regularizacion.ipynb": {
     "version": 1,
-    "notebook_sha256": "097fd116acaa25c91b432d2b56841073177847806d9098c899df6a151f0cb9de",
+    "notebook_sha256": "5b4e0b88f857fb135999e7348d9651a4f0c458d45ee7eba99aef0a346bdbed03",
     "kit_sha256": "a4f7fccc542a7f3f9d52a761a9466eab67f307dbb6c8571343071bdaed38db20",
     "recipe": {
       "mode": "svg",
@@ -1968,7 +1968,7 @@
   },
   "Facsímil 18/07-logistica.ipynb": {
     "version": 1,
-    "notebook_sha256": "26e633d5287c2806ec2d64667ea0ffe8bae75457904ffa75f6fd5a15bb0204bc",
+    "notebook_sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd",
     "kit_sha256": "357ab5e9256ed3ff68df14e1f78b912e926c9ca1707e8f7daea3c4a2382aef97",
     "recipe": {
       "mode": "svg",
@@ -1989,7 +1989,7 @@
   },
   "Facsímil 18/08-vecinos.ipynb": {
     "version": 1,
-    "notebook_sha256": "7326ca0ca087a6056da742720508e1f5e6d055e1a2e7ad31e47241ffb0e500d7",
+    "notebook_sha256": "dd09ad24efffd7d4a28ef0376ff4741827b8c4a344f1e7cf675d45d822696f5d",
     "kit_sha256": "d3a7a4ef90265782f5649983a38728de79badfdacd1c8bb8f8b72e669aee822c",
     "recipe": {
       "mode": "svg",
@@ -2010,7 +2010,7 @@
   },
   "Facsímil 18/09-arboles.ipynb": {
     "version": 1,
-    "notebook_sha256": "d56f7128791c92b7a3d4abaaabdf7465391204e8171679ea27f9e0650d176bf3",
+    "notebook_sha256": "c3adfb52de549d57547f234d9216d30b84de8945e07d70e7edfc37af3352d266",
     "kit_sha256": "74515b2767c63c4787e7f6e226d52c28e2696c91263a2a8371f4981fde01bdee",
     "recipe": {
       "mode": "svg",
@@ -2031,7 +2031,7 @@
   },
   "Facsímil 18/10-bagging.ipynb": {
     "version": 1,
-    "notebook_sha256": "60433af738617f262ba6c97ea93f772a4fa07a4c2def56977a5fadce84187902",
+    "notebook_sha256": "c7b03e76c73503eeac20d9919dd09ea4cb3096233dd9d2f5a2b372a753866231",
     "kit_sha256": "6ede9d9e32fcf4c192421284ae715b63985cf488167e22f1c35452c142a70f8c",
     "recipe": {
       "mode": "svg",
@@ -2052,7 +2052,7 @@
   },
   "Facsímil 18/11-boosting.ipynb": {
     "version": 1,
-    "notebook_sha256": "1111f7d5c651ad2caeb2fbd3701b41dabd1f9a3fba38ffb0008aacb6bf6d5f57",
+    "notebook_sha256": "7afc7d0efa225e56b2b614e4e4181f597d33d079a2a332799c342f80191df990",
     "kit_sha256": "4a6b7f03bed347dc1f3357d06a9864d26a7216a67339e87f0658e010a95e2251",
     "recipe": {
       "mode": "svg",
@@ -2073,7 +2073,7 @@
   },
   "Facsímil 18/12-kernels-svm.ipynb": {
     "version": 1,
-    "notebook_sha256": "50669643ebf7fcda89f60944b89ad2693939ab95a036a976137ea16439b32ec2",
+    "notebook_sha256": "a3e9764d9e8af680f684969b99a12712533941d399bca7e61f069ba6f22323e7",
     "kit_sha256": "c8875f7cee6aa2293210c479bc56758b6ace8dc77b06e6246a9ab0e92120a55f",
     "recipe": {
       "mode": "svg",
@@ -2094,7 +2094,7 @@
   },
   "Facsímil 18/13-clustering.ipynb": {
     "version": 1,
-    "notebook_sha256": "22ec9439bb8bc5427450e9450445b63a71cf1ec63e3b02eeb9ec9b40680af40e",
+    "notebook_sha256": "96d79233a240c1bb19aa33d4d727841bc828e94e1b4d3d776f552e54a51f8fd7",
     "kit_sha256": "13fdfd6aa38c3f861b7ed856ff165789ce2be7fae5417c27d14378f1fae4bbda",
     "recipe": {
       "mode": "svg",
@@ -2115,7 +2115,7 @@
   },
   "Facsímil 18/14-pca.ipynb": {
     "version": 1,
-    "notebook_sha256": "eca421ea2a5131b80dc24d46ab5deb00c0bf4acebe9c060c3834c10e6bbe55c5",
+    "notebook_sha256": "9b9f0653d29270abda7b469ad74a4fc0f765dd1f8453fd507dfa6554dad8d314",
     "kit_sha256": "dc212ba519e207719046fc65435c2f5f49f64371f59b84a7998719fb20b95074",
     "recipe": {
       "mode": "svg",
@@ -2136,7 +2136,7 @@
   },
   "Facsímil 18/15-seleccion-modelos.ipynb": {
     "version": 1,
-    "notebook_sha256": "7b873a0ff0d7cd4c6d47ece63058a1d76fb9750d0ebd83105d5d3325201074da",
+    "notebook_sha256": "c8850d7fec5b00ddfa0c2a4db51bb016d13977c60dd9fe591311653870cc0a7c",
     "kit_sha256": "0cfa24694d46b9f2812b2bce39cf3497383a288bf93d4289bd1e2931a2f6064f",
     "recipe": {
       "mode": "svg",
@@ -2157,7 +2157,7 @@
   },
   "Facsímil 18/16-shift.ipynb": {
     "version": 1,
-    "notebook_sha256": "30bdae8c22774ee3b4663defd5b9b518599792230c9084bdb30181d71886cae7",
+    "notebook_sha256": "876c92346ecbe10c4b159d56c4dfb89a6e3bfe3c08764a3ac7c7d984f0580986",
     "kit_sha256": "0c264889abed4fc171718f00c6f5cbaf70b286a7437b2a180942e853ed6ab7ce",
     "recipe": {
       "mode": "svg",
@@ -2178,7 +2178,7 @@
   },
   "Facsímil 18/17-incertidumbre.ipynb": {
     "version": 1,
-    "notebook_sha256": "2c34c1b75d083d910889ea910897b05cdb9369efd368ad55ca6460d0e5b11d04",
+    "notebook_sha256": "7cacb9148e487c32668a3201a663a3608b6a37bcb34cc03f09ef5752874fe14c",
     "kit_sha256": "c47a48e4029d546e6baf32b3801e220ee540581e0d3b7322ce891c26ebbfea61",
     "recipe": {
       "mode": "svg",
@@ -2199,7 +2199,7 @@
   },
   "Facsímil 18/18-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "97c565b124d110b8a415e9a1d58ec04e974773566c40ae18bcfa6c5ec55392a5",
+    "notebook_sha256": "621765ee4fbee7fc72171d4a8a42d2c983e76b03c59785da9227ec1a9bbccd36",
     "kit_sha256": "78bbe72a29beafff638c01528b3975737ad2fec21c7316208c67433b7f1a013c",
     "recipe": {
       "mode": "svg",
@@ -2220,7 +2220,7 @@
   },
   "Facsímil 19/01-generativos-discriminativos.ipynb": {
     "version": 1,
-    "notebook_sha256": "3e3aa0e94a83caaccb870fab66dc5e2f77977617dc6eef2a83c38bb8d5581d58",
+    "notebook_sha256": "8552e40a4fdbe61e5dea73461e7ab61c4d02179a99a547166547b7d3f79f1c52",
     "kit_sha256": "f5fde8d38b5967cdf0ca0ee80833120de81cb96ed59ed520f67e7e69404e8107",
     "recipe": {
       "mode": "svg",
@@ -2241,7 +2241,7 @@
   },
   "Facsímil 19/02-conjuntas-condicionales.ipynb": {
     "version": 1,
-    "notebook_sha256": "cea8db0d2ef4f847ac73530842047835836d50099df0f7c0d3fa4b7af65e8ee1",
+    "notebook_sha256": "7c0e689d2710dfcfbf8bebc77a3f07e04ab5cd15ec4c895fb2de9d73d835c536",
     "kit_sha256": "e915cded3afbe70e1527206bff642a854cd82229f18ffba1740c1efcc4c698f2",
     "recipe": {
       "mode": "svg",
@@ -2262,7 +2262,7 @@
   },
   "Facsímil 19/03-verosimilitud-fisher.ipynb": {
     "version": 1,
-    "notebook_sha256": "bac4837bf15d0580df12895679aecb5102306f3e2e5e7b37fe70e059c31b34d0",
+    "notebook_sha256": "2d7078268b3e966ce4af49e1fc41c658aeb797bcda9dc52ad6ee53b64c7aac4c",
     "kit_sha256": "03b370a2286e1639f4f4ae97dac29b8b7390373cc35ead5bae2344f97dfe35a8",
     "recipe": {
       "mode": "svg",
@@ -2283,7 +2283,7 @@
   },
   "Facsímil 19/04-exponenciales-suficiencia.ipynb": {
     "version": 1,
-    "notebook_sha256": "f8c0903910f4d41922d9e5c65584581816910fe9a54cac6188755d02162011f8",
+    "notebook_sha256": "78566115e3af50fae3736ad7d09b8e4c9811bb30ab2c1318824b1999e8592ee9",
     "kit_sha256": "729f851e8709240c45548972cada28ea8840aa97e9f362a3a296fa54c698d8d7",
     "recipe": {
       "mode": "svg",
@@ -2304,7 +2304,7 @@
   },
   "Facsímil 19/05-prior-map.ipynb": {
     "version": 1,
-    "notebook_sha256": "5ba27c9d7d255387db395f95e6498bcb845f131f5ae9f7c314f301b149823556",
+    "notebook_sha256": "1e7377ab57699f372dcbe5fb91fc4514840216feac60660300a8fbd169e4d213",
     "kit_sha256": "b2e4888be1b3a6bdb89dd1b682a1b0dd3d2918278270b13091d06fdb810fbd2d",
     "recipe": {
       "mode": "svg",
@@ -2325,7 +2325,7 @@
   },
   "Facsímil 19/06-conjugacion-predictiva.ipynb": {
     "version": 1,
-    "notebook_sha256": "3c71a8f66f1b46ac7d33889e18cbc591c13bd922737975417131103399326db7",
+    "notebook_sha256": "380a99d020132e711162a4e6a32fbc8802b4c4372058c417ee6f866b33dd6db4",
     "kit_sha256": "3811c5eb72df17ce619a17cadaf1b223a1fedbd5bd8ecc625bc0b14929bb26b8",
     "recipe": {
       "mode": "svg",
@@ -2346,7 +2346,7 @@
   },
   "Facsímil 19/07-regresion-bayesiana.ipynb": {
     "version": 1,
-    "notebook_sha256": "963d0b6b7b44f1a99524bc834e22b0ea83e257544b9f46d0f1c2984af5496a8e",
+    "notebook_sha256": "3e671d67cdf166b071657757bc743dbb3550f8f9787d8249ce30cf90f4ce9861",
     "kit_sha256": "a7d7b79507bef4cbe025cf0b762d9ba00251d5f26e66642c83ebcc164fda368c",
     "recipe": {
       "mode": "svg",
@@ -2367,7 +2367,7 @@
   },
   "Facsímil 19/08-jerarquicos.ipynb": {
     "version": 1,
-    "notebook_sha256": "9aa95c18bc28bc09431d2bacabcf418f6b80d6c4ffdffc9fc2e4789d83a8977e",
+    "notebook_sha256": "9c85fad6ee59a5907f0d6bbc8e9bd923523354458ff9897ac61a0062c3918ab4",
     "kit_sha256": "b4bdd0d499796c5da307cfd7271d35015faf91e56122b08acfd3127827010fb8",
     "recipe": {
       "mode": "svg",
@@ -2388,7 +2388,7 @@
   },
   "Facsímil 19/09-procesos-gaussianos.ipynb": {
     "version": 1,
-    "notebook_sha256": "ec7ca03dcf3927938ff521c1741ddf66ec1d91ea0061c28c53e145b8fbeeb47c",
+    "notebook_sha256": "2088a879b80d50f887c0cbae65b0ace3e116573d1edd099ee835b46127e833ee",
     "kit_sha256": "aebb9c6c949770de797f6939eb10af51de13cd4dc73483dd3b33cfee6580bd7a",
     "recipe": {
       "mode": "svg",
@@ -2409,7 +2409,7 @@
   },
   "Facsímil 19/10-latentes-gmm.ipynb": {
     "version": 1,
-    "notebook_sha256": "3c8e8d7a5c0484fcfa58ae049c9325e1102376d71cc98c10eac1ab924313ced4",
+    "notebook_sha256": "00d44c04b153271bc7bf16fb8bd8133b98aead84978dc0c83cfd7e950a988b2d",
     "kit_sha256": "7e441c0576518a642ee8309b158e80e8960f5c885e6e183fa829ca06dcd92e4c",
     "recipe": {
       "mode": "svg",
@@ -2430,7 +2430,7 @@
   },
   "Facsímil 19/11-em.ipynb": {
     "version": 1,
-    "notebook_sha256": "5c69779141a325e2d45e306501921f67d657e31cac42604b3e1dafbb11b2d598",
+    "notebook_sha256": "33107e3c17643c6d8fc07dc2867ba77ba2040da7615888534461da2cb537043b",
     "kit_sha256": "886538e1be766e95845764f0324511fce14e6399b8d36c3d2b5ec411e0500ad7",
     "recipe": {
       "mode": "svg",
@@ -2451,7 +2451,7 @@
   },
   "Facsímil 19/12-redes-factores.ipynb": {
     "version": 1,
-    "notebook_sha256": "6d947f858b43d8a90143465b547864f63c71b54596f19b10a60c83c9508bec19",
+    "notebook_sha256": "4fdf55a56492af2526db9b1a0631ee9a9c4985f2b1ce8b29fa7279ffb44aaf65",
     "kit_sha256": "d26a4e2453a38e509fec9a373a6457332e01d25d49dbf6af5538c3800cba7728",
     "recipe": {
       "mode": "svg",
@@ -2472,7 +2472,7 @@
   },
   "Facsímil 19/13-eliminacion-exacta.ipynb": {
     "version": 1,
-    "notebook_sha256": "0f6379645c720244fc13b554cd27360a25f4b8e58d195d368f42b270041186b5",
+    "notebook_sha256": "511198c98d2890cbdefe05939dd7850aa3dd6f1e182045b88cb238119b520c83",
     "kit_sha256": "46230804cefcaa30095cd92a285dde5677d8165f9d80c4e8fbfb985f2e4ef199",
     "recipe": {
       "mode": "svg",
@@ -2493,7 +2493,7 @@
   },
   "Facsímil 19/14-belief-propagation.ipynb": {
     "version": 1,
-    "notebook_sha256": "cfa469958ffe3a47babc172c5d998750df5317baf114c964336866f321ae081b",
+    "notebook_sha256": "e5a726754bf89b6283b3331aef01cb638e7e922259011dae61ce9a7de60d416a",
     "kit_sha256": "616f45547e461fc637d3ea0d3d03f606a25c692a6fd0793d41f32065b5167803",
     "recipe": {
       "mode": "svg",
@@ -2514,7 +2514,7 @@
   },
   "Facsímil 19/15-hmm.ipynb": {
     "version": 1,
-    "notebook_sha256": "4fb7edaf498b36c8b2fe145be990eec84860463f616191f8db7cac14166e468e",
+    "notebook_sha256": "f35790b43836c29193b1cc7a6d3169cf9f9cd86bee37b60d11b12f8d5dedfb13",
     "kit_sha256": "0bc16f720a94b8bb006929636b114c2c6e9dd69e4687156eac5c13b5ec059f9e",
     "recipe": {
       "mode": "svg",
@@ -2535,7 +2535,7 @@
   },
   "Facsímil 19/16-kalman-particulas.ipynb": {
     "version": 1,
-    "notebook_sha256": "af7c1ba95fdae3c82ca5a6cafa5e8875d137e6a05baa700ba87862e88982a546",
+    "notebook_sha256": "f47e4160616966e29c5d4a92922403972d03b58e3e0ea9d8195ca81ee1c15a83",
     "kit_sha256": "597ad43f06f506a24cd378773e5e23f56ded51c7529101e61d82b324503095a5",
     "recipe": {
       "mode": "svg",
@@ -2556,7 +2556,7 @@
   },
   "Facsímil 19/17-monte-carlo.ipynb": {
     "version": 1,
-    "notebook_sha256": "f86cdc76dd29183bf970d61b47d4229db27d8e272d0f6046c077b76c069dd499",
+    "notebook_sha256": "85b76407b1e4135fcd30087e71342ea2bbcb56128c77d069d5ed8e0f2cb8f1ff",
     "kit_sha256": "1e71c5ee0ebdd5d2d8e306c0774f968b7c94da54d4ee26afcc23758a3a99aeb1",
     "recipe": {
       "mode": "svg",
@@ -2577,7 +2577,7 @@
   },
   "Facsímil 19/18-mcmc.ipynb": {
     "version": 1,
-    "notebook_sha256": "6b9ae7e52ab8ab8e60c9118ee408e66b5b0a8c9079b9fbfe5d6ad302e28f3f66",
+    "notebook_sha256": "6537c6c4ad51c35b086049ab193d3acb4f04ff8e34cff7914fab4ff80a5eff5d",
     "kit_sha256": "e3b408b1ad76e197001a256450eb2a34f7119df966b3f2eff5e0c75f928b7a73",
     "recipe": {
       "mode": "svg",
@@ -2598,7 +2598,7 @@
   },
   "Facsímil 19/19-hmc-nuts.ipynb": {
     "version": 1,
-    "notebook_sha256": "d42ffffd3c3767cd754553a85536b4add5f7342ba210082abf1922354fe4931e",
+    "notebook_sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101",
     "kit_sha256": "5842c95cc262f46808b5b2f4a142f98f2721aa098adffb7899daae122f0e911d",
     "recipe": {
       "mode": "svg",
@@ -2619,7 +2619,7 @@
   },
   "Facsímil 19/20-variacional.ipynb": {
     "version": 1,
-    "notebook_sha256": "340283ec2d3102975bc821f953079841b36bd6a8a343f55635f030c2c6442a85",
+    "notebook_sha256": "83e0b97d951dfa01cb7b7477a4980b7ed6a9ba66f971f0ee581455c2b0f21918",
     "kit_sha256": "e11fab9f6fdcfc6c4d26f556d4db6c724daf36cd0e2d75bce0066c03993c0da6",
     "recipe": {
       "mode": "svg",
@@ -2640,7 +2640,7 @@
   },
   "Facsímil 19/21-ppl-sbc.ipynb": {
     "version": 1,
-    "notebook_sha256": "ddca09f480437566dc56a1a0a057e94696631b20a6dac7f1b968d085006643fa",
+    "notebook_sha256": "2711e852b167ecaf17bfafe8c5cef7aa51a067615607464ca2d67e2cedd9f5b3",
     "kit_sha256": "8cd8bd88828dcfb9d07aad64a4fd5d49d488ad502da0d82496eac71a8a4d49eb",
     "recipe": {
       "mode": "svg",
@@ -2661,7 +2661,7 @@
   },
   "Facsímil 19/22-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "d4f2a44adb38d5cccf3c06c394c38bd65de673b9a8c076bfa322d11fc1005a87",
+    "notebook_sha256": "077f88be80a1c6bf705ee7c8b008ffeb97a0ac3224cb7be832275386df0bcf5f",
     "kit_sha256": "d597e6ac9d49ef43d8587b336b32fbc001bbb551fb07f377a7bee3def26fc343",
     "recipe": {
       "mode": "svg",
@@ -2682,7 +2682,7 @@
   },
   "Facsímil 20/01-predecir-intervenir.ipynb": {
     "version": 1,
-    "notebook_sha256": "5657143679159dc98a7d132bc7c7810c231052fcba9326e213683881efd75041",
+    "notebook_sha256": "a45996fd3f734e6155816c6dc334dabf7de595e3ea1eab4fc5d4d9cc7b0aa822",
     "kit_sha256": "8db7eccbe0826304d299503d3e6ee265cc58ce01080e2647ffea42f45166ba83",
     "recipe": {
       "mode": "svg",
@@ -2703,7 +2703,7 @@
   },
   "Facsímil 20/02-resultados-potenciales.ipynb": {
     "version": 1,
-    "notebook_sha256": "d7bc25e3d2d1589cc93ab811c39b2d912701f75ec16616d3bc62c4f843a61149",
+    "notebook_sha256": "3ea166ddd27dd2ac3110b000185c9f9faea4216c3f6e6ea6808f44df9b25ffda",
     "kit_sha256": "3bf279e7afaf4e3004af643354a482fabce9e957d0ac04f4763a7d21b88c3256",
     "recipe": {
       "mode": "svg",
@@ -2724,7 +2724,7 @@
   },
   "Facsímil 20/03-dag-scm-do.ipynb": {
     "version": 1,
-    "notebook_sha256": "7dc583f4a6f21d679b9a7b54e5eb716d00dda9867660d8eff506eea40db440e7",
+    "notebook_sha256": "ef820623a209fe2835a139d02201f94b618f24ab0cad922d6fcb844d8ff6380a",
     "kit_sha256": "d206ad68d83acaf79e3afb5ce8e1b06a21a18a574ba2cea733a75a8f48d22ab6",
     "recipe": {
       "mode": "svg",
@@ -2745,7 +2745,7 @@
   },
   "Facsímil 20/04-dseparacion-ajuste.ipynb": {
     "version": 1,
-    "notebook_sha256": "443bfa540c9a71ffa558931390bf5fa3a0ac620a555251286b858808052cfe02",
+    "notebook_sha256": "b62fb82dd0c066f4f8c7a1df31f7ad5aa5bb58684e14b8e5246f1e2651bbb4f0",
     "kit_sha256": "0baaf25cc61ac096fd66a018bca49a1dcf24cc6cc157c5b6799e973571c4d31e",
     "recipe": {
       "mode": "svg",
@@ -2766,7 +2766,7 @@
   },
   "Facsímil 20/05-identificacion.ipynb": {
     "version": 1,
-    "notebook_sha256": "3b3057a8d07cb8691ddbe929142aa39501e6c8d2ff33208391a19635d9c9bf1e",
+    "notebook_sha256": "3197cdac2b48cc52ba1517e473687228d86712de5897812cca0708f67d13c3d9",
     "kit_sha256": "25118ab2fdbd897ba44b8d5a0157e97bb2bb47ec71333712b267da7a0e1170aa",
     "recipe": {
       "mode": "svg",
@@ -2787,7 +2787,7 @@
   },
   "Facsímil 20/06-aleatorizacion.ipynb": {
     "version": 1,
-    "notebook_sha256": "ce65a1b87066cf5d2c8a692ea5669813dac486fdba758f0d02b95f394ee22e38",
+    "notebook_sha256": "4e1813c66b8c737a74661f5824bc267bb9292984a3f1be3c755b57dbb4ceaa10",
     "kit_sha256": "845a14af99976b1c1f8403aad1e509bc8c5fc604dcd6d19aa1e97048c1bcd930",
     "recipe": {
       "mode": "svg",
@@ -2808,7 +2808,7 @@
   },
   "Facsímil 20/07-potencia.ipynb": {
     "version": 1,
-    "notebook_sha256": "7a5e663a9e561647fa06492e757793134d85975399130e20d1b55d9d8c50bace",
+    "notebook_sha256": "6654a319591bcd6f1f3ea2c08c15f7a9584e1155a46873ccc4cbe3f93881ec29",
     "kit_sha256": "189663ee595c22572850220d92de343fd1af6198229b7587f241b223435dba38",
     "recipe": {
       "mode": "svg",
@@ -2829,7 +2829,7 @@
   },
   "Facsímil 20/08-ab-testing.ipynb": {
     "version": 1,
-    "notebook_sha256": "18798bbb50ca0bd985be650950ba5f46a60ac72f7336b08c205f136bf8b4f140",
+    "notebook_sha256": "e7f349ef0a743f82014d0197ed2ccc050857393de5ea0a2c0204b2b91ff9da77",
     "kit_sha256": "6ac8248289a209b7ea1aee0a169ef50090f8a1b1b6abfffe674f7f31c02144db",
     "recipe": {
       "mode": "svg",
@@ -2850,7 +2850,7 @@
   },
   "Facsímil 20/09-factoriales-cluster.ipynb": {
     "version": 1,
-    "notebook_sha256": "e723a9c2d855057f9a9e43416ef9e98db78483142fab2dd53079b8d8b28e65b1",
+    "notebook_sha256": "2c3f358b90c60c3b961c576f387385779363318b0dc1781d55884101d2e0dde5",
     "kit_sha256": "5f3e623395c7fdc9b0326f91f329c38fd7f2a46fce6dcb0d4117675fbda41590",
     "recipe": {
       "mode": "svg",
@@ -2871,7 +2871,7 @@
   },
   "Facsímil 20/10-gformula.ipynb": {
     "version": 1,
-    "notebook_sha256": "f9eb7e02f01c1f29b657d7a75e3b0571df36e351594d36440cc0681fe5be7166",
+    "notebook_sha256": "d01a94020d2a782cedc35b814996d4b5aad7583e58ec3d84b1c332ccfc8b6455",
     "kit_sha256": "94ac44680a951cca3d99f8e25d394d128d6113973bd70111b8033fb3948b3bc5",
     "recipe": {
       "mode": "svg",
@@ -2892,7 +2892,7 @@
   },
   "Facsímil 20/11-propensity.ipynb": {
     "version": 1,
-    "notebook_sha256": "a64ca62d6d06cfc63f64cc31c741dce982f543860f9da83e7d228068e388cf5d",
+    "notebook_sha256": "fb686b63631855c5e2d6ceaa2317da18db49de7eac85ae4b4f16009f917b492b",
     "kit_sha256": "036cae3b00a18043b56393d8d79b5c9d66ee382c20c41aa63644ce9c17398582",
     "recipe": {
       "mode": "svg",
@@ -2913,7 +2913,7 @@
   },
   "Facsímil 20/12-matching-weighting.ipynb": {
     "version": 1,
-    "notebook_sha256": "d9f3d34e119cca3498877b2f84d15aae168a7e61fd1200d5963dd6fc9c70ed70",
+    "notebook_sha256": "db343ec4c0b44cdd71416a20bb867facfa48ec619feb7d4f1e5d1df523142ad6",
     "kit_sha256": "9d44638b2c799a32e0bef8a55e137fbe0cc708a16029f479ed01dbac53628e71",
     "recipe": {
       "mode": "svg",
@@ -2934,7 +2934,7 @@
   },
   "Facsímil 20/13-aipw-dml.ipynb": {
     "version": 1,
-    "notebook_sha256": "dfc2047a0a982795ebe1a1db326d61aa0b31b25075c7ab289194420f14d67266",
+    "notebook_sha256": "92c12b74b918b3d3ddb8025359c1e09eb8bc8e34cd0f4013528325ae9d975975",
     "kit_sha256": "b7661a8d1b884010a889b05d5fa8fc5fac15047977103995eb98b1f49e4984ef",
     "recipe": {
       "mode": "svg",
@@ -2955,7 +2955,7 @@
   },
   "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "6d410d287bbc7fc0435c3307c55deab8d33b3cccc02f0139fcdf71a8dee2ba40",
+    "notebook_sha256": "1e1be15b79dc35b46fd0a1a23e2a013d558c52a1da653f7724e907544d77de1a",
     "kit_sha256": "c34fa059ac02e0834c1732d4ab005fc8bb62ea4d15418a41037210424755838e",
     "recipe": {
       "mode": "svg",
@@ -2976,7 +2976,7 @@
   },
   "Facsímil 20/15-instrumentales.ipynb": {
     "version": 1,
-    "notebook_sha256": "122e5531e3d4f4ac2d69933d398fe3d0f523631fa9d963063679a1dfdd30aed2",
+    "notebook_sha256": "fda94308afc03463333d38cbbaf49a229d84992e2bbe7a994ae91215ee496791",
     "kit_sha256": "978bbdcd56658c7c05205ff9c1f9456c03c1186c49ceed73e61794d92e697a44",
     "recipe": {
       "mode": "svg",
@@ -2997,7 +2997,7 @@
   },
   "Facsímil 20/16-discontinuidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "c48d03e3c8af85a1d2a601c39086312d1059994cd7eb4080ea3139ba9582661a",
+    "notebook_sha256": "438ffd79216dba36fde98e5deb3f3ea4807afdf05f29221069078ca4583b087a",
     "kit_sha256": "18c76fe841eed66b27513d96cccf741c046745e777d2ecabc230466b9ce54209",
     "recipe": {
       "mode": "svg",
@@ -3018,7 +3018,7 @@
   },
   "Facsímil 20/17-diferencias-diferencias.ipynb": {
     "version": 1,
-    "notebook_sha256": "2bc70cccfae79ea78ee8c07aff635021dd780fb2e093b2ba54110acbe1603021",
+    "notebook_sha256": "12878c62f003c3f12076ad1b930991ffb91d223803e85840bd8b8a0714ed2d15",
     "kit_sha256": "31e24fa938b22c088daef1af3b1eee5d01a244ebad434486e273ac8f81d5dd14",
     "recipe": {
       "mode": "svg",
@@ -3039,7 +3039,7 @@
   },
   "Facsímil 20/18-control-sintetico.ipynb": {
     "version": 1,
-    "notebook_sha256": "ea2b8c4ab1deeba7f4cd76cce311b83d84bcdef5429073602bc2b897b7c42f06",
+    "notebook_sha256": "b781905a8ead164ec47d5ead7113109acbdb24b660f160ebc60d98c23131a4c1",
     "kit_sha256": "8c539d114f277758390817162bad8d70c9868c5d7f8b3a2b3bfdd65a8f115eed",
     "recipe": {
       "mode": "svg",
@@ -3060,7 +3060,7 @@
   },
   "Facsímil 20/19-mediacion-frontdoor.ipynb": {
     "version": 1,
-    "notebook_sha256": "62c433cc311b8e4a3c3bcd362132033f1b73a8237fadaa025d828cd2e4649b59",
+    "notebook_sha256": "af504e2c0f34befc37b45b7ae629ca22f74d2152d593cb236bb3c07dd527a31e",
     "kit_sha256": "389a492f15f894e6c1e935a630516604edf74cd084b8472382e7f70528df2426",
     "recipe": {
       "mode": "svg",
@@ -3081,7 +3081,7 @@
   },
   "Facsímil 20/20-longitudinal.ipynb": {
     "version": 1,
-    "notebook_sha256": "956313aced93d61c5ccdd53c430146c0b1820c0076c2f70e0a01b58581d706b6",
+    "notebook_sha256": "4f93cb6d16fad910385a28b974d6770dddeb7b052e4181ba7e7a3459b486c03a",
     "kit_sha256": "f62cb7b347c01ed7ef0b6a8ce60b31de48ccab0a6afef64aa005f541f20bb993",
     "recipe": {
       "mode": "svg",
@@ -3102,7 +3102,7 @@
   },
   "Facsímil 20/21-sensibilidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "e7f6908fce4bb2cf038dc2f50fcdfe9e32fb35046c619923e55140378524e694",
+    "notebook_sha256": "7ad37f3de7279996062a8d7ec55d7f271073e93675b2fa53dfa2ecfad713bb41",
     "kit_sha256": "14558ea408c7b71646ec1f4f80c9a2999dc5b05d15d1dada80576acb97262714",
     "recipe": {
       "mode": "svg",
@@ -3123,7 +3123,7 @@
   },
   "Facsímil 20/22-transportabilidad.ipynb": {
     "version": 1,
-    "notebook_sha256": "85c1287958bdd4079dc9e1992a964e1070bdb7a09407fa673d600d9aac7726d4",
+    "notebook_sha256": "eb88727461bdeab4a06876962ea4f819b56a9a3017952500bd6e3214c7e37519",
     "kit_sha256": "efd4c127da46741afba09a163ced78c82fed74c6a27082690de33b63655bfba3",
     "recipe": {
       "mode": "svg",
@@ -3144,7 +3144,7 @@
   },
   "Facsímil 20/23-off-policy.ipynb": {
     "version": 1,
-    "notebook_sha256": "3edd27ee03fe30da315da1f4a9a372b264bff65031f3d878fe0aa8536d6564c2",
+    "notebook_sha256": "17113e24f0be073604b4b8f84b5f3fb5172fbd8e9b030211ba40c42ff67e7613",
     "kit_sha256": "9e7d7d86f6bbb131daeab541d6c9b7deeeccc005c35968f9342b2cc8246563c3",
     "recipe": {
       "mode": "svg",
@@ -3165,7 +3165,7 @@
   },
   "Facsímil 20/24-laboratorio-integrador.ipynb": {
     "version": 1,
-    "notebook_sha256": "56e1fe0eb9e2256b262424249215c77fb68d3da1b5284207ccd7bba7fefd6035",
+    "notebook_sha256": "e06e4ced8930f998625ff59caa2bc1cd05feb03c0d994c4363fca08e1bb20642",
     "kit_sha256": "7d80315d00c3ead777115734f0eeebc9b86c37eced7d750cd0c1a42019d90ef3",
     "recipe": {
       "mode": "svg",

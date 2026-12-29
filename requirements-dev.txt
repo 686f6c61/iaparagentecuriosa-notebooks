@@ -1,6 +1,4 @@
-# Validación de formato y ejecución de la edición 1.1, además de requirements.txt.
-# Las series autónomas tienen dependencias y comprobadores propios en CI.
-# (las comprobaciones rápidas solo requieren Python 3.12 o superior).
-nbformat
-nbclient
-ipykernel
+# Controlador de Jupyter y kernel compatibles con la revisión Run All.
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0

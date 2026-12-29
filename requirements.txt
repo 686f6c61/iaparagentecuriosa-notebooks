@@ -1,13 +1,9 @@
-# Dependencias comunes únicamente de la edición 1.1 (F01–F12 y cuaderno cero).
-# Colab puede traerlas, pero no se garantiza su disponibilidad o versión.
-# F13 y siguientes declaran las versiones exactas en el ZIP de cada kit; no se instalan aquí.
-# Cada cuaderno declara en su primera celda de código cuáles necesita: si solo vas a ejecutar alguno,
-# instala solo las suyas.
-numpy
-matplotlib
-scikit-learn
-pydantic>=2
-tiktoken
-# Solo el mini-GPT necesita PyTorch. Ocupa bastante: en Linux o Windows, la versión para CPU es mucho
-# más ligera:   pip install torch --index-url https://download.pytorch.org/whl/cpu
-torch
+# Edición 1.1 (F01–F12 y cuaderno cero); versiones verificadas en CPU; Python 3.12 de referencia y 3.13 de Colab.
+# Las series autónomas declaran sus propias versiones dentro de cada ZIP.
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.10.0
+pydantic==2.14.4
+tiktoken==0.14.0
+# Linux/Windows CPU: pip install torch==2.16.0+cpu --index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0

@@ -265,7 +265,9 @@ def webp_size(raw):
     raise ValueError("cabecera WebP no reconocida")
 
 
-def process(root, generate=False, only=None):
+def process(root, generate=False, only=None, refresh_notebooks=False):
+    if refresh_notebooks and (generate or only is not None):
+        raise ValueError("actualizar solo huellas exige comprobar inventario completo")
     data,_ = catalogo.inventario(root)
     recipes = json.loads((root/RECIPES).read_text())
     path = root/MANIFEST
@@ -326,7 +328,10 @@ def process(root, generate=False, only=None):
                 info[f"{name}_sha256"]=h
                 info[f"{name}_bytes"]=len(raw_image)
             if not generate or (only is not None and rel not in only):
-                if old.get(rel)!=info:
+                previous=old.get(rel)
+                if refresh_notebooks and previous:
+                    previous=dict(previous,notebook_sha256=info["notebook_sha256"])
+                if previous!=info:
                     raise ValueError(f"{rel}: vista desactualizada; regenerar")
             new[rel]=info
     legacy_existing = {p.relative_to(root) for folder in ("docs/img","docs/img/min")
@@ -336,19 +341,23 @@ def process(root, generate=False, only=None):
     existing = {p.relative_to(root) for p in (root/DEST).rglob("*.webp")}
     if existing != actual_paths:
         raise ValueError("imágenes autónomas huérfanas o ausentes")
-    if generate:
+    if generate or refresh_notebooks:
         path.write_text(json.dumps(new,ensure_ascii=False,indent=2)+"\n")
     return new
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check",action="store_true")
+    mode=parser.add_mutually_exclusive_group()
+    mode.add_argument("--check",action="store_true")
+    mode.add_argument("--actualizar-huellas-cuaderno",action="store_true",
+                      help="actualizar únicamente SHA de cuaderno; comprueba ZIP, fuente e imagen byte exactos")
     parser.add_argument("--solo",nargs="+",help="rutas exactas de cuadernos")
     args=parser.parse_args()
-    if args.check and args.solo:
-        parser.error("--check comprueba el inventario completo")
-    entries=process(ROOT,not args.check,set(args.solo) if args.solo else None)
+    if (args.check or args.actualizar_huellas_cuaderno) and args.solo:
+        parser.error("las comprobaciones de huellas requieren inventario completo")
+    entries=process(ROOT,not (args.check or args.actualizar_huellas_cuaderno),
+                    set(args.solo) if args.solo else None,args.actualizar_huellas_cuaderno)
     print(f"{len(entries)} vistas autónomas verificadas; {sum(e['image_bytes']+e['thumbnail_bytes'] for e in entries.values()):,} bytes.")
 
 

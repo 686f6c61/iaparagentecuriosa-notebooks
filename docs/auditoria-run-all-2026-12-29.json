@@ -1,0 +1,5224 @@
+{
+  "date": "2026-12-29",
+  "baseline_commit": "9ce33428f72db39651506b00a8c2564a921380ed",
+  "runtime": {
+    "3.12": "3.12.12 macOS arm64",
+    "3.13": "3.13.18 macOS arm64"
+  },
+  "overall": {
+    "3.12": {
+      "notebooks": 176,
+      "cells": 1882,
+      "figures": 331,
+      "warning_notebooks": 3,
+      "warning_counts": {
+        "EstimationWarning": 2,
+        "FutureWarning": 30
+      }
+    },
+    "3.13": {
+      "notebooks": 176,
+      "cells": 1882,
+      "figures": 331,
+      "warning_notebooks": 4,
+      "warning_counts": {
+        "EstimationWarning": 2,
+        "DeprecationWarning": 1,
+        "FutureWarning": 30
+      }
+    }
+  },
+  "contents": {
+    "before_words": 116542,
+    "after_words": 446438,
+    "before_md": 2107,
+    "after_md": 4418,
+    "before_code": 1677,
+    "after_code": 1882
+  },
+  "fresh_setup": [
+    {
+      "path": "Facsímil 04/01-tokens-contexto-coste.ipynb",
+      "python": "3.13",
+      "seconds": 31.78,
+      "status": "ok",
+      "sha256": "8c48f6bfbf05f546ed11178518e1b8fb90e4f983541006ccb1a4e8b97c725b1a"
+    },
+    {
+      "path": "Facsímil 13/01-contrato-experimento.ipynb",
+      "python": "3.13",
+      "seconds": 25.7,
+      "status": "ok",
+      "sha256": "b10f7b177faad5ed4a05c0dcd6bddf3ad1f4671ac0b133819eb723609f6d0f62"
+    },
+    {
+      "path": "Facsímil 13/03-micro-transformer.ipynb",
+      "python": "3.12",
+      "seconds": 86.91,
+      "status": "ok",
+      "sha256": "5e27e5680e2b7421d2c5de13ae3cb2149e9943027dcdb5806c08d865454c552b"
+    },
+    {
+      "path": "Facsímil 14/05-modelos-clasicos.ipynb",
+      "python": "3.12",
+      "seconds": 72.18,
+      "status": "ok",
+      "sha256": "d9cfcd0a75479b78a2294ee07d93192e517cf4bcdb1979666820953fe99c83a4"
+    },
+    {
+      "path": "Facsímil 16/03-centralidad-comunidades.ipynb",
+      "python": "3.12",
+      "seconds": 22.52,
+      "status": "ok",
+      "sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48"
+    },
+    {
+      "path": "Facsímil 17/08-cp-sat.ipynb",
+      "python": "3.12",
+      "seconds": 36.84,
+      "status": "ok",
+      "sha256": "cf85dc3e3777df795bd6cf0ad135b1762a2d9d834dbdb4ca36c5a06110e1889f"
+    },
+    {
+      "path": "Facsímil 18/07-logistica.ipynb",
+      "python": "3.12",
+      "seconds": 44.12,
+      "status": "ok",
+      "sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd"
+    },
+    {
+      "path": "Facsímil 19/19-hmc-nuts.ipynb",
+      "python": "3.13",
+      "seconds": 74.91,
+      "status": "ok",
+      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101"
+    },
+    {
+      "path": "Facsímil 19/19-hmc-nuts.ipynb",
+      "python": "3.12",
+      "seconds": 87.85,
+      "status": "ok",
+      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101"
+    }
+  ],
+  "notebooks": {
+    "00-antes-de-empezar.ipynb": {
+      "sha256": "6d980a74b0b180b523486a715f3ca0e591ffecc9603ab59b142d371dadb07fed",
+      "before": {
+        "words": 1532,
+        "markdown_cells": 16,
+        "code_cells": 6
+      },
+      "after": {
+        "words": 1532,
+        "markdown_cells": 16,
+        "code_cells": 6
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 0.66,
+          "cells": 6,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.77,
+          "cells": 6,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/02-red-neuronal-a-mano.ipynb": {
+      "sha256": "0860cbe4e871d529eea5d902be6546abf526389e32dc75520d33234b1b1656e6",
+      "before": {
+        "words": 2450,
+        "markdown_cells": 25,
+        "code_cells": 15
+      },
+      "after": {
+        "words": 2511,
+        "markdown_cells": 26,
+        "code_cells": 16
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 36.56,
+          "cells": 16,
+          "figures": 7,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 50.53,
+          "cells": 16,
+          "figures": 7,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/03-sobreajuste-en-directo.ipynb": {
+      "sha256": "e33e0dd62a7d7f0a8b1ff778767dffee91dd45963bea31437be0b0b5e6f8f646",
+      "before": {
+        "words": 1672,
+        "markdown_cells": 17,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1733,
+        "markdown_cells": 18,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 22.45,
+          "cells": 10,
+          "figures": 7,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 23.37,
+          "cells": 10,
+          "figures": 7,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 01/04-ml-clasico-que-decide.ipynb": {
+      "sha256": "5dd2dacc055e4c460e858c4123bee71ab903608e53546f3bbada3ed4179ca24e",
+      "before": {
+        "words": 1607,
+        "markdown_cells": 21,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 1668,
+        "markdown_cells": 22,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 21.18,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.88,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/01-busqueda-bfs-dfs-ucs-astar.ipynb": {
+      "sha256": "7370f35ea1ade8e768a7253aaf4858badd129cae1404b758426a06d460f33788",
+      "before": {
+        "words": 3239,
+        "markdown_cells": 22,
+        "code_cells": 15
+      },
+      "after": {
+        "words": 3300,
+        "markdown_cells": 23,
+        "code_cells": 16
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 19.84,
+          "cells": 16,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.55,
+          "cells": 16,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/02-sudoku-como-csp.ipynb": {
+      "sha256": "8cc6a0950352e3369ddcc510ccbdba26d9d465ae610c6e1ea764de512ea33c9b",
+      "before": {
+        "words": 2340,
+        "markdown_cells": 22,
+        "code_cells": 19
+      },
+      "after": {
+        "words": 2401,
+        "markdown_cells": 23,
+        "code_cells": 20
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 21.8,
+          "cells": 20,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.32,
+          "cells": 20,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/03-planificacion-mundo-bloques.ipynb": {
+      "sha256": "bd9e232a313e56e753454cbc19031b5169d9cd5c1b6f3fc06faf5a601e464a12",
+      "before": {
+        "words": 3038,
+        "markdown_cells": 23,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 3099,
+        "markdown_cells": 24,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 20.81,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.15,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 02/04-minimax-alfa-beta.ipynb": {
+      "sha256": "81faeb4424ab5d900f06f8cf276b362cb507dfd21c4036598f14e5efb60f3253",
+      "before": {
+        "words": 2264,
+        "markdown_cells": 20,
+        "code_cells": 14
+      },
+      "after": {
+        "words": 2325,
+        "markdown_cells": 21,
+        "code_cells": 15
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 26.5,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.57,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/01-atencion-a-mano.ipynb": {
+      "sha256": "48cb152d2373a328b948f4e55d6938a7577fdb5b873ea7afed269dade956f12d",
+      "before": {
+        "words": 2579,
+        "markdown_cells": 24,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2640,
+        "markdown_cells": 25,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 25.88,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.26,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/02-sampling-temperatura-topk-topp.ipynb": {
+      "sha256": "d7a3a6a638c8fb9d869719833ac0938b5c094b49a38a2b5e8969173f90520bff",
+      "before": {
+        "words": 2198,
+        "markdown_cells": 21,
+        "code_cells": 14
+      },
+      "after": {
+        "words": 2259,
+        "markdown_cells": 22,
+        "code_cells": 15
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 23.4,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.45,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/03-cuantizacion-que-se-pierde.ipynb": {
+      "sha256": "4834bacd5fceb3d9d7311928c5290a979caa6cc4eac7cd4013cf0c440cfb41a5",
+      "before": {
+        "words": 1990,
+        "markdown_cells": 19,
+        "code_cells": 14
+      },
+      "after": {
+        "words": 2051,
+        "markdown_cells": 20,
+        "code_cells": 15
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 23.27,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.98,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 03/04-mini-gpt-desde-cero.ipynb": {
+      "sha256": "64394592463a1c728f67e53be578a4499d8633734ceb0f26d81a7d2259caca3e",
+      "before": {
+        "words": 2475,
+        "markdown_cells": 19,
+        "code_cells": 16
+      },
+      "after": {
+        "words": 2536,
+        "markdown_cells": 20,
+        "code_cells": 17
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 253.78,
+          "cells": 17,
+          "figures": 4,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 236.3,
+          "cells": 17,
+          "figures": 4,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 04/01-tokens-contexto-coste.ipynb": {
+      "sha256": "8c48f6bfbf05f546ed11178518e1b8fb90e4f983541006ccb1a4e8b97c725b1a",
+      "before": {
+        "words": 2132,
+        "markdown_cells": 20,
+        "code_cells": 14
+      },
+      "after": {
+        "words": 2190,
+        "markdown_cells": 21,
+        "code_cells": 15
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 22.82,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.06,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 04/05-salidas-estructuradas.ipynb": {
+      "sha256": "a154b194ad367ad2f55542f5bf0661474fcce72aec3afcd024fda7382233b14b",
+      "before": {
+        "words": 2238,
+        "markdown_cells": 21,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2299,
+        "markdown_cells": 22,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.19,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.96,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/01-agente-react-minimo.ipynb": {
+      "sha256": "5663a828f9794101fd0c1f6bc86a1dfd64078e81154aea981c614b6caa818f3f",
+      "before": {
+        "words": 2238,
+        "markdown_cells": 21,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2238,
+        "markdown_cells": 21,
+        "code_cells": 12
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.21,
+          "cells": 12,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.77,
+          "cells": 12,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/03-function-calling-contratos.ipynb": {
+      "sha256": "a9a0e9a54934fdadae51291bfd57c071952c251d2b833782073aaf65e8b8a756",
+      "before": {
+        "words": 2220,
+        "markdown_cells": 23,
+        "code_cells": 11
+      },
+      "after": {
+        "words": 2281,
+        "markdown_cells": 24,
+        "code_cells": 12
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.09,
+          "cells": 12,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.26,
+          "cells": 12,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 05/11-bucle-verificador.ipynb": {
+      "sha256": "86655697ea87a87a35cedf232daea0286a88a4cfefd9969ef1c8bc02dfc63c90",
+      "before": {
+        "words": 2652,
+        "markdown_cells": 22,
+        "code_cells": 16
+      },
+      "after": {
+        "words": 2713,
+        "markdown_cells": 23,
+        "code_cells": 17
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 41.79,
+          "cells": 17,
+          "figures": 4,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 13.14,
+          "cells": 17,
+          "figures": 4,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 06/01-observabilidad-servicio.ipynb": {
+      "sha256": "5fc8b552ee68b93fbba09c3b8ce5741a866e9e74442cda8da033c4ea05cb0588",
+      "before": {
+        "words": 2124,
+        "markdown_cells": 19,
+        "code_cells": 15
+      },
+      "after": {
+        "words": 2185,
+        "markdown_cells": 20,
+        "code_cells": 16
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 35.19,
+          "cells": 16,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.1,
+          "cells": 16,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 06/02-routing-fallback-presupuesto.ipynb": {
+      "sha256": "7225135c0c409840a804101352b6513cbc67b05fb0a9d7f7ce9f39157c007533",
+      "before": {
+        "words": 1984,
+        "markdown_cells": 17,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2045,
+        "markdown_cells": 18,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 28.45,
+          "cells": 13,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.72,
+          "cells": 13,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 07/02-coste-error-umbral.ipynb": {
+      "sha256": "e08d806a66ca60cd0080461b84efe0916d8d2b68d1e6cec2d4ff2739e4139c2d",
+      "before": {
+        "words": 2160,
+        "markdown_cells": 19,
+        "code_cells": 14
+      },
+      "after": {
+        "words": 2221,
+        "markdown_cells": 20,
+        "code_cells": 15
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 35.66,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.21,
+          "cells": 15,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 07/05-calibracion-probabilidades.ipynb": {
+      "sha256": "4fe22efc5003a5c3c2ba3035dda999a12083e46e875d7266f69c6ca49079d13e",
+      "before": {
+        "words": 1957,
+        "markdown_cells": 19,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2018,
+        "markdown_cells": 20,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 32.56,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.0,
+          "cells": 14,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 08/02-leakage-como-te-enganas.ipynb": {
+      "sha256": "97e6eee5ce3a394c57c19e7e32beb2679c93f94a9e18bc8e0c1ec0ed8a5c8728",
+      "before": {
+        "words": 2065,
+        "markdown_cells": 19,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2126,
+        "markdown_cells": 20,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.91,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.06,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 08/05-slices-sesgo-el-promedio-miente.ipynb": {
+      "sha256": "48c0e05cfcdc519e11134821315f022b3d3ae107748f8e6bece7d2dc127b3835",
+      "before": {
+        "words": 1595,
+        "markdown_cells": 16,
+        "code_cells": 10
+      },
+      "after": {
+        "words": 1656,
+        "markdown_cells": 17,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.68,
+          "cells": 11,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.5,
+          "cells": 11,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 09/02-minimizar-anonimizar-pii.ipynb": {
+      "sha256": "fb081546a3eed15bfbcca2c99c1621ae13c611485a3e5df08e1b13a3531a67c7",
+      "before": {
+        "words": 2046,
+        "markdown_cells": 17,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2107,
+        "markdown_cells": 18,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.16,
+          "cells": 14,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.65,
+          "cells": 14,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 09/03-inyeccion-de-prompt.ipynb": {
+      "sha256": "9d79c24ee9cb1224476971e42b4f11ad9a3b05358b7dee66d820b85d13570de5",
+      "before": {
+        "words": 2109,
+        "markdown_cells": 18,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2109,
+        "markdown_cells": 18,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 0.85,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.59,
+          "cells": 13,
+          "figures": 0,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 10/01-mdp-gridworld-bellman.ipynb": {
+      "sha256": "3619331ff412ae4ded44eb071738be8144c7e09619a2f49f123b2859769d5e5e",
+      "before": {
+        "words": 2170,
+        "markdown_cells": 18,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2231,
+        "markdown_cells": 19,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 51.84,
+          "cells": 14,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.95,
+          "cells": 14,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 10/03-bandits-explorar-explotar.ipynb": {
+      "sha256": "4c21c84f1fb923a79226b30d423ea2dd7c8f60114cf8c94a4b250cfe129687af",
+      "before": {
+        "words": 2150,
+        "markdown_cells": 18,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2211,
+        "markdown_cells": 19,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 68.98,
+          "cells": 13,
+          "figures": 7,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.01,
+          "cells": 13,
+          "figures": 7,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 11/02-de-pixeles-a-patches.ipynb": {
+      "sha256": "7abf4d4b0338bf56816e10e30f6d36395ff4f9ccd329bbd7bc6d1593a683be36",
+      "before": {
+        "words": 1986,
+        "markdown_cells": 19,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2047,
+        "markdown_cells": 20,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 48.97,
+          "cells": 14,
+          "figures": 7,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.11,
+          "cells": 14,
+          "figures": 7,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 11/03-buscar-imagenes-por-contenido.ipynb": {
+      "sha256": "0d9384eadfacaecd6746c7880f92c084ce0e5ae73860115089b418af0853614a",
+      "before": {
+        "words": 1899,
+        "markdown_cells": 18,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 1960,
+        "markdown_cells": 19,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 57.39,
+          "cells": 13,
+          "figures": 6,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.81,
+          "cells": 13,
+          "figures": 6,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/01-logica-y-resolucion.ipynb": {
+      "sha256": "f96cdc5d81fb640d4c089e9c1c6356fba0f3f7a3beb101d7415a3e4a842ec328",
+      "before": {
+        "words": 2758,
+        "markdown_cells": 18,
+        "code_cells": 24
+      },
+      "after": {
+        "words": 2819,
+        "markdown_cells": 19,
+        "code_cells": 25
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 54.86,
+          "cells": 25,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.04,
+          "cells": 25,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/02-bayes-y-redes-bayesianas.ipynb": {
+      "sha256": "20012e8cce3c8f23ebeba199a75e2bc30bd786a699063a3005e61f03bbd21e4a",
+      "before": {
+        "words": 1925,
+        "markdown_cells": 21,
+        "code_cells": 17
+      },
+      "after": {
+        "words": 1986,
+        "markdown_cells": 22,
+        "code_cells": 18
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 31.72,
+          "cells": 18,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 7.12,
+          "cells": 18,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/03-logica-difusa.ipynb": {
+      "sha256": "8ffa475e9c1287a94fdda541a6a87d03dcbe77bdd569ce69397d477365e851d6",
+      "before": {
+        "words": 2358,
+        "markdown_cells": 21,
+        "code_cells": 13
+      },
+      "after": {
+        "words": 2419,
+        "markdown_cells": 22,
+        "code_cells": 14
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.74,
+          "cells": 14,
+          "figures": 6,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.97,
+          "cells": 14,
+          "figures": 6,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/04-encadenamiento-sistemas-expertos.ipynb": {
+      "sha256": "ed43ab682f8677f46ea382d84c262013b46fc27c474eac1f17875131df5dbe16",
+      "before": {
+        "words": 2804,
+        "markdown_cells": 22,
+        "code_cells": 12
+      },
+      "after": {
+        "words": 2865,
+        "markdown_cells": 23,
+        "code_cells": 13
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.07,
+          "cells": 13,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.95,
+          "cells": 13,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/05-razonamiento-causal.ipynb": {
+      "sha256": "09eecb446b1e6da12118877651fa6ce55dcdfb77355258dd13adb8ceb1233c08",
+      "before": {
+        "words": 2252,
+        "markdown_cells": 22,
+        "code_cells": 15
+      },
+      "after": {
+        "words": 2313,
+        "markdown_cells": 23,
+        "code_cells": 16
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.92,
+          "cells": 16,
+          "figures": 4,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.06,
+          "cells": 16,
+          "figures": 4,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 12/06-razonamiento-no-monotono.ipynb": {
+      "sha256": "a35f9703d73d62dfcf0364643639d00c05e13ca7de91ddf1a156c0e8f6e12fd2",
+      "before": {
+        "words": 2888,
+        "markdown_cells": 20,
+        "code_cells": 15
+      },
+      "after": {
+        "words": 2949,
+        "markdown_cells": 21,
+        "code_cells": 16
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 30.6,
+          "cells": 16,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.18,
+          "cells": 16,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/01-contrato-experimento.ipynb": {
+      "sha256": "b10f7b177faad5ed4a05c0dcd6bddf3ad1f4671ac0b133819eb723609f6d0f62",
+      "before": {
+        "words": 425,
+        "markdown_cells": 8,
+        "code_cells": 6
+      },
+      "after": {
+        "words": 1603,
+        "markdown_cells": 18,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.49,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.47,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/02-tokenizador-lotes.ipynb": {
+      "sha256": "e6ad97b4e8845b42c05c48c530dbd77c09d951cd32ab97a7aebe1781f0b34f37",
+      "before": {
+        "words": 396,
+        "markdown_cells": 7,
+        "code_cells": 5
+      },
+      "after": {
+        "words": 1656,
+        "markdown_cells": 18,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.65,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.62,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/03-micro-transformer.ipynb": {
+      "sha256": "a248d11523e8037d606bd375e36eb119be6b735e9fbc81abe3db657c8fc4bec8",
+      "before": {
+        "words": 461,
+        "markdown_cells": 9,
+        "code_cells": 7
+      },
+      "after": {
+        "words": 1584,
+        "markdown_cells": 16,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.98,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 31.99,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/04-checkpoints-reanudacion.ipynb": {
+      "sha256": "96f587e54c4dc8035b33ffb37af6cb62815f69de2df9a57fb01cf95f70b3b62c",
+      "before": {
+        "words": 415,
+        "markdown_cells": 8,
+        "code_cells": 6
+      },
+      "after": {
+        "words": 1521,
+        "markdown_cells": 16,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 24.5,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 53.49,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/05-sft-lora.ipynb": {
+      "sha256": "2ece052d09cdeb82f3bf51269d244de9592a8f8bcccb3bb3f60eb8de9e217fb7",
+      "before": {
+        "words": 441,
+        "markdown_cells": 9,
+        "code_cells": 7
+      },
+      "after": {
+        "words": 1689,
+        "markdown_cells": 18,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 13.66,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 40.68,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/06-memoria-precision-distribuido.ipynb": {
+      "sha256": "614124e655ac2562ef1dcaabd148418302f4b9128031f9aa4b23f646109671c1",
+      "before": {
+        "words": 454,
+        "markdown_cells": 9,
+        "code_cells": 7
+      },
+      "after": {
+        "words": 1776,
+        "markdown_cells": 20,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 15.12,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 45.5,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/07-sobreajuste-olvido-regresiones.ipynb": {
+      "sha256": "ad67d5fd4ed2f2779fa964e0b52e508861b8550700f648fc56737ef295b7d570",
+      "before": {
+        "words": 445,
+        "markdown_cells": 9,
+        "code_cells": 7
+      },
+      "after": {
+        "words": 1537,
+        "markdown_cells": 17,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.83,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 20.74,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 13/08-laboratorio-integrador.ipynb": {
+      "sha256": "9edeae1125b6678eca515256d0ddcf2fa2a2189ff818eadb16266a1b78899a30",
+      "before": {
+        "words": 458,
+        "markdown_cells": 9,
+        "code_cells": 7
+      },
+      "after": {
+        "words": 1722,
+        "markdown_cells": 20,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.73,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 23.28,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/01-anatomia-serie.ipynb": {
+      "sha256": "00534ced62765a20c7d826e9e2f9b576a5c010641ed4f5b03ac1bbf8b70720bb",
+      "before": {
+        "words": 383,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2063,
+        "markdown_cells": 18,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.0,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.54,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/02-calidad-tiempo.ipynb": {
+      "sha256": "323dfeef863ecc1153ae55456c94e3656d9abf794ed5cd297ece83062b7c9c79",
+      "before": {
+        "words": 391,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2137,
+        "markdown_cells": 18,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.22,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.74,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/03-tendencia-estacionalidad.ipynb": {
+      "sha256": "e5bcfb1f016af0630a35caea033ab3bd6b381c303a2d5f96f72df5b7390db675",
+      "before": {
+        "words": 365,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1820,
+        "markdown_cells": 21,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.38,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 25.23,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/04-ventanas-fuga.ipynb": {
+      "sha256": "d6ac7cccedc03b50cfd10ec0d3dfda653e3096e1c318d8f53d3ebbe6dc29bc95",
+      "before": {
+        "words": 381,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1936,
+        "markdown_cells": 22,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.74,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.12,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/05-modelos-clasicos.ipynb": {
+      "sha256": "d9cfcd0a75479b78a2294ee07d93192e517cf4bcdb1979666820953fe99c83a4",
+      "before": {
+        "words": 375,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1877,
+        "markdown_cells": 26,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 22.5,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {
+            "EstimationWarning": 2
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 44.91,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {
+            "EstimationWarning": 2
+          }
+        }
+      }
+    },
+    "Facsímil 14/06-machine-learning.ipynb": {
+      "sha256": "2ecd9247b2c33e746b1784b744f931d6bd08561c47940a006a148ed16b94347d",
+      "before": {
+        "words": 379,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1859,
+        "markdown_cells": 25,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 11.2,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 25.5,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/07-redes-neuronales.ipynb": {
+      "sha256": "759ffa77baab0adfe7e5461de06ec90d1b38dea660aa4f68089d7e9c12752c53",
+      "before": {
+        "words": 370,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1868,
+        "markdown_cells": 22,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 45.95,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 76.0,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/08-modelos-fundacionales.ipynb": {
+      "sha256": "d5dd91b6af23282d567afcce4aa217d47d3fe5a9e229e510b8aee700fa58bf7e",
+      "before": {
+        "words": 455,
+        "markdown_cells": 11,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1919,
+        "markdown_cells": 24,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.62,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 13.13,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/09-multivariante-jerarquica.ipynb": {
+      "sha256": "659f1052eaf768950d54d6c2c6ccdd7872017953b5dce75889e0f7375065a441",
+      "before": {
+        "words": 374,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1885,
+        "markdown_cells": 23,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.88,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.03,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/10-anomalias-regimen.ipynb": {
+      "sha256": "707bf66ed24fae6222d96061aac2b990ff52b623d1ba6be744e769875d106056",
+      "before": {
+        "words": 376,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1840,
+        "markdown_cells": 23,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.4,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.25,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/11-evaluacion-monitorizacion.ipynb": {
+      "sha256": "2229458e680b2b03c6bda84d2a48b70d61bf59d2b8206a26e2aa81e725afd8c0",
+      "before": {
+        "words": 462,
+        "markdown_cells": 11,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1913,
+        "markdown_cells": 21,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.91,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.63,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 14/12-laboratorio-integrador.ipynb": {
+      "sha256": "fe8c4598a77212d1ac66984451bfef1ae0b264ad559ac6be9028da0711111d59",
+      "before": {
+        "words": 467,
+        "markdown_cells": 11,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1912,
+        "markdown_cells": 21,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.4,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 9.71,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/01-generar-distribuciones.ipynb": {
+      "sha256": "3cb704dd2360e6f0eb1df7e2549a80b8d03567a92d3646af4973b8b743075e49",
+      "before": {
+        "words": 310,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 3146,
+        "markdown_cells": 20,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.76,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.78,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/02-datos-contrato.ipynb": {
+      "sha256": "d0958cf6621a6cd5e0e47d9b8c86239ea76f955d4811a212c45ba8ea8ae39390",
+      "before": {
+        "words": 311,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 3005,
+        "markdown_cells": 20,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.97,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 17.43,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/03-espacios-latentes.ipynb": {
+      "sha256": "91ca722b96bf628987b5699f96c2ae1b8e74cdc5beaa3d80f644d7327521d680",
+      "before": {
+        "words": 310,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2911,
+        "markdown_cells": 20,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.54,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 21.06,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/04-gan-autoregresivos.ipynb": {
+      "sha256": "e79b6685e591e6d14dac9012ab570a107edc81a23e2dff5b586c46006493d1d9",
+      "before": {
+        "words": 316,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 3284,
+        "markdown_cells": 20,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.4,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 23.81,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/05-difusion-forward.ipynb": {
+      "sha256": "056006e9eca0724518a790c66e861e75a6d90945593f48961c6c5f6118f8022d",
+      "before": {
+        "words": 299,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1978,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.98,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.08,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/06-denoiser-unet.ipynb": {
+      "sha256": "13a486ec3ecbf15ccfc4982247b0faff78abc4957d2d8cd94691c549ca871a2f",
+      "before": {
+        "words": 301,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2083,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 16.61,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 27.47,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/07-sampling.ipynb": {
+      "sha256": "5782365fcbb05e7947415b21b64e45ce98da36fe8b35d925a666f0d3a3f63ab3",
+      "before": {
+        "words": 303,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2066,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 11.75,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 19.87,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/08-condicionamiento.ipynb": {
+      "sha256": "71e8a000a6981b9bb8d465145c4f10effe0839f17cfe922eb02a019d55ff520b",
+      "before": {
+        "words": 327,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2012,
+        "markdown_cells": 24,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 20.06,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 29.09,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/09-difusion-latente.ipynb": {
+      "sha256": "90b709cbd2d2fcdaf2a6f08146ffe6a5eeb1d5eece0ed34911859842be364602",
+      "before": {
+        "words": 315,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2050,
+        "markdown_cells": 24,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 11.26,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 20.51,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/10-dit.ipynb": {
+      "sha256": "ac7c22790cc0906586685abaec2224a2aa0f6021fa13f2d179191dc20c88a184",
+      "before": {
+        "words": 322,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2067,
+        "markdown_cells": 24,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 21.7,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 25.26,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/11-flow-matching.ipynb": {
+      "sha256": "4da40ff096f8e7824b8aadd91956b14b0f9fcbc7542960bd2ece5b924e7dfb2f",
+      "before": {
+        "words": 322,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2269,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 14.49,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 17.01,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/12-pocos-pasos.ipynb": {
+      "sha256": "7906390fbf0e01c68dcca9ed426f699903b7a824917312a9ced2df1436470859",
+      "before": {
+        "words": 319,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2240,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 28.96,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 14.14,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/13-edicion.ipynb": {
+      "sha256": "a62a04c00d12e8e1889c4e42a1e4a5044c4da5f37984c19c1f3e0085ed569c86",
+      "before": {
+        "words": 312,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2237,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 13.43,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.95,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/14-video.ipynb": {
+      "sha256": "e7045a61dbb466669de54c3d01da3aa0f1f8103adbe410dcc5e0438a4aed06be",
+      "before": {
+        "words": 328,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1699,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.97,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.55,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/15-audio.ipynb": {
+      "sha256": "349dedd5a176b74f1e2f756d10293f0b50fe47df830a0ad73fbcf5022b2c2b49",
+      "before": {
+        "words": 327,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1711,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.54,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.61,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/16-generacion-3d.ipynb": {
+      "sha256": "c4280b55f94f14d41642c62168e0cb7203267794af6bc92451c85e4b4ae8b4d0",
+      "before": {
+        "words": 315,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1702,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.54,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.4,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/17-evaluacion-produccion.ipynb": {
+      "sha256": "900211816cdda7fcf67a3da234fc9d7d99903e4bb68d23b377090a00fb0d7102",
+      "before": {
+        "words": 334,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2058,
+        "markdown_cells": 23,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.84,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.39,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/18-procedencia.ipynb": {
+      "sha256": "d6bf96b66edf298b48a6257e89e6ea02fa3bc5aae5b4ce59beac8e73abcd3f2c",
+      "before": {
+        "words": 343,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2039,
+        "markdown_cells": 22,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.23,
+          "cells": 9,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 1.44,
+          "cells": 9,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 15/19-laboratorio-integrador.ipynb": {
+      "sha256": "7c4d3001f0efcdd715964237b3b73adbef0b6ce128263cf0c54d9a4dd8c27a0d",
+      "before": {
+        "words": 356,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2168,
+        "markdown_cells": 22,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 15.55,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.55,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/01-del-dato-al-grafo.ipynb": {
+      "sha256": "3847170652310963f947f1eec914bf8d9325fa783b00c0acab2eadf3a70316ad",
+      "before": {
+        "words": 300,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1873,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.43,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.53,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/02-matrices-grafos.ipynb": {
+      "sha256": "b2aed7fd90769c66da62203414ed90d71db1a9725ceb6e6dbffc3cdb5571bc6b",
+      "before": {
+        "words": 289,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1791,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.65,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.07,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/03-centralidad-comunidades.ipynb": {
+      "sha256": "91373e6b50f11c5bf67d2bd65ae161f86ba704e87c34a978c3c238b5856cea48",
+      "before": {
+        "words": 287,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1792,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.15,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.98,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/04-embeddings-nodos.ipynb": {
+      "sha256": "b9a18dae7f319946da761dac28bf2dc7d436eabbf700b52e6631390cadd4aa15",
+      "before": {
+        "words": 297,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1816,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.25,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.37,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/05-message-passing.ipynb": {
+      "sha256": "31a9a58a785305b57552f6c865091d6399603cef2225307141f5d85d5419a185",
+      "before": {
+        "words": 275,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2593,
+        "markdown_cells": 23,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 12.71,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.46,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/06-gcn.ipynb": {
+      "sha256": "88cf0e1521bb69bf0e17a02337ad950be8a27e7aee3d1d93aca33c631ffd1cb7",
+      "before": {
+        "words": 285,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2597,
+        "markdown_cells": 23,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 13.17,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.99,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/07-graphsage.ipynb": {
+      "sha256": "30928a30e82c97d2f832774229e05d0393253969a1b2ea4f067fb139d5bac1f3",
+      "before": {
+        "words": 279,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2579,
+        "markdown_cells": 23,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 18.36,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.37,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/08-gat.ipynb": {
+      "sha256": "b774bc15caa6f32fe85b0c0aa54b16d742e337ce760d213149f91f7e4fd9d0c7",
+      "before": {
+        "words": 291,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2608,
+        "markdown_cells": 23,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 13.29,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.32,
+          "cells": 9,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/09-tareas-grafos.ipynb": {
+      "sha256": "edf776cb18173bc590dbf3b7f9f43cbbcb435dad72fb701cfc3d1f43251a298b",
+      "before": {
+        "words": 315,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1844,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 12.0,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.47,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/10-heterogeneos-temporales.ipynb": {
+      "sha256": "87f9a2910c67bebf3ca73250478fa87df174a151cdf331e311bc9d214427a16d",
+      "before": {
+        "words": 305,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1889,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 14.87,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.41,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/11-recomendadores.ipynb": {
+      "sha256": "9df03567280bc8fbb35ce47aa134d945ed55cd0bbe44910e33b6d6980977a78a",
+      "before": {
+        "words": 301,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1816,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.4,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.1,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/12-graph-transformers.ipynb": {
+      "sha256": "256a1df60a6e0123170827e3e119ad11327f79a49c06c7c1a759ed6360cc6d76",
+      "before": {
+        "words": 319,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1911,
+        "markdown_cells": 21,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.36,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.09,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/13-grafos-conocimiento.ipynb": {
+      "sha256": "1940bcf2db2624f0cdd3452e0addc4b6b868c59af73bf414edc3666d140cf7b8",
+      "before": {
+        "words": 306,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 3121,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.67,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.15,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/14-autosupervisado.ipynb": {
+      "sha256": "aace121bd8f89fd50f0bdd9388f7c3f7781eebb219b01c409d19fe15f7dba8a1",
+      "before": {
+        "words": 302,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 3128,
+        "markdown_cells": 26,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 19.07,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 25.0,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/15-clasificacion-grafos.ipynb": {
+      "sha256": "aed71b753079a105694cdc9d241784326416b70be3fb444e7d993a81ff2b393e",
+      "before": {
+        "words": 313,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2953,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.83,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.16,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/16-geometria-equivarianza.ipynb": {
+      "sha256": "a9b45c848765cd65908c6c1f5aad74c3289e317f011fe4633d7dea893c53b497",
+      "before": {
+        "words": 343,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1794,
+        "markdown_cells": 17,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.54,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.48,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/17-expresividad-limites.ipynb": {
+      "sha256": "5ee09d6937741c0c4029eef53ac8630432c553d195e0baee6fc390eaf2c5eef8",
+      "before": {
+        "words": 355,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2052,
+        "markdown_cells": 17,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.73,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/18-generacion-grafos.ipynb": {
+      "sha256": "ef950e73eacb0d2f1d736a513bc409f4701ad269f746c123ca3a7895c07bae79",
+      "before": {
+        "words": 347,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 1968,
+        "markdown_cells": 17,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.75,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.88,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/19-evaluacion-grafos.ipynb": {
+      "sha256": "10a5b7502586920027e12a9ebea449c24ecaf0632608aa9f85d78178e6593171",
+      "before": {
+        "words": 339,
+        "markdown_cells": 10,
+        "code_cells": 8
+      },
+      "after": {
+        "words": 2024,
+        "markdown_cells": 25,
+        "code_cells": 9
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.42,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.08,
+          "cells": 9,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 16/20-laboratorio-integrador.ipynb": {
+      "sha256": "f32513952eddf48d3bdc40a291ce45363a63fb008aff150d09a2195907b9d54d",
+      "before": {
+        "words": 358,
+        "markdown_cells": 11,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2618,
+        "markdown_cells": 25,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 23.84,
+          "cells": 11,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.02,
+          "cells": 11,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/01-prediccion-decision.ipynb": {
+      "sha256": "aa409dd9c45aa45712b2ee5dde9a3cf55484d54d1125c89f3129cc8f48cc2892",
+      "before": {
+        "words": 170,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1224,
+        "markdown_cells": 23,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.78,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.92,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/02-convexidad.ipynb": {
+      "sha256": "26aff54bce16ead34f42f40d7739d68eb6b834129beef2d26a032b46fa03a3a9",
+      "before": {
+        "words": 199,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 5409,
+        "markdown_cells": 33,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.22,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.47,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/03-gradientes.ipynb": {
+      "sha256": "345c4034fd0dc3e0c8daa217a2d1430b0476a8803d099cac6ad0316eac10f781",
+      "before": {
+        "words": 188,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 5272,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.81,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.48,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/04-kkt.ipynb": {
+      "sha256": "409e729952412d53d42b2c0114c5508af6c15c9a64bbbe186fa9a4493f1cbf7f",
+      "before": {
+        "words": 188,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4582,
+        "markdown_cells": 33,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.05,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 16.22,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/05-programacion-lineal.ipynb": {
+      "sha256": "f250e1e2fc34d0f17b1549fd8b0b9904042e73f4f100db4147d9c9e800902817",
+      "before": {
+        "words": 187,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4407,
+        "markdown_cells": 32,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.33,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 13.35,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/06-dualidad.ipynb": {
+      "sha256": "2d204d38f5a0f1efa3adc9b95b881ac828e1e6a7f55c50c042521ac18f31cd4a",
+      "before": {
+        "words": 187,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4300,
+        "markdown_cells": 32,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.29,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.91,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/07-entera-mixta.ipynb": {
+      "sha256": "303af6aba2e85be7648c928ffc2e2b6d7c7968025e8970f582088826031c9a74",
+      "before": {
+        "words": 189,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4709,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.91,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 13.11,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/08-cp-sat.ipynb": {
+      "sha256": "cf85dc3e3777df795bd6cf0ad135b1762a2d9d834dbdb4ca36c5a06110e1889f",
+      "before": {
+        "words": 186,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4471,
+        "markdown_cells": 35,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.44,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 35.72,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {
+            "DeprecationWarning": 1
+          }
+        }
+      }
+    },
+    "Facsímil 17/09-flujos.ipynb": {
+      "sha256": "043aed047d664618ee9b16eef0ff748b62d2a03e3cd3a1c8c2a85d4bd587e316",
+      "before": {
+        "words": 189,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4731,
+        "markdown_cells": 35,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.1,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.05,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/10-mochila.ipynb": {
+      "sha256": "95a15cf41672c1490876e0cfc5ad1b771dd8797a66c4cd4c49dc640f5439fa41",
+      "before": {
+        "words": 191,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4488,
+        "markdown_cells": 35,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.69,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.44,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/11-scheduling.ipynb": {
+      "sha256": "979dcd00a2d47388c2e8e33e2e6dce8182cf9d8900b24dddc8d711975f1ed346",
+      "before": {
+        "words": 194,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4333,
+        "markdown_cells": 35,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.74,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.14,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/12-rutas.ipynb": {
+      "sha256": "af5f0d6257ac42790fd2c0d442e7cd204008cdaf85d63004ed8a64fd48bf092e",
+      "before": {
+        "words": 186,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3974,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.81,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.99,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/13-heuristicas.ipynb": {
+      "sha256": "89397939170de7a94ef3c149a8bf4877e6b7cba016a4baf7d8d37454b9a4c8c1",
+      "before": {
+        "words": 190,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4042,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.24,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.63,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/14-pareto.ipynb": {
+      "sha256": "da7dcc24d63c304e16c6c7d04a6d501e71dbb7c5441e68259b1ea9533aa664cb",
+      "before": {
+        "words": 186,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4048,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.68,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.19,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/15-estocastica.ipynb": {
+      "sha256": "08131c60b4fd7373a3ef62504dbf0fc26a32751c5b4a8478b158ef308963f49e",
+      "before": {
+        "words": 188,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4404,
+        "markdown_cells": 33,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.57,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.06,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/16-robustez.ipynb": {
+      "sha256": "f8aa40e961bd2e1f50c700d396f1c6b1004ee43a7eb09a1525dc9f90603693fd",
+      "before": {
+        "words": 194,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4821,
+        "markdown_cells": 36,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.64,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.08,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/17-aprendizaje-decisiones.ipynb": {
+      "sha256": "eb6c14542750f845d4a1e6e9333c7b617a43d21cfd4ca2199bc62a5a8e5f0d36",
+      "before": {
+        "words": 198,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4959,
+        "markdown_cells": 34,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.53,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.04,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 17/18-laboratorio-integrador.ipynb": {
+      "sha256": "1fafc5d7c5579ef939f81a16a40a26e8d3bca9d0ea41f13109fd0fc3c442ece9",
+      "before": {
+        "words": 243,
+        "markdown_cells": 12,
+        "code_cells": 10
+      },
+      "after": {
+        "words": 4748,
+        "markdown_cells": 33,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.59,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.74,
+          "cells": 11,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/01-seleccion.ipynb": {
+      "sha256": "2eb264aac530c3fb11aa3f971b120fbc94b66987f768e5a913209a9ad2997c7d",
+      "before": {
+        "words": 286,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4638,
+        "markdown_cells": 32,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.85,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/02-riesgo-concentracion.ipynb": {
+      "sha256": "03753316106ab8ba47339063b3991fd620618d7cddafb3da99606a65d4620d23",
+      "before": {
+        "words": 240,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3637,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.61,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.28,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/03-capacidad-vc.ipynb": {
+      "sha256": "e579aad39232b8823842384f28353c97fa2532ae08740f7167d59ac14c6f9c29",
+      "before": {
+        "words": 232,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 4200,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.71,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.32,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/04-sesgo-varianza.ipynb": {
+      "sha256": "aa5b284e0e8907d118be9609590bea2b15d3ddf9494f3814b0f6962a44be7690",
+      "before": {
+        "words": 228,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3212,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.03,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.22,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/05-regresion-lineal.ipynb": {
+      "sha256": "80873f6f04e92a9adc2dd06ee41dae0a7303f1f1ec639e3a093c61f3ca39779e",
+      "before": {
+        "words": 242,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3217,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.64,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.64,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/06-regularizacion.ipynb": {
+      "sha256": "5b4e0b88f857fb135999e7348d9651a4f0c458d45ee7eba99aef0a346bdbed03",
+      "before": {
+        "words": 236,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3340,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.23,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 17.0,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/07-logistica.ipynb": {
+      "sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd",
+      "before": {
+        "words": 224,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2958,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.9,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 23.39,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/08-vecinos.ipynb": {
+      "sha256": "dd09ad24efffd7d4a28ef0376ff4741827b8c4a344f1e7cf675d45d822696f5d",
+      "before": {
+        "words": 231,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3194,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.33,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 17.53,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/09-arboles.ipynb": {
+      "sha256": "c3adfb52de549d57547f234d9216d30b84de8945e07d70e7edfc37af3352d266",
+      "before": {
+        "words": 228,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2925,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.87,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 27.52,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/10-bagging.ipynb": {
+      "sha256": "c7b03e76c73503eeac20d9919dd09ea4cb3096233dd9d2f5a2b372a753866231",
+      "before": {
+        "words": 228,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2962,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.27,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 31.65,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/11-boosting.ipynb": {
+      "sha256": "7afc7d0efa225e56b2b614e4e4181f597d33d079a2a332799c342f80191df990",
+      "before": {
+        "words": 228,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3030,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.05,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 29.51,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/12-kernels-svm.ipynb": {
+      "sha256": "a3e9764d9e8af680f684969b99a12712533941d399bca7e61f069ba6f22323e7",
+      "before": {
+        "words": 229,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2836,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.72,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.35,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/13-clustering.ipynb": {
+      "sha256": "96d79233a240c1bb19aa33d4d727841bc828e94e1b4d3d776f552e54a51f8fd7",
+      "before": {
+        "words": 224,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2853,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.95,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.8,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/14-pca.ipynb": {
+      "sha256": "9b9f0653d29270abda7b469ad74a4fc0f765dd1f8453fd507dfa6554dad8d314",
+      "before": {
+        "words": 239,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2778,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.48,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {
+            "FutureWarning": 9
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.3,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {
+            "FutureWarning": 9
+          }
+        }
+      }
+    },
+    "Facsímil 18/15-seleccion-modelos.ipynb": {
+      "sha256": "c8850d7fec5b00ddfa0c2a4db51bb016d13977c60dd9fe591311653870cc0a7c",
+      "before": {
+        "words": 235,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3201,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.41,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.22,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/16-shift.ipynb": {
+      "sha256": "876c92346ecbe10c4b159d56c4dfb89a6e3bfe3c08764a3ac7c7d984f0580986",
+      "before": {
+        "words": 244,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3258,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.79,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.23,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/17-incertidumbre.ipynb": {
+      "sha256": "7cacb9148e487c32668a3201a663a3608b6a37bcb34cc03f09ef5752874fe14c",
+      "before": {
+        "words": 221,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3191,
+        "markdown_cells": 31,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.95,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.54,
+          "cells": 10,
+          "figures": 1,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 18/18-laboratorio-integrador.ipynb": {
+      "sha256": "621765ee4fbee7fc72171d4a8a42d2c983e76b03c59785da9227ec1a9bbccd36",
+      "before": {
+        "words": 293,
+        "markdown_cells": 12,
+        "code_cells": 10
+      },
+      "after": {
+        "words": 4384,
+        "markdown_cells": 36,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 10.47,
+          "cells": 11,
+          "figures": 2,
+          "warnings": {
+            "FutureWarning": 21
+          }
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.01,
+          "cells": 11,
+          "figures": 2,
+          "warnings": {
+            "FutureWarning": 21
+          }
+        }
+      }
+    },
+    "Facsímil 19/01-generativos-discriminativos.ipynb": {
+      "sha256": "8552e40a4fdbe61e5dea73461e7ab61c4d02179a99a547166547b7d3f79f1c52",
+      "before": {
+        "words": 279,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3271,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.75,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 14.54,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/02-conjuntas-condicionales.ipynb": {
+      "sha256": "7c0e689d2710dfcfbf8bebc77a3f07e04ab5cd15ec4c895fb2de9d73d835c536",
+      "before": {
+        "words": 259,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 3068,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.81,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.39,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/03-verosimilitud-fisher.ipynb": {
+      "sha256": "2d7078268b3e966ce4af49e1fc41c658aeb797bcda9dc52ad6ee53b64c7aac4c",
+      "before": {
+        "words": 229,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2692,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.69,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.66,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/04-exponenciales-suficiencia.ipynb": {
+      "sha256": "78566115e3af50fae3736ad7d09b8e4c9811bb30ab2c1318824b1999e8592ee9",
+      "before": {
+        "words": 242,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2695,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.66,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.28,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/05-prior-map.ipynb": {
+      "sha256": "1e7377ab57699f372dcbe5fb91fc4514840216feac60660300a8fbd169e4d213",
+      "before": {
+        "words": 230,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2591,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.01,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 15.3,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/06-conjugacion-predictiva.ipynb": {
+      "sha256": "380a99d020132e711162a4e6a32fbc8802b4c4372058c417ee6f866b33dd6db4",
+      "before": {
+        "words": 227,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2615,
+        "markdown_cells": 30,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.45,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.85,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/07-regresion-bayesiana.ipynb": {
+      "sha256": "3e671d67cdf166b071657757bc743dbb3550f8f9787d8249ce30cf90f4ce9861",
+      "before": {
+        "words": 222,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2519,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 9.17,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.56,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/08-jerarquicos.ipynb": {
+      "sha256": "9c85fad6ee59a5907f0d6bbc8e9bd923523354458ff9897ac61a0062c3918ab4",
+      "before": {
+        "words": 210,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2530,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.81,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.87,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/09-procesos-gaussianos.ipynb": {
+      "sha256": "2088a879b80d50f887c0cbae65b0ace3e116573d1edd099ee835b46127e833ee",
+      "before": {
+        "words": 226,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2322,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.35,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.69,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/10-latentes-gmm.ipynb": {
+      "sha256": "00d44c04b153271bc7bf16fb8bd8133b98aead84978dc0c83cfd7e950a988b2d",
+      "before": {
+        "words": 209,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2206,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.8,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.48,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/11-em.ipynb": {
+      "sha256": "33107e3c17643c6d8fc07dc2867ba77ba2040da7615888534461da2cb537043b",
+      "before": {
+        "words": 213,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2366,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 6.23,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 11.24,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/12-redes-factores.ipynb": {
+      "sha256": "4fdf55a56492af2526db9b1a0631ee9a9c4985f2b1ce8b29fa7279ffb44aaf65",
+      "before": {
+        "words": 221,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2400,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.97,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.02,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/13-eliminacion-exacta.ipynb": {
+      "sha256": "511198c98d2890cbdefe05939dd7850aa3dd6f1e182045b88cb238119b520c83",
+      "before": {
+        "words": 235,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2570,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.81,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.08,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/14-belief-propagation.ipynb": {
+      "sha256": "e5a726754bf89b6283b3331aef01cb638e7e922259011dae61ce9a7de60d416a",
+      "before": {
+        "words": 217,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2258,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.78,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.64,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/15-hmm.ipynb": {
+      "sha256": "f35790b43836c29193b1cc7a6d3169cf9f9cd86bee37b60d11b12f8d5dedfb13",
+      "before": {
+        "words": 213,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2254,
+        "markdown_cells": 29,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.95,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.71,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/16-kalman-particulas.ipynb": {
+      "sha256": "f47e4160616966e29c5d4a92922403972d03b58e3e0ea9d8195ca81ee1c15a83",
+      "before": {
+        "words": 230,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2251,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.95,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.49,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/17-monte-carlo.ipynb": {
+      "sha256": "85b76407b1e4135fcd30087e71342ea2bbcb56128c77d069d5ed8e0f2cb8f1ff",
+      "before": {
+        "words": 225,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2346,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.53,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 10.42,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/18-mcmc.ipynb": {
+      "sha256": "6537c6c4ad51c35b086049ab193d3acb4f04ff8e34cff7914fab4ff80a5eff5d",
+      "before": {
+        "words": 221,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2343,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.72,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.6,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/19-hmc-nuts.ipynb": {
+      "sha256": "01d5d31ef03fcb97192e36d6c069a6cceb18d5a5dc6dee06104e9a78bb263101",
+      "before": {
+        "words": 229,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2534,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 16.61,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 35.44,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/20-variacional.ipynb": {
+      "sha256": "83e0b97d951dfa01cb7b7477a4980b7ed6a9ba66f971f0ee581455c2b0f21918",
+      "before": {
+        "words": 227,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2515,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.68,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.1,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/21-ppl-sbc.ipynb": {
+      "sha256": "2711e852b167ecaf17bfafe8c5cef7aa51a067615607464ca2d67e2cedd9f5b3",
+      "before": {
+        "words": 222,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2508,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 17.17,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 33.2,
+          "cells": 10,
+          "figures": 3,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 19/22-laboratorio-integrador.ipynb": {
+      "sha256": "077f88be80a1c6bf705ee7c8b008ffeb97a0ac3224cb7be832275386df0bcf5f",
+      "before": {
+        "words": 320,
+        "markdown_cells": 12,
+        "code_cells": 10
+      },
+      "after": {
+        "words": 3729,
+        "markdown_cells": 33,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 12.34,
+          "cells": 11,
+          "figures": 5,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 18.37,
+          "cells": 11,
+          "figures": 5,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/01-predecir-intervenir.ipynb": {
+      "sha256": "a45996fd3f734e6155816c6dc334dabf7de595e3ea1eab4fc5d4d9cc7b0aa822",
+      "before": {
+        "words": 224,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2310,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.44,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.45,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/02-resultados-potenciales.ipynb": {
+      "sha256": "3ea166ddd27dd2ac3110b000185c9f9faea4216c3f6e6ea6808f44df9b25ffda",
+      "before": {
+        "words": 217,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2156,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.89,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.92,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/03-dag-scm-do.ipynb": {
+      "sha256": "ef820623a209fe2835a139d02201f94b618f24ab0cad922d6fcb844d8ff6380a",
+      "before": {
+        "words": 204,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2020,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.8,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.17,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/04-dseparacion-ajuste.ipynb": {
+      "sha256": "b62fb82dd0c066f4f8c7a1df31f7ad5aa5bb58684e14b8e5246f1e2651bbb4f0",
+      "before": {
+        "words": 197,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1962,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.84,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.26,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/05-identificacion.ipynb": {
+      "sha256": "3197cdac2b48cc52ba1517e473687228d86712de5897812cca0708f67d13c3d9",
+      "before": {
+        "words": 212,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2107,
+        "markdown_cells": 28,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 2.82,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.94,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/06-aleatorizacion.ipynb": {
+      "sha256": "4e1813c66b8c737a74661f5824bc267bb9292984a3f1be3c755b57dbb4ceaa10",
+      "before": {
+        "words": 203,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1924,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.82,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 6.57,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/07-potencia.ipynb": {
+      "sha256": "6654a319591bcd6f1f3ea2c08c15f7a9584e1155a46873ccc4cbe3f93881ec29",
+      "before": {
+        "words": 204,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1893,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 7.38,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 5.65,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/08-ab-testing.ipynb": {
+      "sha256": "e7f349ef0a743f82014d0197ed2ccc050857393de5ea0a2c0204b2b91ff9da77",
+      "before": {
+        "words": 219,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2118,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 8.2,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 4.54,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/09-factoriales-cluster.ipynb": {
+      "sha256": "2c3f358b90c60c3b961c576f387385779363318b0dc1781d55884101d2e0dde5",
+      "before": {
+        "words": 201,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1978,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.71,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.19,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/10-gformula.ipynb": {
+      "sha256": "d01a94020d2a782cedc35b814996d4b5aad7583e58ec3d84b1c332ccfc8b6455",
+      "before": {
+        "words": 207,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1832,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.27,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.11,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/11-propensity.ipynb": {
+      "sha256": "fb686b63631855c5e2d6ceaa2317da18db49de7eac85ae4b4f16009f917b492b",
+      "before": {
+        "words": 202,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1781,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.79,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.98,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/12-matching-weighting.ipynb": {
+      "sha256": "db343ec4c0b44cdd71416a20bb867facfa48ec619feb7d4f1e5d1df523142ad6",
+      "before": {
+        "words": 208,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1836,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.8,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.46,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/13-aipw-dml.ipynb": {
+      "sha256": "92c12b74b918b3d3ddb8025359c1e09eb8bc8e34cd0f4013528325ae9d975975",
+      "before": {
+        "words": 214,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2005,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 35.61,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 12.63,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/14-uplift-heterogeneidad.ipynb": {
+      "sha256": "1e1be15b79dc35b46fd0a1a23e2a013d558c52a1da653f7724e907544d77de1a",
+      "before": {
+        "words": 202,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1941,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 15.92,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 8.62,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/15-instrumentales.ipynb": {
+      "sha256": "fda94308afc03463333d38cbbaf49a229d84992e2bbe7a994ae91215ee496791",
+      "before": {
+        "words": 202,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1697,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.75,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.2,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/16-discontinuidad.ipynb": {
+      "sha256": "438ffd79216dba36fde98e5deb3f3ea4807afdf05f29221069078ca4583b087a",
+      "before": {
+        "words": 196,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1821,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 4.11,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.23,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/17-diferencias-diferencias.ipynb": {
+      "sha256": "12878c62f003c3f12076ad1b930991ffb91d223803e85840bd8b8a0714ed2d15",
+      "before": {
+        "words": 211,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1817,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.66,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.16,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/18-control-sintetico.ipynb": {
+      "sha256": "b781905a8ead164ec47d5ead7113109acbdb24b660f160ebc60d98c23131a4c1",
+      "before": {
+        "words": 206,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1790,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 5.0,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.89,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/19-mediacion-frontdoor.ipynb": {
+      "sha256": "af504e2c0f34befc37b45b7ae629ca22f74d2152d593cb236bb3c07dd527a31e",
+      "before": {
+        "words": 211,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1921,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.06,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.08,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/20-longitudinal.ipynb": {
+      "sha256": "4f93cb6d16fad910385a28b974d6770dddeb7b052e4181ba7e7a3459b486c03a",
+      "before": {
+        "words": 199,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1773,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.23,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.08,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/21-sensibilidad.ipynb": {
+      "sha256": "7ad37f3de7279996062a8d7ec55d7f271073e93675b2fa53dfa2ecfad713bb41",
+      "before": {
+        "words": 202,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1886,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.27,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.07,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/22-transportabilidad.ipynb": {
+      "sha256": "eb88727461bdeab4a06876962ea4f819b56a9a3017952500bd6e3214c7e37519",
+      "before": {
+        "words": 206,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 1906,
+        "markdown_cells": 26,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.27,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.04,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/23-off-policy.ipynb": {
+      "sha256": "17113e24f0be073604b4b8f84b5f3fb5172fbd8e9b030211ba40c42ff67e7613",
+      "before": {
+        "words": 204,
+        "markdown_cells": 10,
+        "code_cells": 9
+      },
+      "after": {
+        "words": 2003,
+        "markdown_cells": 27,
+        "code_cells": 10
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 3.13,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 2.04,
+          "cells": 10,
+          "figures": 2,
+          "warnings": {}
+        }
+      }
+    },
+    "Facsímil 20/24-laboratorio-integrador.ipynb": {
+      "sha256": "e06e4ced8930f998625ff59caa2bc1cd05feb03c0d994c4363fca08e1bb20642",
+      "before": {
+        "words": 301,
+        "markdown_cells": 12,
+        "code_cells": 10
+      },
+      "after": {
+        "words": 2990,
+        "markdown_cells": 30,
+        "code_cells": 11
+      },
+      "run_all": {
+        "3.12": {
+          "status": "ok",
+          "seconds": 1.92,
+          "cells": 11,
+          "figures": 4,
+          "warnings": {}
+        },
+        "3.13": {
+          "status": "ok",
+          "seconds": 3.26,
+          "cells": 11,
+          "figures": 4,
+          "warnings": {}
+        }
+      }
+    }
+  }
+}

@@ -1,92 +1,92 @@
 {
   "01-seleccion.ipynb": {
-    "notebook_sha256": "a34a287838fac1c82add64a4686e0cb694067460da4ba4f6fa73703765f7548e",
+    "notebook_sha256": "2eb264aac530c3fb11aa3f971b120fbc94b66987f768e5a913209a9ad2997c7d",
     "kit_sha256": "aaf7d1a12e39a486f25807c091d96653449a11fcf76c18bf289b3579eac404e6",
-    "cells": 19
+    "cells": 42
   },
   "02-riesgo-concentracion.ipynb": {
-    "notebook_sha256": "877c1962750c2563ace6162b8c76007769fddfb1ef50ebc63143e8aa29535972",
+    "notebook_sha256": "03753316106ab8ba47339063b3991fd620618d7cddafb3da99606a65d4620d23",
     "kit_sha256": "949ddf82b619478dee4c5b716259379c132e2b7f2cb9269a5e05ba32f932fca9",
-    "cells": 19
+    "cells": 40
   },
   "03-capacidad-vc.ipynb": {
-    "notebook_sha256": "17f38e5d958c8591bf9c634734db5d3ecfbbf23049468d2467f89859a72b5d7f",
+    "notebook_sha256": "e579aad39232b8823842384f28353c97fa2532ae08740f7167d59ac14c6f9c29",
     "kit_sha256": "fb59eb82a3b4f26f1a9ff31e87283fe4111fa3b37694b2fa334df357b7f05680",
-    "cells": 19
+    "cells": 40
   },
   "04-sesgo-varianza.ipynb": {
-    "notebook_sha256": "eb9b0b7127ccea879af100590394ca16284ab7ddace9d55d3f959a87c9bd334e",
+    "notebook_sha256": "aa5b284e0e8907d118be9609590bea2b15d3ddf9494f3814b0f6962a44be7690",
     "kit_sha256": "9aafb070adf11c487b160335ed92b166830dea59a3d338e8324a5daabf1fad3f",
-    "cells": 19
+    "cells": 40
   },
   "05-regresion-lineal.ipynb": {
-    "notebook_sha256": "eba8f81f4e6873019112f085465d6793b7f5cb70b3ffb660e73f0307a87b1470",
+    "notebook_sha256": "80873f6f04e92a9adc2dd06ee41dae0a7303f1f1ec639e3a093c61f3ca39779e",
     "kit_sha256": "373323f659322e794fc349f1c55fc0f0f55cb395bf321f151dedf79356e6cd70",
-    "cells": 19
+    "cells": 40
   },
   "06-regularizacion.ipynb": {
-    "notebook_sha256": "097fd116acaa25c91b432d2b56841073177847806d9098c899df6a151f0cb9de",
+    "notebook_sha256": "5b4e0b88f857fb135999e7348d9651a4f0c458d45ee7eba99aef0a346bdbed03",
     "kit_sha256": "a4f7fccc542a7f3f9d52a761a9466eab67f307dbb6c8571343071bdaed38db20",
-    "cells": 19
+    "cells": 40
   },
   "07-logistica.ipynb": {
-    "notebook_sha256": "26e633d5287c2806ec2d64667ea0ffe8bae75457904ffa75f6fd5a15bb0204bc",
+    "notebook_sha256": "59604d1711b82ef8a05a8502b59e9a49dfad6b1d7a64266a68004119a7d68abd",
     "kit_sha256": "357ab5e9256ed3ff68df14e1f78b912e926c9ca1707e8f7daea3c4a2382aef97",
-    "cells": 19
+    "cells": 40
   },
   "08-vecinos.ipynb": {
-    "notebook_sha256": "7326ca0ca087a6056da742720508e1f5e6d055e1a2e7ad31e47241ffb0e500d7",
+    "notebook_sha256": "dd09ad24efffd7d4a28ef0376ff4741827b8c4a344f1e7cf675d45d822696f5d",
     "kit_sha256": "d3a7a4ef90265782f5649983a38728de79badfdacd1c8bb8f8b72e669aee822c",
-    "cells": 19
+    "cells": 40
   },
   "09-arboles.ipynb": {
-    "notebook_sha256": "d56f7128791c92b7a3d4abaaabdf7465391204e8171679ea27f9e0650d176bf3",
+    "notebook_sha256": "c3adfb52de549d57547f234d9216d30b84de8945e07d70e7edfc37af3352d266",
     "kit_sha256": "74515b2767c63c4787e7f6e226d52c28e2696c91263a2a8371f4981fde01bdee",
-    "cells": 19
+    "cells": 40
   },
   "10-bagging.ipynb": {
-    "notebook_sha256": "60433af738617f262ba6c97ea93f772a4fa07a4c2def56977a5fadce84187902",
+    "notebook_sha256": "c7b03e76c73503eeac20d9919dd09ea4cb3096233dd9d2f5a2b372a753866231",
     "kit_sha256": "6ede9d9e32fcf4c192421284ae715b63985cf488167e22f1c35452c142a70f8c",
-    "cells": 19
+    "cells": 40
   },
   "11-boosting.ipynb": {
-    "notebook_sha256": "1111f7d5c651ad2caeb2fbd3701b41dabd1f9a3fba38ffb0008aacb6bf6d5f57",
+    "notebook_sha256": "7afc7d0efa225e56b2b614e4e4181f597d33d079a2a332799c342f80191df990",
     "kit_sha256": "4a6b7f03bed347dc1f3357d06a9864d26a7216a67339e87f0658e010a95e2251",
-    "cells": 19
+    "cells": 40
   },
   "12-kernels-svm.ipynb": {
-    "notebook_sha256": "50669643ebf7fcda89f60944b89ad2693939ab95a036a976137ea16439b32ec2",
+    "notebook_sha256": "a3e9764d9e8af680f684969b99a12712533941d399bca7e61f069ba6f22323e7",
     "kit_sha256": "c8875f7cee6aa2293210c479bc56758b6ace8dc77b06e6246a9ab0e92120a55f",
-    "cells": 19
+    "cells": 39
   },
   "13-clustering.ipynb": {
-    "notebook_sha256": "22ec9439bb8bc5427450e9450445b63a71cf1ec63e3b02eeb9ec9b40680af40e",
+    "notebook_sha256": "96d79233a240c1bb19aa33d4d727841bc828e94e1b4d3d776f552e54a51f8fd7",
     "kit_sha256": "13fdfd6aa38c3f861b7ed856ff165789ce2be7fae5417c27d14378f1fae4bbda",
-    "cells": 19
+    "cells": 39
   },
   "14-pca.ipynb": {
-    "notebook_sha256": "eca421ea2a5131b80dc24d46ab5deb00c0bf4acebe9c060c3834c10e6bbe55c5",
+    "notebook_sha256": "9b9f0653d29270abda7b469ad74a4fc0f765dd1f8453fd507dfa6554dad8d314",
     "kit_sha256": "dc212ba519e207719046fc65435c2f5f49f64371f59b84a7998719fb20b95074",
-    "cells": 19
+    "cells": 40
   },
   "15-seleccion-modelos.ipynb": {
-    "notebook_sha256": "7b873a0ff0d7cd4c6d47ece63058a1d76fb9750d0ebd83105d5d3325201074da",
+    "notebook_sha256": "c8850d7fec5b00ddfa0c2a4db51bb016d13977c60dd9fe591311653870cc0a7c",
     "kit_sha256": "0cfa24694d46b9f2812b2bce39cf3497383a288bf93d4289bd1e2931a2f6064f",
-    "cells": 19
+    "cells": 40
   },
   "16-shift.ipynb": {
-    "notebook_sha256": "30bdae8c22774ee3b4663defd5b9b518599792230c9084bdb30181d71886cae7",
+    "notebook_sha256": "876c92346ecbe10c4b159d56c4dfb89a6e3bfe3c08764a3ac7c7d984f0580986",
     "kit_sha256": "0c264889abed4fc171718f00c6f5cbaf70b286a7437b2a180942e853ed6ab7ce",
-    "cells": 19
+    "cells": 40
   },
   "17-incertidumbre.ipynb": {
-    "notebook_sha256": "2c34c1b75d083d910889ea910897b05cdb9369efd368ad55ca6460d0e5b11d04",
+    "notebook_sha256": "7cacb9148e487c32668a3201a663a3608b6a37bcb34cc03f09ef5752874fe14c",
     "kit_sha256": "c47a48e4029d546e6baf32b3801e220ee540581e0d3b7322ce891c26ebbfea61",
-    "cells": 19
+    "cells": 41
   },
   "18-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "97c565b124d110b8a415e9a1d58ec04e974773566c40ae18bcfa6c5ec55392a5",
+    "notebook_sha256": "621765ee4fbee7fc72171d4a8a42d2c983e76b03c59785da9227ec1a9bbccd36",
     "kit_sha256": "78bbe72a29beafff638c01528b3975737ad2fec21c7316208c67433b7f1a013c",
-    "cells": 22
+    "cells": 47
   }
 }
