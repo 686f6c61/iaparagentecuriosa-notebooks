@@ -1,122 +1,122 @@
 {
   "01-predecir-intervenir.ipynb": {
-    "notebook_sha256": "c387f26d8138bea84dded8cb66f69695e6ce86a755ded348a1ea4d41ecfa50af",
+    "notebook_sha256": "cccfedd414fb938f30710ee7d2818973826b61db7f9d47fe310299d67ef3e152",
     "kit_sha256": "fb476493ccb7a61bddb1167cfa91d67d881b3d362d40007878d288e24f34bc02",
-    "cells": 42
+    "cells": 48
   },
   "02-resultados-potenciales.ipynb": {
-    "notebook_sha256": "ee0caf58d839c77f15a6af6cd1ccbe5336ac8d797c46856dce725af95e1b29ba",
+    "notebook_sha256": "90857118938a07344fded7e6431e75b89445e2f95578b94d49d3251586369a25",
     "kit_sha256": "b3cd88453a0dde94429b391a832e52393e21619f66ac14e44eb8eb2c8242610a",
-    "cells": 43
+    "cells": 49
   },
   "03-dag-scm-do.ipynb": {
-    "notebook_sha256": "229bbbdd70e147ffcadc7648d43426c1a8b8869aa32cacb9a317c58d30709a18",
+    "notebook_sha256": "c91c5d67d23ac8937e0c0a966af6e941c10aa23bdbc48efe2a1d53d4558c399d",
     "kit_sha256": "90ba7a4e800dd0071f7ac0d178d1cedc488f4ecea9106c3ad686542f4092b362",
-    "cells": 43
+    "cells": 49
   },
   "04-dseparacion-ajuste.ipynb": {
-    "notebook_sha256": "8821850532bf211b56b3b2c370ead59c70a8ad97f9a2d83cb8c0c9955bc905d6",
+    "notebook_sha256": "224520b0b6cc7bac4d8d77317089a361d5d31a2ef773edf16d1b4b08e7f6a13b",
     "kit_sha256": "0539932cb91c3b902b72a474cab6fdd2f0e5a5df8f09bf4065261c7f1210a427",
-    "cells": 43
+    "cells": 49
   },
   "05-identificacion.ipynb": {
-    "notebook_sha256": "450d113a89d0b29671b585aa189a01ade5cc31ee756ebab454d51dc36c2f2c6e",
+    "notebook_sha256": "679b2f004c0fc2e6720b8ef87523d16bcccc6a9f158cec79a2e323ac0839820e",
     "kit_sha256": "54582a88602f1237c8d50f5d61a72de40b0efad86c1e8c66ba2b76f755b85697",
-    "cells": 44
+    "cells": 50
   },
   "06-aleatorizacion.ipynb": {
-    "notebook_sha256": "673eaf6bef126a324eb3fb182126d2b3c8aaefce8bdd27647f103a7ed5ad8baa",
+    "notebook_sha256": "5cdd713a2fcbf161aa08f67dc89e7806f0b24dd3f91a0663a0c3d9a08119201a",
     "kit_sha256": "45c721976c6ab57673562ebceecd149d3b3e32deada3ec8ffd4ce36af230aed8",
-    "cells": 43
+    "cells": 49
   },
   "07-potencia.ipynb": {
-    "notebook_sha256": "b61eaf87e10d96278a836014a28f92c7f52a356189e1b08d274a0560eeeafbad",
+    "notebook_sha256": "36c9c1eaf3bbca9a09d72f1340bd539af300f92da8da9ce0858a8ebb0544a9af",
     "kit_sha256": "6c46e337143e4c39efc992a28ccd6ed2e429d733d71e5c4ee691e3ebb0f10618",
-    "cells": 42
+    "cells": 48
   },
   "08-ab-testing.ipynb": {
-    "notebook_sha256": "4de43873a15917c2528a9cb5468a13dc192c2e0c7a9d42b891b76d0ae3239f5f",
+    "notebook_sha256": "b373ee268c77e5253fbd418d1816f75ce626843416ca39cbd1e9877336259de5",
     "kit_sha256": "58607aaff5c20d0c8757024317d13ad6e2270dc1f779e52373097c703cab5b40",
-    "cells": 43
+    "cells": 49
   },
   "09-factoriales-cluster.ipynb": {
-    "notebook_sha256": "18438e2f64fff51df5d15081f279ad59c22d752b8f36d5001188303e9f3edc16",
+    "notebook_sha256": "bdf67bae688884c9c2b7b5128ae241e5e7c1f2547fa843e994fd7028f3820d5f",
     "kit_sha256": "273ac0cac27a49ae0e4647c183a41aa2957e94848113edc44e49535836c68fe3",
-    "cells": 42
+    "cells": 48
   },
   "10-gformula.ipynb": {
-    "notebook_sha256": "fc15d829a314af961dae596c8e162ae559f6c276d38d1482b1a17cde111b8924",
+    "notebook_sha256": "230c714a93dd68806f6ad1d54e920556c3c3ecc77abd7acb5cc3047a437e9f54",
     "kit_sha256": "af5e7e9b0a63947829c2aba4e1719f74813f82784438d2ab54b567cc4cf16513",
-    "cells": 42
+    "cells": 48
   },
   "11-propensity.ipynb": {
-    "notebook_sha256": "0a727edcaa4ae10be89a2fb43a1ff5c4ad36596c742c9a90328b329bfbb5fe42",
+    "notebook_sha256": "232b2642e3f20a4e4755f0b11d47ceef692bdf672f7fafbbe7063ae869a94917",
     "kit_sha256": "461cdc5516f208090ef643ddff1974ac59569e8a85d72527219efff0e6c8c8a6",
-    "cells": 42
+    "cells": 48
   },
   "12-matching-weighting.ipynb": {
-    "notebook_sha256": "34eaece5a104999eabd560b20a6389b339c32b3eb0300503ddafd3033bea75d1",
+    "notebook_sha256": "7748f2169575d525a792120ffd764298cd2f7418ef8ae612acf1273429407d27",
     "kit_sha256": "2f59eed66250347a1ea304f59601d41d62281b4170e50697dc4548de6177e2a3",
-    "cells": 42
+    "cells": 48
   },
   "13-aipw-dml.ipynb": {
-    "notebook_sha256": "b7442905c20955e21c146463d415ba347a9be8eb79fd4181c7daaae48b9d2b18",
+    "notebook_sha256": "41e280c92bdb389e55375bda7168418321fb274a67cd64c464fcf14c3518be9c",
     "kit_sha256": "a2d4af11e22eff0fd0a61dec57e8d2a503162efb3728f50f76c4503af32b38a2",
-    "cells": 42
+    "cells": 48
   },
   "14-uplift-heterogeneidad.ipynb": {
-    "notebook_sha256": "bbd00ca1abb161823827e875a4f304e48ae3ab1515878cce6f8d8a889d48fb11",
+    "notebook_sha256": "af6ea763bc4b72edf21680d2f0db335fd9d73f1451a3b670c372de814f623ff2",
     "kit_sha256": "9789fe94631f2739a33cdd649794d028020d357eeb260c31bcaa8fc2f47ddc30",
-    "cells": 42
+    "cells": 48
   },
   "15-instrumentales.ipynb": {
-    "notebook_sha256": "5c9cf09d0c2a01ba90df260eafd37d570129caa95b5b21b5de1b02a10986d8c9",
+    "notebook_sha256": "1d18fd7ebc0a5c1467eb0a2bf02b3cfe323203ef5ad63519a3d34db2de6612af",
     "kit_sha256": "6a6bf4bb7e6cc80b6c3f967451b92ad54ad9b63e7908cc73d6d4007f2cafae42",
-    "cells": 42
+    "cells": 48
   },
   "16-discontinuidad.ipynb": {
-    "notebook_sha256": "4a92318f02914b7d7a512382f2f898fb6f69a2f6ffbe0e26b0c9c6f83a1bc063",
+    "notebook_sha256": "0e0c3db9276b6de179d59965a39cfb05f1a8240b57f289f4fab5e6ccb0746572",
     "kit_sha256": "0718a3bf8981cf5ad9389320b0a896c16ead695246934da1554b1afd799fb457",
-    "cells": 42
+    "cells": 48
   },
   "17-diferencias-diferencias.ipynb": {
-    "notebook_sha256": "77ae9101fad66b0a6d6f6e967a1b5310145db0dc15f59ec9a9787eb55854566e",
+    "notebook_sha256": "0befd167deae9934797ed334ef829a481d9aed746416228015e1482c71a1e7b5",
     "kit_sha256": "95186f975f08fa6aa03993f6a6dd14ecc4c14b7ca8a4e07132fad422c8a27c94",
-    "cells": 42
+    "cells": 48
   },
   "18-control-sintetico.ipynb": {
-    "notebook_sha256": "1af45fd9a53d4625fd93ca65a5ff87abae6312fc8f55fb80ef7f123807e759da",
+    "notebook_sha256": "3df249103d641c1f676539a46061931c2a7cabed5ff171f370edba1b2225c9ce",
     "kit_sha256": "3d31c986e51fb5639c4316629f0f911b4c41cf0393f18c7981dad005ade382a0",
-    "cells": 42
+    "cells": 48
   },
   "19-mediacion-frontdoor.ipynb": {
-    "notebook_sha256": "b43433bc627db2e4a713370d77cd195d6265d7a8103e417401bad51c3162941c",
+    "notebook_sha256": "b2f928d9ab25b5981ae24080ca68bdb5a8ef91d8ff99f62c3c50c6f1ca082b20",
     "kit_sha256": "351e5c603f4c659805156922a64f84bb8711449d716d2597632f90256d94334d",
-    "cells": 42
+    "cells": 48
   },
   "20-longitudinal.ipynb": {
-    "notebook_sha256": "0d878eac72af1d7b6f3552b511d6349b3e78e91c2dcb30d9669c1db7c7f23289",
+    "notebook_sha256": "202a2891d006b675926d688255443c1d63743e3e8d5c8450575b0c0609ae16aa",
     "kit_sha256": "2665b3d8309d485275f64d90c4de88e4269aebe08455ffe4877fd557005cc3b2",
-    "cells": 43
+    "cells": 49
   },
   "21-sensibilidad.ipynb": {
-    "notebook_sha256": "5e0b5e38f783f4c0bc6eb270d45dc1f46312b394e54b0c7112558e5a7d234413",
+    "notebook_sha256": "fe540427b2375ed2914d66723497b0a8f70d7880e3d9d054dce5bb48ce5b0fb4",
     "kit_sha256": "2c4d916204a20ad383efe93e3392fcff145caca15051b3834b605db91a57a8ff",
-    "cells": 42
+    "cells": 48
   },
   "22-transportabilidad.ipynb": {
-    "notebook_sha256": "5d3b1465f6bf5e3759c5abda31c93907b72fe010cc96eaecde37184e53c7052d",
+    "notebook_sha256": "8de7363992410d2478c8a9da203ece615f0df1771fdd7e10d65d2f684be8f4bd",
     "kit_sha256": "e82a7d29b133c4ab0eeab750770208b33ed942fb93fdd8dda640e4f0976d97cf",
-    "cells": 42
+    "cells": 48
   },
   "23-off-policy.ipynb": {
-    "notebook_sha256": "492c0f555a075d88387141b1acbca1fabed3f7011667d1b896620dd4b413882d",
+    "notebook_sha256": "427a64a14b46af2237b494f1d1fc98c710f1cc58355d97867e3cdf534bffe60c",
     "kit_sha256": "8c9a6af60cc4a208099a31c5bc46ab6a68977d77416f6c7ed564e3250cce4334",
-    "cells": 43
+    "cells": 49
   },
   "24-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "c9feb14c0d79fd462f9b2c3fea4ca5f365ae3d15a299f29044cfb5af491d8509",
+    "notebook_sha256": "14d86f70c8eade6e58fe4b24db01f564abe633a85ee9c430caa58441dce74153",
     "kit_sha256": "11edd253ecabb21021ef6a31bdae4ab5c867ff898dbd861f9f69e6f0158413b4",
-    "cells": 49
+    "cells": 61
   }
 }

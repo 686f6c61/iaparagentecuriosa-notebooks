@@ -20,9 +20,9 @@
     "cells": 35
   },
   "05-difusion-forward.ipynb": {
-    "notebook_sha256": "962985c2bfbcf2bf8cff42db66f217f640a607c45860dc089355408d68872f00",
+    "notebook_sha256": "4a7d5b27ae77c4efb5c3d81b3c5d35f4ebdd1abaf25156d6a07b9276b7c0d8da",
     "kit_sha256": "fbd2c9b4ba07ab820eacb2e2f8f26d54290c4d2313f672e8a537b79a37932e9f",
-    "cells": 33
+    "cells": 36
   },
   "06-denoiser-unet.ipynb": {
     "notebook_sha256": "a4722825f98b4f5fb75a345d37fdff5812c6e71d450c7cd1094aba847cdcc0aa",
@@ -35,9 +35,9 @@
     "cells": 36
   },
   "08-condicionamiento.ipynb": {
-    "notebook_sha256": "2de642236b539bdcc2f300cc25e45a50c3b004e9d3d523f766f830b60b41bc52",
+    "notebook_sha256": "e37a24489bacca8b2a388d20f31500611eebe07f7bcccc7a960716142d03501d",
     "kit_sha256": "3506e7204aa15b6860d0ed3a643e2311edf669b462e8675be54b4e5e6b2da760",
-    "cells": 42
+    "cells": 45
   },
   "09-difusion-latente.ipynb": {
     "notebook_sha256": "01cfc553c73522ee0471da19e17a1c7225bd96ba73aea321fd35e446cb860fc2",
@@ -65,9 +65,9 @@
     "cells": 34
   },
   "14-video.ipynb": {
-    "notebook_sha256": "214bfcf002244ce7c0bacb7d965765ce9d8ea828f40e7184052607dd81fd42b1",
+    "notebook_sha256": "ee341eb19988bfd9b5fecf76dca3c1648088c91234460f23c4bf08219b0ce76d",
     "kit_sha256": "d1191a6e98400f9d5aa44d348b89ba651702047e96e8ebf3ea60ecdde78d1617",
-    "cells": 34
+    "cells": 37
   },
   "15-audio.ipynb": {
     "notebook_sha256": "ed4ab0abbeb851ded598cd628b884499b85b1e82a566574752f43093ffe8ac08",
@@ -80,12 +80,12 @@
     "cells": 37
   },
   "17-evaluacion-produccion.ipynb": {
-    "notebook_sha256": "a66cd31f2fe456832ebe888826aec1ae1917e7ab0d76da3d8fc0b6dd04f10543",
+    "notebook_sha256": "367bcc8f1e2aa50700499e2614b39b1e80047d1579002558b4fe7bb2b3848229",
     "kit_sha256": "a9ff076d0fcaf2ca0aa358a1eeccd9b66f37fa98db44ea734c34bd77a14d9424",
-    "cells": 45
+    "cells": 48
   },
   "18-procedencia.ipynb": {
-    "notebook_sha256": "d0429e1932ad29ca43a864cc96c0d49f440c1a7718a314c7118f7c7d9eee3c48",
+    "notebook_sha256": "8975671806154ee07ef306764331f20169700abe683341be9b8ed4615d7caed5",
     "kit_sha256": "a3ea0d2e5bbfba1bb480bb31c74834f7da6863712d70b99619c6e286b27ff20b",
     "cells": 40
   },

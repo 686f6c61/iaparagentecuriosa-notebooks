@@ -10,7 +10,7 @@
     "cells": 42
   },
   "03-micro-transformer.ipynb": {
-    "notebook_sha256": "93291df38a704d040925055f6d9286693f88084b375fe234d5b28e515022bbfc",
+    "notebook_sha256": "996914b661bcd1c4ff007dd3b990ceb9ad7e887089fb94860cfb5b0653eeba0e",
     "kit_sha256": "2cecab89fefae10d1faa38a98adf3436e5de0681065c6f2a9cfcd06b4389fedf",
     "cells": 40
   },
@@ -25,7 +25,7 @@
     "cells": 42
   },
   "06-memoria-precision-distribuido.ipynb": {
-    "notebook_sha256": "2e9bd148394ea6b2be12bcf6d1dad581851eada85e31a6999ed4c9a4f39fe331",
+    "notebook_sha256": "ca53cdc83db6d8d3b6fbd79f43a4cefa5979f90e6148b2d18aa69f63b1ad3888",
     "kit_sha256": "45c4b23b78e0b243ed40312705a763fab6e74e060d2d1234df9744474b039567",
     "cells": 47
   },
@@ -35,8 +35,8 @@
     "cells": 41
   },
   "08-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "0ef325aeb7ac941121aea620384af09ef902cb49d72dc996be3c43e1ac43c572",
+    "notebook_sha256": "55462cd99dd75cc6fc05177d17384ba155f49d8939123fc6c40a77ed9329906f",
     "kit_sha256": "59ce68e6840fa50ef7772dd4a9f3748bd001eff532e954a1ba29122e95c2ab2f",
-    "cells": 42
+    "cells": 45
   }
 }
