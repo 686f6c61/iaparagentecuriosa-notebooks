@@ -106,7 +106,7 @@ Los resultados dependen del contrato y de la precisión/entorno numérico. Los d
 
 ### C08 · Lo que deberías saber: entrenamiento, adaptación y laboratorio integrador
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-13/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2013/08-laboratorio-integrador.ipynb) · 45 celdas
 
 **Pregunta.** Cerramos la cadena. El gate de C07 ya está congelado, y la única evaluación final se refiere a la base, no a una búsqueda del candidato que luce mejor.
 
@@ -164,7 +164,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · Ventanas, variables exógenas y fuga de información
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) · 48 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/04-ventanas-fuga.ipynb) · 51 celdas
 
 **Pregunta.** ¿Cómo saber si una ventana de 24 horas está utilizando una observación que todavía no existe?
 
@@ -276,7 +276,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C12 · Laboratorio integrador: predicción eléctrica real a 24 horas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) · 31 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-14/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2014/12-laboratorio-integrador.ipynb) · 34 celdas
 
 **Pregunta.** ¿Podemos entregar una decisión reproducible sobre predicción eléctrica real sin ajustar después del test?
 
@@ -342,7 +342,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C05 · Difusión hacia delante comprobada mediante momentos gaussianos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2015/05-difusion-forward.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/05-difusion-forward.ipynb) · 33 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2015/05-difusion-forward.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/05-difusion-forward.ipynb) · 36 celdas
 
 **Pregunta.** ¿La implementación directa y la cadena conservan los mismos momentos condicionados?
 
@@ -378,7 +378,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C08 · Generación condicionada: embeddings, atención y classifier-free guidance
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2015/08-condicionamiento.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/08-condicionamiento.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2015/08-condicionamiento.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/08-condicionamiento.ipynb) · 45 celdas
 
 **Pregunta.** ¿Qué cambia cuando el mismo denoiser aprende con una condición y también sin ella?
 
@@ -450,7 +450,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · Vídeo generativo: movimiento y coherencia temporal
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2015/14-video.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/14-video.ipynb) · 34 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2015/14-video.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/14-video.ipynb) · 37 celdas
 
 **Pregunta.** ¿Puede un criterio espacial distinguir dos colecciones con exactamente los mismos fotogramas en cada instante, pero con distinta asociación temporal?
 
@@ -486,7 +486,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C17 · Evaluación y producción de sistemas generativos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-15/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2015/17-evaluacion-produccion.ipynb) · 48 celdas
 
 **Pregunta.** ¿Puede un generador seguir todas las condiciones solicitadas y aun así fracasar en diversidad, integridad o novedad respecto a entrenamiento?
 
@@ -526,7 +526,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C01 · Del dato aislado al grafo: contrato, nodos y relaciones
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) · 40 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/01-del-dato-al-grafo.ipynb) · 43 celdas
 
 **Pregunta.** ¿Qué se pierde al proyectar relaciones tipadas y temporales a un grafo simple?
 
@@ -562,7 +562,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · Embeddings de nodos: DeepWalk y node2vec
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) · 40 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/04-embeddings-nodos.ipynb) · 43 celdas
 
 **Pregunta.** ¿Cambian los vecindarios al variar el sesgo y la semilla de las caminatas?
 
@@ -622,7 +622,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C09 · Clasificar nodos y predecir enlaces sin contaminar las particiones
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) · 33 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/09-tareas-grafos.ipynb) · 36 celdas
 
 **Pregunta.** ¿Cuándo dividir un grafo para medir de forma honesta clasificación y predicción de aristas?
 
@@ -646,7 +646,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C11 · Recomendadores basados en grafos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2016/11-recomendadores.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/11-recomendadores.ipynb) · 36 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2016/11-recomendadores.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/11-recomendadores.ipynb) · 39 celdas
 
 **Pregunta.** ¿Qué mejora la coocurrencia frente a popularidad y qué casos quedan sin personalizar?
 
@@ -670,7 +670,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C13 · Grafos de conocimiento: triples, TransE y ComplEx
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) · 40 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/13-grafos-conocimiento.ipynb) · 46 celdas
 
 **Pregunta.** ¿Cómo afecta la familia de puntuación a relaciones orientadas y al ranking de hechos faltantes?
 
@@ -682,7 +682,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · Aprendizaje autosupervisado: autoencoders y contraste sobre grafos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2016/14-autosupervisado.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/14-autosupervisado.ipynb) · 38 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2016/14-autosupervisado.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/14-autosupervisado.ipynb) · 44 celdas
 
 **Pregunta.** ¿Aprender reconstrucción de aristas o correspondencias de vistas produce información útil para una sonda de nodos?
 
@@ -694,7 +694,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C15 · Clasificar grafos completos: pooling, readout y aplicaciones moleculares
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) · 37 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/15-clasificacion-grafos.ipynb) · 43 celdas
 
 **Pregunta.** ¿Qué información conserva un readout de grafos y qué pierde ante cambios de cardinalidad o estructura?
 
@@ -706,7 +706,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C16 · Aprendizaje geométrico: simetrías, invariancia y equivarianza
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) · 29 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-16/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2016/16-geometria-equivarianza.ipynb) · 32 celdas
 
 **Pregunta.** ¿Es suficiente ajustar bien desplazamientos en una orientación para asegurar que la predicción se transforma como un vector?
 
@@ -782,7 +782,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C02 · Geometría de la región factible y convexidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2017/02-convexidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/02-convexidad.ipynb) · 46 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2017/02-convexidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/02-convexidad.ipynb) · 49 celdas
 
 **Pregunta.** Geometría de la región factible y convexidad ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -794,7 +794,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C03 · Optimización continua: gradientes, Hessianos y convergencia
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2017/03-gradientes.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/03-gradientes.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2017/03-gradientes.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/03-gradientes.ipynb) · 50 celdas
 
 **Pregunta.** Optimización continua: gradientes, Hessianos y convergencia ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -806,7 +806,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · Restricciones no lineales, Lagrange y condiciones KKT
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2017/04-kkt.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/04-kkt.ipynb) · 46 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2017/04-kkt.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/04-kkt.ipynb) · 49 celdas
 
 **Pregunta.** Restricciones no lineales, Lagrange y condiciones KKT ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -818,7 +818,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C05 · Programación lineal: del contrato al solver
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2017/05-programacion-lineal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/05-programacion-lineal.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2017/05-programacion-lineal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/05-programacion-lineal.ipynb) · 48 celdas
 
 **Pregunta.** Programación lineal: del contrato al solver ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -830,7 +830,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C06 · Dualidad y sensibilidad: cuánto vale una unidad de capacidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2017/06-dualidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/06-dualidad.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2017/06-dualidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/06-dualidad.ipynb) · 48 celdas
 
 **Pregunta.** Dualidad y sensibilidad: cuánto vale una unidad de capacidad ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -842,7 +842,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C07 · Programación entera mixta: decisiones indivisibles
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2017/07-entera-mixta.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/07-entera-mixta.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2017/07-entera-mixta.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/07-entera-mixta.ipynb) · 50 celdas
 
 **Pregunta.** Programación entera mixta: decisiones indivisibles ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -854,7 +854,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C08 · Programación por restricciones y CP-SAT
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2017/08-cp-sat.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/08-cp-sat.ipynb) · 50 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2017/08-cp-sat.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/08-cp-sat.ipynb) · 53 celdas
 
 **Pregunta.** Programación por restricciones y CP-SAT ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -866,7 +866,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C09 · Flujos, emparejamiento y asignación sobre grafos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2017/09-flujos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/09-flujos.ipynb) · 48 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2017/09-flujos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/09-flujos.ipynb) · 51 celdas
 
 **Pregunta.** Flujos, emparejamiento y asignación sobre grafos ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -878,7 +878,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C10 · Mochilas, presupuesto y selección de tareas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2017/10-mochila.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/10-mochila.ipynb) · 48 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2017/10-mochila.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/10-mochila.ipynb) · 54 celdas
 
 **Pregunta.** Mochilas, presupuesto y selección de tareas ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -890,7 +890,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C11 · Scheduling de recursos: makespan, colas, precedencias y SLA
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2017/11-scheduling.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/11-scheduling.ipynb) · 48 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2017/11-scheduling.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/11-scheduling.ipynb) · 51 celdas
 
 **Pregunta.** Scheduling de recursos: makespan, colas, precedencias y SLA ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -902,7 +902,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C12 · Optimización de rutas y secuencias
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2017/12-rutas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/12-rutas.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2017/12-rutas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/12-rutas.ipynb) · 50 celdas
 
 **Pregunta.** Optimización de rutas y secuencias ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -914,7 +914,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C13 · Heurísticas, metaheurísticas y métodos híbridos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2017/13-heuristicas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/13-heuristicas.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2017/13-heuristicas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/13-heuristicas.ipynb) · 50 celdas
 
 **Pregunta.** Heurísticas, metaheurísticas y métodos híbridos ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -926,7 +926,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · Optimización multiobjetivo: coste, calidad y latencia
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2017/14-pareto.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/14-pareto.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2017/14-pareto.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/14-pareto.ipynb) · 50 celdas
 
 **Pregunta.** Optimización multiobjetivo: coste, calidad y latencia ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -938,7 +938,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C15 · Optimización estocástica: escenarios y recourse
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2017/15-estocastica.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/15-estocastica.ipynb) · 46 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2017/15-estocastica.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/15-estocastica.ipynb) · 49 celdas
 
 **Pregunta.** Optimización estocástica: escenarios y recourse ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -950,7 +950,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C16 · Robustez, restricciones probabilísticas y riesgo de cola
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2017/16-robustez.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/16-robustez.ipynb) · 49 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2017/16-robustez.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/16-robustez.ipynb) · 52 celdas
 
 **Pregunta.** Robustez, restricciones probabilísticas y riesgo de cola ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -962,7 +962,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C17 · Aprendizaje orientado a decisiones: predict-then-optimize y más allá
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2017/17-aprendizaje-decisiones.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/17-aprendizaje-decisiones.ipynb) · 50 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2017/17-aprendizaje-decisiones.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/17-aprendizaje-decisiones.ipynb) · 53 celdas
 
 **Pregunta.** Aprendizaje orientado a decisiones: predict-then-optimize y más allá ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -974,7 +974,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C18 · Laboratorio integrador: de la previsión de demanda a una decisión auditable
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2017/18-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/18-laboratorio-integrador.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-17/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2017/18-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2017/18-laboratorio-integrador.ipynb) · 50 celdas
 
 **Pregunta.** Laboratorio integrador: de la previsión de demanda a una decisión auditable ¿Qué cambia en una decisión de IA y cómo lo verificas?
 
@@ -990,7 +990,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C01 · El espejismo de la selección: aprender frente a acertar por casualidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2018/01-seleccion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/01-seleccion.ipynb) · 47 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2018/01-seleccion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/01-seleccion.ipynb) · 50 celdas
 
 **Pregunta.** Cambia el número de candidatos a uno y calcula la probabilidad exacta.
 
@@ -1002,7 +1002,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C02 · Riesgo empírico y poblacional: concentración bajo hipótesis explícitas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2018/02-riesgo-concentracion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/02-riesgo-concentracion.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2018/02-riesgo-concentracion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/02-riesgo-concentracion.ipynb) · 46 celdas
 
 **Pregunta.** Calcula la cota para n=100 y epsilon=0,15; explica por qué no es la probabilidad exacta.
 
@@ -1014,7 +1014,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C03 · Capacidad de una clase: VC, PAC y complejidad de Rademacher
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2018/03-capacidad-vc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/03-capacidad-vc.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2018/03-capacidad-vc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/03-capacidad-vc.ipynb) · 46 celdas
 
 **Pregunta.** Escribe los ocho etiquetados de tres puntos y demuestra cuál no puede realizar un único intervalo.
 
@@ -1026,7 +1026,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · Sesgo, varianza y error irreducible
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2018/04-sesgo-varianza.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/04-sesgo-varianza.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2018/04-sesgo-varianza.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/04-sesgo-varianza.ipynb) · 46 celdas
 
 **Pregunta.** Reproduce la identidad MSE latente = sesgo² + varianza.
 
@@ -1038,7 +1038,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C05 · Regresión lineal y mínimos cuadrados: diseño, rango e identificabilidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2018/05-regresion-lineal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/05-regresion-lineal.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2018/05-regresion-lineal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/05-regresion-lineal.ipynb) · 46 celdas
 
 **Pregunta.** Recomputa X transpuesta por residual; verifica ortogonalidad.
 
@@ -1050,7 +1050,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C06 · Regularización: ridge, Lasso y elastic net
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2018/06-regularizacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/06-regularizacion.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2018/06-regularizacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/06-regularizacion.ipynb) · 49 celdas
 
 **Pregunta.** Explica por qué alpha no es directamente comparable entre Ridge y Lasso de sklearn.
 
@@ -1062,7 +1062,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C07 · Clasificación logística: pérdidas propias, probabilidad y decisiones
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2018/07-logistica.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/07-logistica.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2018/07-logistica.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/07-logistica.ipynb) · 46 celdas
 
 **Pregunta.** Calcula logit y sigmoide para probabilidad 0,8.
 
@@ -1074,7 +1074,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C08 · Vecinos, métricas y geometría de alta dimensión
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2018/08-vecinos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/08-vecinos.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2018/08-vecinos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/08-vecinos.ipynb) · 46 celdas
 
 **Pregunta.** Calcula dos distancias cuando una variable está en metros o milímetros.
 
@@ -1086,7 +1086,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C09 · Árboles de decisión: impureza, particiones y control de profundidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2018/09-arboles.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/09-arboles.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2018/09-arboles.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/09-arboles.ipynb) · 46 celdas
 
 **Pregunta.** Calcula Gini de [0,0,1,1] y tras un corte puro.
 
@@ -1098,7 +1098,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C10 · Bagging y Random Forest: diversidad, bootstrap y promedios
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2018/10-bagging.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/10-bagging.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2018/10-bagging.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/10-bagging.ipynb) · 49 celdas
 
 **Pregunta.** Deriva la identidad de diversidad del error cuadrático.
 
@@ -1110,7 +1110,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C11 · Boosting: aproximación aditiva y descenso en espacio de funciones
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2018/11-boosting.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/11-boosting.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2018/11-boosting.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/11-boosting.ipynb) · 49 celdas
 
 **Pregunta.** Deriva pseudo-residuo de MSE y de pérdida logística.
 
@@ -1134,7 +1134,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C13 · Clustering: estructura latente, objetivos e inicialización
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2018/13-clustering.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/13-clustering.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2018/13-clustering.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/13-clustering.ipynb) · 48 celdas
 
 **Pregunta.** Calcula centroides para puntos unidimensionales.
 
@@ -1146,7 +1146,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · PCA y reducción dimensional: espectro frente a señal
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2018/14-pca.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/14-pca.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2018/14-pca.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/14-pca.ipynb) · 49 celdas
 
 **Pregunta.** Deriva reconstrucción ortogonal de un vector.
 
@@ -1158,7 +1158,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C15 · Selección de modelos: multiplicidad, validación e inferencia honesta
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2018/15-seleccion-modelos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/15-seleccion-modelos.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2018/15-seleccion-modelos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/15-seleccion-modelos.ipynb) · 46 celdas
 
 **Pregunta.** Calcula el máximo esperado mediante CDF de binomial.
 
@@ -1170,7 +1170,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C16 · Cambio de distribución: covariate, label y concept shift
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2018/16-shift.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/16-shift.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2018/16-shift.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/16-shift.ipynb) · 46 celdas
 
 **Pregunta.** Distingue los tres tipos de cambio mediante factorizaciones de conjunta.
 
@@ -1182,7 +1182,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C17 · Incertidumbre sobre rendimiento: intervalos, grupos y cobertura
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2018/17-incertidumbre.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/17-incertidumbre.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-18/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2018/17-incertidumbre.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2018/17-incertidumbre.ipynb) · 47 celdas
 
 **Pregunta.** Calcula Wilson en k=0,n=10; no uses intervalo Wald degenerado.
 
@@ -1210,7 +1210,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C01 · Dos formas de modelar: generativos y discriminativos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2019/01-generativos-discriminativos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/01-generativos-discriminativos.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2019/01-generativos-discriminativos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/01-generativos-discriminativos.ipynb) · 51 celdas
 
 **Pregunta.** Recalcula posterior de los cuatro patrones
 
@@ -1222,7 +1222,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C02 · Distribuciones conjuntas, marginales y condicionales
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2019/02-conjuntas-condicionales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/02-conjuntas-condicionales.ipynb) · 46 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2019/02-conjuntas-condicionales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/02-conjuntas-condicionales.ipynb) · 55 celdas
 
 **Pregunta.** Calcula marginal A a mano
 
@@ -1234,7 +1234,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C03 · Verosimilitud, MLE, identificabilidad e información de Fisher
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2019/03-verosimilitud-fisher.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/03-verosimilitud-fisher.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2019/03-verosimilitud-fisher.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/03-verosimilitud-fisher.ipynb) · 51 celdas
 
 **Pregunta.** Deriva score Poisson y verifica MLE
 
@@ -1246,7 +1246,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · Familias exponenciales y estadísticos suficientes
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2019/04-exponenciales-suficiencia.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/04-exponenciales-suficiencia.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2019/04-exponenciales-suficiencia.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/04-exponenciales-suficiencia.ipynb) · 51 celdas
 
 **Pregunta.** Reordena secuencia y verifica verosimilitud
 
@@ -1258,7 +1258,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C05 · Prior, posterior y estimación MAP
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2019/05-prior-map.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/05-prior-map.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2019/05-prior-map.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/05-prior-map.ipynb) · 48 celdas
 
 **Pregunta.** Contrasta tres priors para 2/3 aciertos
 
@@ -1270,7 +1270,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C06 · Conjugación y distribución predictiva posterior
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2019/06-conjugacion-predictiva.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/06-conjugacion-predictiva.ipynb) · 48 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2019/06-conjugacion-predictiva.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/06-conjugacion-predictiva.ipynb) · 57 celdas
 
 **Pregunta.** Verifica media y varianza beta-binomial
 
@@ -1282,7 +1282,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C07 · Regresión y clasificación bayesianas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2019/07-regresion-bayesiana.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/07-regresion-bayesiana.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2019/07-regresion-bayesiana.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/07-regresion-bayesiana.ipynb) · 50 celdas
 
 **Pregunta.** Recalcula precisión regresión manualmente
 
@@ -1294,7 +1294,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C08 · Modelos jerárquicos y partial pooling
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2019/08-jerarquicos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/08-jerarquicos.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2019/08-jerarquicos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/08-jerarquicos.ipynb) · 51 celdas
 
 **Pregunta.** Explica peso de cada grupo
 
@@ -1306,7 +1306,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C09 · Procesos gaussianos: funciones aleatorias y kernels
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2019/09-procesos-gaussianos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/09-procesos-gaussianos.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2019/09-procesos-gaussianos.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/09-procesos-gaussianos.ipynb) · 50 celdas
 
 **Pregunta.** Recalcula media con sistema lineal
 
@@ -1318,7 +1318,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C10 · Variables latentes y mezclas gaussianas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2019/10-latentes-gmm.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/10-latentes-gmm.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2019/10-latentes-gmm.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/10-latentes-gmm.ipynb) · 50 celdas
 
 **Pregunta.** Calcula densidad y responsabilidad en x=0
 
@@ -1330,7 +1330,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C11 · EM: optimizar modelos de datos incompletos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2019/11-em.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/11-em.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2019/11-em.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/11-em.ipynb) · 51 celdas
 
 **Pregunta.** Demuestra aumento por Jensen
 
@@ -1342,7 +1342,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C12 · Redes bayesianas, campos de Markov y grafos de factores
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2019/12-redes-factores.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/12-redes-factores.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2019/12-redes-factores.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/12-redes-factores.ipynb) · 50 celdas
 
 **Pregunta.** Calcula conjunta de cadena DAG
 
@@ -1354,7 +1354,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C13 · Inferencia exacta: eliminación de variables y junction trees
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2019/13-eliminacion-exacta.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/13-eliminacion-exacta.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2019/13-eliminacion-exacta.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/13-eliminacion-exacta.ipynb) · 50 celdas
 
 **Pregunta.** Compara eliminación hoja-centro
 
@@ -1366,7 +1366,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · Belief propagation: mensajes exactos y aproximados
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2019/14-belief-propagation.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/14-belief-propagation.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2019/14-belief-propagation.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/14-belief-propagation.ipynb) · 50 celdas
 
 **Pregunta.** Contrasta cadena con enumeración exacta
 
@@ -1378,7 +1378,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C15 · Modelos ocultos de Markov: forward-backward y Viterbi
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2019/15-hmm.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/15-hmm.ipynb) · 45 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2019/15-hmm.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/15-hmm.ipynb) · 51 celdas
 
 **Pregunta.** Enumera las 64 trayectorias
 
@@ -1390,7 +1390,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C16 · Modelos de espacio de estados, Kalman y partículas
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2019/16-kalman-particulas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/16-kalman-particulas.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2019/16-kalman-particulas.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/16-kalman-particulas.ipynb) · 50 celdas
 
 **Pregunta.** Deriva actualización escalar
 
@@ -1402,7 +1402,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C17 · Monte Carlo, importancia y reducción de varianza
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2019/17-monte-carlo.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/17-monte-carlo.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2019/17-monte-carlo.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/17-monte-carlo.ipynb) · 50 celdas
 
 **Pregunta.** Estima cola rara directa e importancia
 
@@ -1414,7 +1414,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C18 · MCMC: Metropolis y Gibbs
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2019/18-mcmc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/18-mcmc.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2019/18-mcmc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/18-mcmc.ipynb) · 50 celdas
 
 **Pregunta.** Deriva aceptación para propuesta asimétrica
 
@@ -1426,7 +1426,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C19 · HMC, NUTS y diagnóstico de convergencia
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-19) · [Cuaderno](../Facs%C3%ADmil%2019/19-hmc-nuts.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/19-hmc-nuts.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-19) · [Cuaderno](../Facs%C3%ADmil%2019/19-hmc-nuts.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/19-hmc-nuts.ipynb) · 53 celdas
 
 **Pregunta.** Verifica reversibilidad leapfrog
 
@@ -1438,7 +1438,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C20 · Inferencia variacional y amortizada
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-20) · [Cuaderno](../Facs%C3%ADmil%2019/20-variacional.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/20-variacional.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-20) · [Cuaderno](../Facs%C3%ADmil%2019/20-variacional.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/20-variacional.ipynb) · 53 celdas
 
 **Pregunta.** Deriva varianza mean-field
 
@@ -1450,7 +1450,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C21 · Programación probabilística, comprobaciones predictivas y SBC
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-21) · [Cuaderno](../Facs%C3%ADmil%2019/21-ppl-sbc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/21-ppl-sbc.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-21) · [Cuaderno](../Facs%C3%ADmil%2019/21-ppl-sbc.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/21-ppl-sbc.ipynb) · 53 celdas
 
 **Pregunta.** Compara PyMC con Beta exacta
 
@@ -1462,7 +1462,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C22 · Laboratorio integrador: fiabilidad jerárquica de sistemas de IA
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-22) · [Cuaderno](../Facs%C3%ADmil%2019/22-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/22-laboratorio-integrador.ipynb) · 50 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-19/#capitulo-22) · [Cuaderno](../Facs%C3%ADmil%2019/22-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2019/22-laboratorio-integrador.ipynb) · 65 celdas
 
 **Pregunta.** Inspecciona evidencia exacta y posterior hiperprior
 
@@ -1478,7 +1478,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C01 · Predecir no es intervenir: asociación, composición y causalidad
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-01) · [Cuaderno](../Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/01-predecir-intervenir.ipynb) · 48 celdas
 
 **Pregunta.** Reconstruye tasas agregadas y estratificadas a mano
 
@@ -1490,7 +1490,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C02 · Resultados potenciales: ATE, ATT, CATE e intención de tratar
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-02) · [Cuaderno](../Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/02-resultados-potenciales.ipynb) · 49 celdas
 
 **Pregunta.** Calcula ATE y ATT con cuatro filas
 
@@ -1502,7 +1502,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C03 · DAG, modelos estructurales, do y contrafactuales
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-03) · [Cuaderno](../Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/03-dag-scm-do.ipynb) · 49 celdas
 
 **Pregunta.** Deduce pendiente observada del SCM
 
@@ -1514,7 +1514,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C04 · d-separación, backdoor, mediadores y colliders
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-04) · [Cuaderno](../Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/04-dseparacion-ajuste.ipynb) · 49 celdas
 
 **Pregunta.** Dibuja los caminos abiertos del ejemplo
 
@@ -1526,7 +1526,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C05 · Identificación: consistencia, intercambiabilidad, positividad e interferencia
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2020/05-identificacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/05-identificacion.ipynb) · 44 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-05) · [Cuaderno](../Facs%C3%ADmil%2020/05-identificacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/05-identificacion.ipynb) · 50 celdas
 
 **Pregunta.** Calcula denominadores de las cuatro celdas
 
@@ -1538,7 +1538,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C06 · Diseño experimental y aleatorización: bloqueo y balance
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-06) · [Cuaderno](../Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/06-aleatorizacion.ipynb) · 49 celdas
 
 **Pregunta.** Calcula estimación en una asignación
 
@@ -1550,7 +1550,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C07 · Tamaño muestral, potencia, MDE e incertidumbre del experimento
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2020/07-potencia.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/07-potencia.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-07) · [Cuaderno](../Facs%C3%ADmil%2020/07-potencia.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/07-potencia.ipynb) · 48 celdas
 
 **Pregunta.** Planifica n para efecto de cuatro puntos y potencia 80%
 
@@ -1562,7 +1562,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C08 · A/B testing de IA: unidad, métricas, guardrails, SRM y peeking
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2020/08-ab-testing.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/08-ab-testing.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-08) · [Cuaderno](../Facs%C3%ADmil%2020/08-ab-testing.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/08-ab-testing.ipynb) · 49 celdas
 
 **Pregunta.** Compara error estándar por usuario y sesión
 
@@ -1574,7 +1574,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C09 · Diseños factoriales, clústeres y experimentos switchback
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-09) · [Cuaderno](../Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/09-factoriales-cluster.ipynb) · 48 celdas
 
 **Pregunta.** Calcula interacción del diseño 2×2
 
@@ -1586,7 +1586,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C10 · Ajuste por regresión, estandarización y g-fórmula
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2020/10-gformula.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/10-gformula.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-10) · [Cuaderno](../Facs%C3%ADmil%2020/10-gformula.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/10-gformula.ipynb) · 48 celdas
 
 **Pregunta.** Reconstruye medias potenciales por regresión
 
@@ -1598,7 +1598,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C11 · Propensity score, overlap y diagnóstico del diseño observacional
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2020/11-propensity.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/11-propensity.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-11) · [Cuaderno](../Facs%C3%ADmil%2020/11-propensity.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/11-propensity.ipynb) · 48 celdas
 
 **Pregunta.** Ajusta propensity por logística
 
@@ -1610,7 +1610,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C12 · Matching y ponderación: de comparables a poblaciones objetivo
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-12) · [Cuaderno](../Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/12-matching-weighting.ipynb) · 48 celdas
 
 **Pregunta.** Rastrea cuántos controles se reutilizan
 
@@ -1622,7 +1622,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C13 · AIPW, doble robustez, cross-fitting y double machine learning
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-13) · [Cuaderno](../Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/13-aipw-dml.ipynb) · 48 celdas
 
 **Pregunta.** Deriva esperanza condicional del score
 
@@ -1634,7 +1634,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C14 · Heterogeneidad, uplift y causal forests: aprender a quién ayudar
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-14) · [Cuaderno](../Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/14-uplift-heterogeneidad.ipynb) · 48 celdas
 
 **Pregunta.** Compara ranking de riesgo y de beneficio
 
@@ -1646,7 +1646,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C15 · Variables instrumentales, cumplimiento y LATE
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2020/15-instrumentales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/15-instrumentales.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-15) · [Cuaderno](../Facs%C3%ADmil%2020/15-instrumentales.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/15-instrumentales.ipynb) · 48 celdas
 
 **Pregunta.** Calcula Wald y LATE simulado
 
@@ -1658,7 +1658,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C16 · Regresión discontinua: una decisión en el umbral
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-16) · [Cuaderno](../Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/16-discontinuidad.ipynb) · 48 celdas
 
 **Pregunta.** Calcula salto en regresión local
 
@@ -1670,7 +1670,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C17 · Diferencias en diferencias y event study
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-17) · [Cuaderno](../Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/17-diferencias-diferencias.ipynb) · 48 celdas
 
 **Pregunta.** Calcula DiD dos por dos
 
@@ -1682,7 +1682,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C18 · Control sintético: reconstruir un contrafactual agregado
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-18) · [Cuaderno](../Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/18-control-sintetico.ipynb) · 48 celdas
 
 **Pregunta.** Calcula pesos y residuo pre
 
@@ -1694,7 +1694,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C19 · Mediación causal y frontdoor: mecanismos con supuestos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-19) · [Cuaderno](../Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-19) · [Cuaderno](../Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/19-mediacion-frontdoor.ipynb) · 48 celdas
 
 **Pregunta.** Enumera tabla conjunta con U oculto
 
@@ -1706,7 +1706,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C20 · Causalidad longitudinal: confusores temporales y g-methods
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-20) · [Cuaderno](../Facs%C3%ADmil%2020/20-longitudinal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/20-longitudinal.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-20) · [Cuaderno](../Facs%C3%ADmil%2020/20-longitudinal.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/20-longitudinal.ipynb) · 49 celdas
 
 **Pregunta.** Enumera cuatro regímenes estáticos
 
@@ -1718,7 +1718,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C21 · Sensibilidad a confusión no medida, placebos y controles negativos
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-21) · [Cuaderno](../Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-21) · [Cuaderno](../Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/21-sensibilidad.ipynb) · 48 celdas
 
 **Pregunta.** Deriva descomposición OVB
 
@@ -1730,7 +1730,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C22 · Transportabilidad, cambio de población e interferencia
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-22) · [Cuaderno](../Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · 42 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-22) · [Cuaderno](../Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/22-transportabilidad.ipynb) · 48 celdas
 
 **Pregunta.** Repondera CATE a composición destino
 
@@ -1742,7 +1742,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C23 · Evaluación off-policy y asignación causal con costes
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-23) · [Cuaderno](../Facs%C3%ADmil%2020/23-off-policy.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/23-off-policy.ipynb) · 43 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-23) · [Cuaderno](../Facs%C3%ADmil%2020/23-off-policy.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/23-off-policy.ipynb) · 49 celdas
 
 **Pregunta.** Calcula IPS y DR de cuatro filas
 
@@ -1754,7 +1754,7 @@ Inspecciona los JSON obtenidos (donde existan) y los archivos de salida. No todo
 
 ### C24 · Laboratorio integrador: decisión causal auditable para un sistema de IA
 
-[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-24) · [Cuaderno](../Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · 49 celdas
+[Capítulo](https://iaparagentecuriosa.com/fasciculo-20/#capitulo-24) · [Cuaderno](../Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · [Colab](https://colab.research.google.com/github/686f6c61/iaparagentecuriosa-notebooks/blob/main/Facs%C3%ADmil%2020/24-laboratorio-integrador.ipynb) · 61 celdas
 
 **Pregunta.** Formula estimando de beneficio neto de routing
 

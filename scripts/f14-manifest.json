@@ -1,6 +1,6 @@
 {
   "01-anatomia-serie.ipynb": {
-    "notebook_sha256": "d1d5e4890dbfe5188420577799d7c8ec4571663c0c6c95a00b073112bda2e92f",
+    "notebook_sha256": "fbced8ddd6bf9d1b10fa14246f52015a28daa38c9e29413d27a561c3496a2b3d",
     "kit_sha256": "7b1d99b04d82ecc73342363327b897a351f7d41d2ba0e5fb0a8a0e390a537342",
     "cells": 40
   },
@@ -10,14 +10,14 @@
     "cells": 43
   },
   "03-tendencia-estacionalidad.ipynb": {
-    "notebook_sha256": "d496df0dbe389d209b775dcc0a5769f599d2f874134476ebb7a2583555bcaf04",
+    "notebook_sha256": "970124074191571d0598d284e0746ca3f1b55a5b166e006d06825ed7fe10c886",
     "kit_sha256": "bb12dbcaa461a291bfa5aa4d2d9a1781c9674f2d90ed520e5716d09f42468a6a",
     "cells": 46
   },
   "04-ventanas-fuga.ipynb": {
-    "notebook_sha256": "263ccd128f6078c97c8f19d48eb21f3a85ed31d438602254907201b12a5440f0",
+    "notebook_sha256": "46b67f13e6cd8386d4997522b6f11045b888dca251fa2516a2369db1d54b19aa",
     "kit_sha256": "d620f2acc1615a1f6c0e9b874b36fc7780a0ac12ea9df8f1d5ee933ddba1d917",
-    "cells": 48
+    "cells": 51
   },
   "05-modelos-clasicos.ipynb": {
     "notebook_sha256": "31a819fec6c09fc1f81a1fb268bf540207e4767b584bbcbb64eb95d07e82e756",
@@ -35,7 +35,7 @@
     "cells": 44
   },
   "08-modelos-fundacionales.ipynb": {
-    "notebook_sha256": "8eb17e2533cb0622fa9546eeb42c6152a9b766dca41209508547b95e460c152e",
+    "notebook_sha256": "0fec7c4747dd898b72c097a17d520dc22c53caece1bc45babd4e2150126b7729",
     "kit_sha256": "2cf09cd489e5edee3124d1b6c23c8a707171130af3f4310a4cd8e0a66cd5cf05",
     "cells": 47
   },
@@ -55,8 +55,8 @@
     "cells": 31
   },
   "12-laboratorio-integrador.ipynb": {
-    "notebook_sha256": "7c20fa1f17911ca9219d5711ffaad1b38e1d3919cffa425aad3f160b30bcd769",
+    "notebook_sha256": "0865d2287c43424a6104770ac76426b9d3a88e43ca04c40d7c95c0c331325b28",
     "kit_sha256": "680656f10d15fe321c179e202d8993b1738cd1fd0fa0c2bddae3a30609e51179",
-    "cells": 31
+    "cells": 34
   }
 }
