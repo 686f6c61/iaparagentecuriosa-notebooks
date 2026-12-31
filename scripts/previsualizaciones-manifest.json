@@ -2346,7 +2346,7 @@
   },
   "Facsímil 19/07-regresion-bayesiana.ipynb": {
     "version": 1,
-    "notebook_sha256": "36c685fdc40c786aa12f533e03aa66cc8b4bc7a7cb579b5845a3248c9470460e",
+    "notebook_sha256": "ce17a538e3da4e6497767e75de1669dfa05647c5a7b9a62a01510bc526958d34",
     "kit_sha256": "ac7def5597287d5572eccd38452a256440dba09085152c7016e2635d1120cb42",
     "recipe": {
       "mode": "svg",
@@ -2388,7 +2388,7 @@
   },
   "Facsímil 19/09-procesos-gaussianos.ipynb": {
     "version": 1,
-    "notebook_sha256": "5c59db41c0985f1af2e3a56df38b418d2ea0d4ffcfabd753629f142d5322202b",
+    "notebook_sha256": "c57a3f30ef6984e1442bed727e38e049eb5e11534b27efb0f6d16c62be0ce8e9",
     "kit_sha256": "36344f5389ff52a8655ced4fa10e0044fae13a9aea23d58ad27b94e48dad56ab",
     "recipe": {
       "mode": "svg",
